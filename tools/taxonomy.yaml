@@ -1,0 +1,58 @@
+categories:
+  aliases:
+    java: Java
+    rust: Rust
+    macos: macOS
+    python: Python
+    springboot: Spring Boot
+    go: Go
+    flink: Flink
+    git: Git
+    ryzentosh: macOS
+  allowed:
+    - in-action
+    - theory
+    - records
+    - tech
+    - research
+    - 后端开发
+    - 系统设计
+    - 技术文章
+    - 软件开发
+    - 人工智能
+    - 工程效率
+    - 数学
+    - Java
+    - Python
+    - Rust
+    - Go
+    - macOS
+    - Linux
+    - Windows
+    - Hugo
+    - CMake
+    - Git
+    - LLM
+    - DevOps
+    - Flink
+    - Code
+    - VS Code
+    - PHP
+    - Spring Boot
+tags:
+  aliases:
+    cmake: CMake
+    flink: Flink
+    git: Git
+    go: Go
+    golang: Go
+    hugo: Hugo
+    java: Java
+    linux: Linux
+    macos: macOS
+    python: Python
+    rust: Rust
+    ryzentosh: macOS
+    springboot: Spring Boot
+    vscode: VS Code
+    windows: Windows

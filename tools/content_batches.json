@@ -1,0 +1,134 @@
+{
+  "batches": [
+    {
+      "id": 0,
+      "posts": [
+        "content/post/cmake/cmake-with-ninja.md",
+        "content/post/cmake/learn-cmake-in-30-min/index.md",
+        "content/post/code/a-threadsafe-ac-automaton-with-c.md",
+        "content/post/code/object-oriented-c.md",
+        "content/post/devops/develop-an-extension-for-k6.md",
+        "content/post/devops/filebeat-auto-delete-file-on-harvested.md",
+        "content/post/devops/graphql-a-quick-introduction.md",
+        "content/post/flink/flink-in-depth-checkpoint.md",
+        "content/post/flink/runtime-parameters-handling.md",
+        "content/post/flink/unaligned-checkpoints.md",
+        "content/post/git/git-fix-upstream-compatibilty-issues.md",
+        "content/post/git/git-revert.md"
+      ]
+    },
+    {
+      "id": 1,
+      "posts": [
+        "content/post/go/go-array-in-php-style.md",
+        "content/post/go/go-type-select.md",
+        "content/post/go/vscode-go-part-1.md",
+        "content/post/hugo/callouts-in-hugo.md",
+        "content/post/hugo/config-hugo-image-path.md",
+        "content/post/hugo/embed-video-in-hugo.md",
+        "content/post/java/ForkJoinPool-RecursiveAction-in-practice.md",
+        "content/post/java/accelerating-maven-downloading-with-aliyun-mirror.md",
+        "content/post/java/apache-commons-series.md",
+        "content/post/java/avoid-5s-hangs-before-springboot-starts.md",
+        "content/post/java/completable-future-in-practice.md",
+        "content/post/java/create-custom-archetype.md"
+      ]
+    },
+    {
+      "id": 2,
+      "posts": [
+        "content/post/java/date-class-comparison.md",
+        "content/post/java/differences-between-streams-and-message-queue.md",
+        "content/post/java/dynamic-proxy-vs-cglib.md",
+        "content/post/java/error-running-junit.md",
+        "content/post/java/history-of-log-for-java.md",
+        "content/post/java/install-java-with-homebrew.md",
+        "content/post/java/java-basics.md",
+        "content/post/java/java-localdatetime-timezone.md",
+        "content/post/java/java-memory-leak-record.md",
+        "content/post/java/java-optional-api-examples.md",
+        "content/post/java/java-stream-api.md"
+      ]
+    },
+    {
+      "id": 3,
+      "posts": [
+        "content/post/java/jvm-class-loader.md",
+        "content/post/java/okhttp-benchmark.md",
+        "content/post/java/set-log-level-of-spymemcached.md",
+        "content/post/java/sharding-solution-for-springboot-app.md",
+        "content/post/java/spring-tomcat-tutorial.md",
+        "content/post/java/springboot-annotations.md",
+        "content/post/java/springboot-database-config-with-shardingsphere.md",
+        "content/post/java/springboot-profiles-active.md",
+        "content/post/java/to-string-implementation.md",
+        "content/post/java/transactional-java.md",
+        "content/post/java/what-is-jar.md"
+      ]
+    },
+    {
+      "id": 4,
+      "posts": [
+        "content/post/linux/mimic-macos-keybindings-in-linux.md",
+        "content/post/llm/001-wsl-env-startup.md",
+        "content/post/llm/handwritten-agent-article.md",
+        "content/post/llm/llm-based-development.md",
+        "content/post/macos/WindowServer-Crash-on-macos-13.md",
+        "content/post/macos/disable-iterm2-new-disgusting-feature/index.md",
+        "content/post/macos/disable-zoom-in-and-out-in-firefox-with-mouse.md",
+        "content/post/macos/install-homebrew-in-china.md",
+        "content/post/macos/lima-for-linux-machine-on-macos.md",
+        "content/post/macos/mac-faster-key-repeat.md",
+        "content/post/macos/macos-service-management.md"
+      ]
+    },
+    {
+      "id": 5,
+      "posts": [
+        "content/post/macos/ryzentosh.md",
+        "content/post/macos/sshd-in-macOS.md",
+        "content/post/macos/turn-off-macOS-update-notification.md",
+        "content/post/macos/update-boot-menu-for-ryzentosh.md",
+        "content/post/macos/update-ryzentosh.md",
+        "content/post/macos/windows-sucks.md",
+        "content/post/math/linear_algebra/matrix-introduction.md",
+        "content/post/php/curl-with-large-response-oom-fix.md",
+        "content/post/python/create-a-complete-python-env.md",
+        "content/post/python/create-a-python-env-with-different-version.md",
+        "content/post/python/create-a-simple-package.md"
+      ]
+    },
+    {
+      "id": 6,
+      "posts": [
+        "content/post/python/jupyter-matplotlib-chinese-font.md",
+        "content/post/python/pyenv-for-chinese-developers.md",
+        "content/post/python/pyproject.md",
+        "content/post/python/python-builders.md",
+        "content/post/python/shiv-cookbook.md",
+        "content/post/python/the-reason-why-executables-start-slowly.md",
+        "content/post/python/virtualenv.md",
+        "content/post/python/what-problems-does-shiv-solve.md",
+        "content/post/python/where-is-the-package-installed-by-pip.md",
+        "content/post/rust/RAII-talks.md",
+        "content/post/rust/build-dynamic-library-with-rust.md"
+      ]
+    },
+    {
+      "id": 7,
+      "posts": [
+        "content/post/rust/cpu-endianness.md",
+        "content/post/rust/criterion-for-benchmarks.md",
+        "content/post/rust/rust-for-loop-and-iterator.md",
+        "content/post/rust/rust-reading-files.md",
+        "content/post/rust/rust-slice-vector-and-arrays.md",
+        "content/post/rust/rust-string-related-types.md",
+        "content/post/rust/rust_async_details/index.md",
+        "content/post/rust/wasm-introduction.md",
+        "content/post/vscode/vscode-remote-development.md",
+        "content/post/windows/import-wsl-from-win11-to-win10.md",
+        "content/post/windows/wezterm-config.md"
+      ]
+    }
+  ]
+}
