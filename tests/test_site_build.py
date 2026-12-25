@@ -57,7 +57,7 @@ class SiteBuildTest(unittest.TestCase):
         assert ui["blog_section"] == "post"
         assert "logo" not in cfg["params"]
         assert "wordmark" not in cfg["params"]
-        assert cfg["outputs"]["home"] == ["HTML", "markdown", "LLMS"]
+        assert cfg["outputs"]["home"] == ["HTML", "RSS", "markdown", "LLMS"]
         assert cfg["outputs"]["page"] == ["HTML", "markdown"]
         assert cfg["outputs"]["section"] == [
             "HTML",
@@ -97,7 +97,9 @@ class SiteBuildTest(unittest.TestCase):
             with self.subTest(path=relative):
                 assert not (ROOT / relative).exists(), f"{relative} should be removed"
 
-        assert (ROOT / "layouts/shortcodes/callout.html").exists()
+        for shortcode in ["layouts/shortcodes/callout.html", "layouts/shortcodes/bilibili.html"]:
+            with self.subTest(shortcode=shortcode):
+                assert not (ROOT / shortcode).exists(), f"{shortcode} should be removed"
         for favicon in [
             "static/favicon.ico",
             "static/favicon.png",

@@ -4,16 +4,11 @@ defaultContentLanguage: zh-cn
 enableRobotsTXT: true
 hasCJKLanguage: true
 
-# Legacy posts still carry Stack's `comments: true` front matter; comments are
-# intentionally not configured, so silence the corresponding theme warning.
-ignoreLogs:
-  - giscus-not-configured
-
 permalinks:
   post: /p/:slug/
 
 outputs:
-  home: [HTML, markdown, LLMS]
+  home: [HTML, RSS, markdown, LLMS]
   page: [HTML, markdown]
   section: [HTML, RSS, print, markdown]
 
@@ -72,9 +67,6 @@ params:
   copyright:
     authors: "[lovelock](https://github.com/lovelock)。除特别注明外，本站文章采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议。"
     from_year: 2014
-  # Legacy links are fixed in Task 5; keep the Task 1 baseline build clean.
-  links:
-    missing: ignore
   offline_search: true
   ui:
     preset: paper

@@ -1,69 +1,137 @@
-<img align="right" width="150" alt="logo" src="https://user-images.githubusercontent.com/5889006/190859553-5b229b4f-c476-4cbd-928f-890f5265ca4c.png">
+# Tech In Sight
 
-# Hugo Theme Stack Starter Template
+个人技术博客，基于 [OINK](https://github.com/pgsty/oink) 主题与 Hugo 构建，站点地址为 <https://techinsight.pages.dev/>。内容以 Java、Linux、Rust、Go、AI 和工程实践为主，同时保留迁移前文章的历史 URL。
 
-This is a quick start template for [Hugo theme Stack](https://github.com/CaiJimmy/hugo-theme-stack). It uses [Hugo modules](https://gohugo.io/hugo-modules/) feature to load the theme.
+## 本地环境
 
-It comes with a basic theme structure and configuration. GitHub action has been set up to deploy the theme to a public GitHub page automatically. Also, there's a cron job to update the theme automatically everyday.
+已在本仓库验证的工具链：
 
-## Get started
+- **Hugo**：`hugo v0.173.1`（`linux/amd64`；CI 通过 `peaceiris/actions-hugo` 安装最新版并启用 `extended: true`）
+- **Go**：`go1.27.4 linux/amd64`（版本由 `go.mod` 约束）
+- **Python**：Python 3.14（仅用于内容检查与插图脚本，依赖 Pillow、PyYAML）
+- **SVG 渲染**：`rsvg-convert`（`librsvg`）
 
-1. Click *Use this template*, and create your repository as `<username>.github.io` on GitHub.
-![Step 1](https://user-images.githubusercontent.com/5889006/156916624-20b2a784-f3a9-4718-aa5f-ce2a436b241f.png)
+主题通过 Hugo Module 引入，`go.mod` / `go.sum` 固定了 `github.com/pgsty/oink` 版本。首次构建前确认 Go 与 Hugo 均在 `PATH` 中，Hugo 会自动下载模块依赖。
 
-2. Once the repository is created, create a GitHub codespace associated with it.
-![Create codespace](https://user-images.githubusercontent.com/5889006/156916672-43b7b6e9-4ffb-4704-b4ba-d5ca40ffcae7.png)
+## 构建、预览与检查
 
-3. And voila! You're ready to go. The codespace has been configured with the latest version of Hugo extended, just run `hugo server` in the terminal and see your new site in action.
-
-4. Check `config` folder for the configuration files. You can edit them to suit your needs. Make sure to update the `baseurl` property in `config/_default/config.toml` to your site's URL.
-
-5. Open Settings -> Pages. Change the build branch from `master` to `gh-pages`.
-![Build](https://github.com/namanh11611/hugo-theme-stack-starter/assets/16586200/12c763cd-bead-4923-b610-8788f388fcb5)
-
-6. Once you're done editing the site, just commit it and push it. GitHub action will deploy the site automatically to GitHub page asociated with the repository.
-![GitHub action](https://user-images.githubusercontent.com/5889006/156916881-90b8bb9b-1925-4e60-9d7a-8026cda729bf.png)
-
----
-
-In case you don't want to use GitHub codespace, you can also run this template in your local machine. **You need to install Git, Go and Hugo extended locally.**
-
-## Update theme manually
-
-Run:
+生产构建（与 CI 相同，输出到 `public/`）：
 
 ```bash
-hugo mod get -u github.com/CaiJimmy/hugo-theme-stack/v3
-hugo mod tidy
+hugo --cleanDestinationDir --gc --minify --environment production --printPathWarnings
 ```
 
-> This starter template has been configured with `v3` version of theme. Due to the limitation of Go module, once the `v4` or up version of theme is released, you need to update the theme manually. (Modifying `config/module.toml` file)
+说明：
 
-## Deploy to another static page hostings
+- `--cleanDestinationDir` 清理旧产物，避免历史页面残留；
+- `--gc` 清理 Hugo 未使用的缓存资源；
+- `--minify` 压缩 HTML / XML / CSS / JS；
+- `--environment production` 使用生产环境配置；
+- `--printPathWarnings` 发现重复或异常路径时给出提示，但不会把警告升级为构建失败（没有使用 `--panicOnWarning`）。
+- 预览草稿可追加 `--buildDrafts`；本地开发使用 `hugo server`（可加 `-D` 预览 `draft: true` 内容）。
 
-If you want to build this site using another static page hosting, you need to make sure they have Go installed in the machine. 
+完整验证命令：
 
-<details>
-  <summary>Vercel</summary>
-  
-You need to overwrite build command to install manually Go:
-
-```
-amazon-linux-extras install golang1.11 && hugo --gc --minify
-```
-
-![](https://user-images.githubusercontent.com/5889006/156917172-01e4d418-3469-4ffb-97e4-a905d28b8424.png)
-
-If you are using Node.js 20, you need to overwrite the install command to install manually Go:
-
-```
-dnf install -y golang
+```bash
+python3 -m unittest discover -s tests -v
 ```
 
-![image](https://github.com/zhi-yi-huang/hugo-theme-stack-starter/assets/83860323/777c1109-dfc8-4893-9db7-1305ec027cf5)
+测试会分别执行生产构建与草稿构建，检查历史 URL、内部链接与图片引用、分类/标签重定向、CI 配置以及 README 约定。仅检查路由与文档时可运行：
 
+```bash
+python3 -m unittest tests.test_urls tests.test_ci_docs -v
+```
 
-Make sure also to specify Hugo version in the environment variable `HUGO_VERSION` (Use the latest version of Hugo extended):
+## 文章与 Front Matter
 
-![Environment variable](https://user-images.githubusercontent.com/5889006/156917212-afb7c70d-ab85-480f-8288-b15781a462c0.png)
-</details>
+文章放在 `content/post/` 下，可以是单个 Markdown 文件，也可以是包含 `index.md` 的目录（leaf bundle）。生产环境只输出非草稿文章。
+
+常用 front matter 字段（`tools/content_lint.py` 允许的字段）：
+
+```yaml
+---
+title: "文章标题"
+slug: "自定义-url-slug"
+description: "文章摘要"
+date: 2024-08-16T16:37:37+08:00
+lastmod: 2024-08-20T10:00:00+08:00
+categories: ["Java"]
+tags: ["Java", "并发"]
+images:
+  - /images/covers/your-post-key.webp
+draft: false
+---
+```
+
+- `title`、`date`、`description` 为推荐字段；
+- `categories` 与 `tags` 的首字母/大小写别名由 `tools/taxonomy.yaml` 统一，最终生成 `/categories/.../` 与 `/tags/.../`；
+- `images` 用于封面和分享图，封面固定输出为 `static/images/covers/<post-key>.webp`（1600×900、不超过 150 KB）；
+- `draft: true` 的文章只会在草稿构建中出现，不会进入生产站点、RSS 或 sitemap；
+- 默认文章 URL 由文件名/标题生成；需要保留历史链接时使用 `slug`（例如标题中的 `/` 会变成 `-`，可通过 `slug: "forkjoinpool-recursiveaction/recursivetask实例解析"` 固定为旧路径）；
+- 正文内图片放在 `static/images/posts/<post-key>/`，使用 `/images/posts/...` 绝对路径引用；站内链接使用 `/p/<slug>/` 形式。
+
+内容检查：
+
+```bash
+python3 tools/content_lint.py
+python3 tools/content_lint.py --batch 1
+python3 tools/batch_manifest.py --check
+```
+
+`tools/content_lint.py` 会校验 front matter、分类与标签、正文结构、草稿状态、封面尺寸/大小以及图片和站内链接是否存在引用。`tools/batch_manifest.py --check` 校验 `tools/content_batches.json` 是否与文章集合一致。
+
+## 插图工作流
+
+每篇文章的封面与正文插图采用同一套 SVG 源文件，放在 `tools/illustrations/svg/` 下。修改或新增 SVG 后按以下步骤生成图片：
+
+1. 渲染 SVG 为符合尺寸和体积限制的 WebP：
+
+```bash
+# 封面：输出到 static/images/covers/<post-key>.webp
+python3 tools/illustrations/render.py \
+  tools/illustrations/svg/<batch>/<name>.svg \
+  static/images/covers/<post-key>.webp
+
+# 正文插图：输出到 static/images/posts/<post-key>/<name>.webp
+python3 tools/illustrations/render.py \
+  tools/illustrations/svg/<batch>/<name>.svg \
+  static/images/posts/<post-key>/<name>.webp
+```
+
+`tools/illustrations/render.py` 默认渲染为 1600×900、WebP 体积不超过 150 KB，并自动在质量档位间选择能通过限制的最高质量；可用 `--width`、`--height`、`--max-kb` 覆盖。
+
+2. 使用接触表检查同一批图片的视觉效果与占位状态：
+
+```bash
+python3 tools/illustrations/contact_sheet.py --batch 1 --out /tmp/opencode/batch-01.png
+```
+
+3. 校验并运行全量测试：
+
+```bash
+python3 tools/content_lint.py
+python3 -m unittest discover -s tests -v
+```
+
+`static/images/covers/` 中每个文件必须与一篇文章的 `post-key` 对应；历史正文图片保留在 `static/images/posts/` 下，删除或重命名前先确认没有文章仍引用它。
+
+## 路由与重定向
+
+- 旧分类/标签合并到当前 canonical 路径，生成的 HTML 别名与 `static/_redirects` 均使用 301；可将 `static/_redirects` 同时部署到 Cloudflare Pages。
+- 缺失的旧分类/标签映射记录在 `tests/fixtures/removed_taxonomy_redirects.txt`，基线 URL 来自 `tests/fixtures/live-sitemap-2026-12-25.xml`。
+- `/archives/`、`/links/`、`/page/`、`/search/` 等旧入口保留重定向；`/post/`、`/categories/`、`/tags/`、`/index.xml`、`/sitemap.xml` 为站点基础路由。
+
+## CI 与部署
+
+`.github/workflows/deploy.yml` 会在 `push` 到 `master` 与指向 `master` 的 `pull_request` 上运行：使用 `go.mod` 安装 Go、安装最新 Hugo（extended），执行上面的生产构建命令。只有 `push` 且分支为 `master` 时才会发布 `public/` 到 `gh-pages`；Pull Request 只构建验证，不部署。工作流不会对路径警告启用失败策略。
+
+### Cloudflare Pages 运维提示
+
+仓库内没有保存 Cloudflare Pages 控制台的构建配置。若由 Cloudflare Pages 直接连接 Git 构建，请在控制台确认以下设置：
+
+- **构建命令**：`hugo --cleanDestinationDir --gc --minify --environment production --printPathWarnings`（不要添加 `--buildDrafts` 或 `--panicOnWarning`）
+- **输出目录**：`public`
+- **Hugo 版本**：设置 `HUGO_VERSION=0.173.1` 或与 CI 一致的最新版本；确保构建环境使用与 `go.mod` 一致的 Go 版本以解析 Hugo Modules
+- 项目设置中的 `_redirects` 会随静态产物一起生效；上线前请在 Pages 部署日志中确认旧 URL 返回 301，且新文章可从 `/p/<slug>/` 访问
+
+如果站点仍由 GitHub Actions 发布到 `gh-pages`，则只需要在 Cloudflare Pages 中保持对应的托管配置；调整控制台设置属于运维操作，不在代码仓库中自动完成。

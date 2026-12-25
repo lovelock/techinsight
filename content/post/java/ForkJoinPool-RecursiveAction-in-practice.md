@@ -1,5 +1,6 @@
 ---
 title: "ForkJoinPool RecursiveAction/RecursiveTask实例解析"
+slug: "forkjoinpool-recursiveaction/recursivetask实例解析"
 description: "通过完整源码示例讲解 Java 中 ForkJoinPool 的 RecursiveAction 与 RecursiveTask，对比无返回值与有返回值两种分治任务的写法。"
 date: 2024-08-16T16:37:37+08:00
 categories: ["Java"]
