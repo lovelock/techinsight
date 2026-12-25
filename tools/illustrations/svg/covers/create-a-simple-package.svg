@@ -41,36 +41,39 @@
 <text x="100" y="103" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="700" fill="#9C5530" text-anchor="start" letter-spacing="2.5">PYTHON · PACKAGING</text>
 <text x="78" y="182" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="52" font-weight="700" fill="#22201B" text-anchor="start">从零构建一个 Python 包</text>
 <text x="80" y="238" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">目录结构、元数据、构建产物与安装验证</text>
-<rect x="90" y="340" width="490" height="330" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
-<text x="120" y="390" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#3E6F91" text-anchor="start">my_simple_package/</text>
-<text x="145" y="440" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">├── __init__.py</text>
-<text x="145" y="482" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">├── simple_module.py</text>
-<text x="145" y="524" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">├── setup.py</text>
-<text x="145" y="566" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">└── pyproject.toml</text>
-<text x="120" y="640" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.66">源码目录结构</text>
-<line x1="588" y1="522" x2="680" y2="522" stroke="#9C5530" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-copper)"/>
-<text x="634" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="700" fill="#9C5530" text-anchor="middle">build</text>
-<rect x="690" y="340" width="320" height="330" rx="22" fill="#F2D9C8" stroke="#9C5530" stroke-width="2.5"/>
-<text x="850" y="386" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#9C5530" text-anchor="middle">构建产物</text>
-<rect x="720" y="412" width="260" height="84" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2.2"/>
-<text x="850" y="448" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#22201B" text-anchor="middle">dist/*.tar.gz</text>
-<text x="850" y="478" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">源码包</text>
-<rect x="720" y="512" width="260" height="84" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2.2"/>
-<text x="850" y="548" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#22201B" text-anchor="middle">dist/*.whl</text>
-<text x="850" y="578" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">wheel 包</text>
-<text x="850" y="640" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#9C5530" text-anchor="middle">python -m build</text>
-<line x1="1016" y1="522" x2="1104" y2="522" stroke="#7D8C6F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-sage)"/>
-<text x="1060" y="492" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#7D8C6F" text-anchor="middle">pip</text>
-<text x="1060" y="467" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="16" font-weight="700" fill="#7D8C6F" text-anchor="middle">install</text>
-<rect x="1110" y="340" width="400" height="330" rx="22" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
-<text x="1142" y="386" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#22201B" text-anchor="start">安装并导入</text>
-<rect x="1138" y="412" width="344" height="112" rx="16" fill="#22201B" stroke="#22201B" stroke-width="2"/>
-<text x="1160" y="452" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="700" fill="#FBF8F1" text-anchor="start">$ pip install pkg</text>
-<text x="1160" y="492" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="500" fill="#E1E7D8" text-anchor="start">&gt;&gt;&gt; import simple_module</text>
-<rect x="1140" y="552" width="324" height="64" rx="18" fill="#FBF8F1" stroke="#7D8C6F" stroke-width="2.2"/>
-<circle cx="1174" cy="584" r="17" fill="#7D8C6F"/><path d="M 1166.3 584.3 L 1172.6 590.5 L 1182.8 578.2" fill="none" stroke="#FBF8F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1204" y="593" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#22201B" text-anchor="start">安装成功，可正常导入</text>
-<text x="1310" y="646" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">源码 → 构建 → 安装</text>
+<rect x="90" y="330" width="430" height="305" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="120" y="374" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="23" font-weight="700" fill="#3E6F91" text-anchor="start">项目结构</text>
+<text x="120" y="414" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#3E6F91" text-anchor="start">my_simple_package/</text>
+<text x="120" y="442" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">├── my_simple_package/</text>
+<text x="120" y="470" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">│   ├── __init__.py</text>
+<text x="120" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">│   └── simple_module.py</text>
+<text x="120" y="526" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">├── README.md</text>
+<text x="120" y="554" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">├── setup.py</text>
+<text x="120" y="582" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">└── pyproject.toml</text>
+<text x="120" y="622" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.66">源码目录结构</text>
+<line x1="524" y1="480" x2="554" y2="480" stroke="#9C5530" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-copper)"/>
+<rect x="560" y="330" width="950" height="305" rx="24" fill="#22201B" stroke="#22201B" stroke-width="3"/>
+<rect x="560" y="330" width="950" height="48" rx="22" fill="#3E6F91" stroke="none" stroke-width="2.5"/>
+<rect x="560" y="354" width="950" height="24" rx="0" fill="#3E6F91" stroke="none" stroke-width="2.5"/>
+<circle cx="590" cy="354" r="6" fill="#C36D3F"/>
+<circle cx="612" cy="354" r="6" fill="#DDAA4A"/>
+<circle cx="634" cy="354" r="6" fill="#7D8C6F"/>
+<text x="1035" y="361" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="700" fill="#FBF8F1" text-anchor="middle">终端 · 构建、安装与导入</text>
+<text x="590" y="424" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#FBF8F1" text-anchor="start">$ python setup.py sdist bdist_wheel</text>
+<text x="590" y="464" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#FBF8F1" text-anchor="start">$ pip install dist/my_simple_package-0.1.0-py3-none-any.whl</text>
+<text x="590" y="504" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="500" fill="#D9E5ED" text-anchor="start">&gt;&gt;&gt; import my_simple_package.simple_module as sm</text>
+<text x="590" y="544" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="500" fill="#D9E5ED" text-anchor="start">&gt;&gt;&gt; sm.hello()</text>
+<text x="590" y="584" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#E1E7D8" text-anchor="start">'Hello, World!'</text>
+<rect x="90" y="660" width="710" height="100" rx="22" fill="#F2D9C8" stroke="#9C5530" stroke-width="2.5"/>
+<text x="120" y="716" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">构建产物</text>
+<rect x="264" y="684" width="232" height="52" rx="16" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
+<text x="380" y="718" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="middle">dist/*.tar.gz</text>
+<rect x="508" y="684" width="232" height="52" rx="16" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
+<text x="624" y="718" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="middle">dist/*.whl</text>
+<rect x="840" y="660" width="670" height="100" rx="22" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
+<circle cx="895" cy="710" r="26" fill="#7D8C6F"/><path d="M 883.3 710.5 L 892.9 719.9 L 908.5 701.2" fill="none" stroke="#FBF8F1" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="938" y="703" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="23" font-weight="700" fill="#22201B" text-anchor="start">安装成功，可正常导入</text>
+<text x="938" y="737" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.72">sm.hello() → 'Hello, World!'</text>
 <text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">setuptools · pyproject.toml · wheel</text>
 <text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">Python Packaging</text>
 </svg>

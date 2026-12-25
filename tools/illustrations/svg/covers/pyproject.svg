@@ -48,10 +48,9 @@
 <text x="700" y="640" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#9C5530" fill-opacity="1.0" text-anchor="start" font-weight="normal">[tool.black]</text>
 <rect x="1210" y="165" width="280" height="200" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
 <text x="1350" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">构建后端</text>
-<text x="1350" y="270" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">setuptools</text>
-<text x="1350" y="315" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">wheel</text>
+<text x="1350" y="280" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">setuptools.build_meta</text>
 <rect x="1210" y="405" width="280" height="190" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
-<text x="1350" y="460" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">标准元数据</text>
+<text x="1350" y="460" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">构建系统规范</text>
 <text x="1350" y="510" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">PEP 517 / 518</text>
 <text x="1350" y="555" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">可移植可预测</text>
 <rect x="1210" y="635" width="280" height="90" rx="22" fill="#DDAA4A" stroke="#22201B" stroke-width="2.5"/>

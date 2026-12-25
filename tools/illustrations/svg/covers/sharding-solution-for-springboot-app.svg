@@ -1,4 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="145" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="58" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Spring Boot Sharding 方案</text><rect x="110" y="320" width="330" height="220" rx="24" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="275" y="415" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Spring</text><text x="275" y="470" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Boot</text><rect x="570" y="280" width="400" height="300" rx="24" fill="#C36D3F" stroke="#22201B" stroke-width="4"/><text x="770" y="395" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">Sharding</text><text x="770" y="455" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">Sphere</text><rect x="1160" y="215" width="300" height="180" rx="24" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="1310" y="290" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">ds0</text><text x="1310" y="345" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="normal" fill="#3E6F91" text-anchor="middle" letter-spacing="0">分片 0</text><rect x="1160" y="465" width="300" height="180" rx="24" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="1310" y="540" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="bold" fill="#7D8C6F" text-anchor="middle" letter-spacing="0">ds1</text><text x="1310" y="595" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">分片 1</text><path d="M450 430 L555 430" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="555,430 535.7,440.5 535.7,419.5" fill="#22201B"/><path d="M980 400 L1140 305" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="1140,305 1128.8,323.9 1118.0,305.8" fill="#22201B"/><path d="M980 460 L1140 555" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="1140,555 1118.0,554.2 1128.8,536.1" fill="#22201B"/><text x="800" y="735" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">分库 · 分表 · 读写分离</text></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Spring Boot · 分库分表方案</text>
+<rect x="110" y="290" width="330" height="210" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="275" y="375" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" text-anchor="middle" font-weight="bold">Spring</text>
+<text x="275" y="430" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" text-anchor="middle" font-weight="bold">Boot</text>
+<rect x="570" y="255" width="400" height="280" rx="22" fill="#C36D3F" stroke="#22201B" stroke-width="2.5"/>
+<text x="770" y="380" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" fill="#FBF8F1" text-anchor="middle" font-weight="bold">Sharding</text>
+<text x="770" y="438" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" fill="#FBF8F1" text-anchor="middle" font-weight="bold">Sphere</text>
+<rect x="1140" y="190" width="330" height="170" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="1305" y="270" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#3E6F91" text-anchor="middle" font-weight="bold">ds0</text>
+<text x="1305" y="320" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#3E6F91" text-anchor="middle">分片 0</text>
+<rect x="1140" y="430" width="330" height="170" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1305" y="510" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#5D6B4E" text-anchor="middle" font-weight="bold">ds1</text>
+<text x="1305" y="560" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" text-anchor="middle">分片 1</text>
+<line x1="455" y1="395" x2="555" y2="395" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M980 340 L1120 282" fill="none" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M980 450 L1120 508" fill="none" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="800" y="750" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" fill="#22201B" text-anchor="middle" font-weight="bold">分库 · 分表 · 读写分离</text>
+</svg>

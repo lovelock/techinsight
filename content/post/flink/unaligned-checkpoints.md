@@ -1,7 +1,7 @@
 ---
 title: "Flink的新特性——Unaligned Checkpoints"
 date: 2021-02-04T22:55:48+08:00
-description: "介绍 Flink 的 Unaligned Checkpoints 新特性如何缓解高背压下的检查点超时问题，结合线上使用经验说明其减少检查点耗时与增大状态存储、无法自动缩容等代价。"
+description: "介绍 Flink 非对齐检查点如何缓解高背压下的检查点超时，并总结其增大状态存储、检查点无法扩容或缩容、重启需保持 TaskManager 数量一致等代价。"
 categories: ["Flink"]
 tags: ["Flink", "Checkpoint", "背压"]
 images: ["/images/covers/unaligned-checkpoints.webp"]

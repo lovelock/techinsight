@@ -1,4 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="150" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="64" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">JVM 类加载器</text><rect x="120" y="250" width="420" height="220" rx="24" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="330" y="340" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Child.class</text><text x="330" y="400" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" font-weight="normal" fill="#9C5530" text-anchor="middle" letter-spacing="0">字节码文件</text><circle cx="800" cy="360" r="110" fill="#C36D3F" stroke="#22201B" stroke-width="4"/><text x="800" y="345" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">Class</text><text x="800" y="395" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">Loader</text><rect x="1120" y="250" width="360" height="220" rx="24" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="1300" y="340" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">JVM</text><text x="1300" y="400" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" font-weight="normal" fill="#3E6F91" text-anchor="middle" letter-spacing="0">运行时</text><path d="M560 360 L680 360" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="680,360 660.7,370.5 660.7,349.5" fill="#22201B"/><path d="M920 360 L1110 360" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="1110,360 1090.7,370.5 1090.7,349.5" fill="#22201B"/><path d="M730 520 A90 90 0 1 1 860 545" fill="none" stroke="#7D8C6F" stroke-width="14" stroke-linecap="round"/><path d="M850 550 L883 510" stroke="#7D8C6F" stroke-width="10" stroke-linecap="round" fill="none"/><polygon points="883,510 878.8,531.6 862.6,518.2" fill="#7D8C6F"/><text x="800" y="640" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">检测变更 · 重新加载</text><rect x="220" y="690" width="1160" height="100" rx="20" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="800" y="753" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="36" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">/tmp/classloader/a/b/c/Child.class</text></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">JVM · 类加载流程</text>
+<rect x="110" y="235" width="350" height="210" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="285" y="325" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" text-anchor="middle" font-weight="bold">Child.class</text>
+<text x="285" y="385" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#9C5530" text-anchor="middle">字节码文件</text>
+<circle cx="720" cy="340" r="105" fill="#C36D3F" stroke="#22201B" stroke-width="2.5"/>
+<text x="720" y="328" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" fill="#FBF8F1" text-anchor="middle" font-weight="bold">Class</text>
+<text x="720" y="376" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" fill="#FBF8F1" text-anchor="middle" font-weight="bold">Loader</text>
+<rect x="1070" y="235" width="420" height="210" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="1280" y="325" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" fill="#3E6F91" text-anchor="middle" font-weight="bold">JVM</text>
+<text x="1280" y="385" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#3E6F91" text-anchor="middle">运行时</text>
+<line x1="475" y1="340" x2="598" y2="340" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="835" y1="340" x2="1055" y2="340" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M600 470 C600 595 840 595 840 470" fill="none" stroke="#7D8C6F" stroke-width="10" stroke-linecap="round" marker-end="url(#arrow-reload)"/>
+<text x="720" y="650" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" fill="#22201B" text-anchor="middle" font-weight="bold">检测变更 · 重新加载</text>
+<rect x="220" y="690" width="1160" height="95" rx="20" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="750" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" fill="#22201B" text-anchor="middle">/tmp/classloader/a/b/c/Child.class</text>
+</svg>

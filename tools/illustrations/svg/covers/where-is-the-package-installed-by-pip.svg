@@ -48,7 +48,7 @@
 <text x="150" y="780" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">import my_simple_package</text>
 <rect x="830" y="580" width="660" height="230" rx="22" fill="#DDAA4A" stroke="#22201B" stroke-width="2.5"/>
 <text x="870" y="635" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">Python 中引用</text>
-<text x="870" y="695" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">import my_simple_package.simple_module</text>
+<text x="870" y="695" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">import my_simple_package.simple_module as sm</text>
 <text x="870" y="745" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">print(sm.hello())</text>
 <text x="870" y="785" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="0.75" text-anchor="start" font-weight="normal"># Hello, World!</text>
 </svg>

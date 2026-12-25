@@ -2,7 +2,6 @@
 title: "从单机代理到分布式博弈：彻底吃透 Spring 事务与 Seata 架构演进"
 date: 2026-03-14T12:00:00+09:00
 description: "从Spring @Transactional代理机制与自调用失效，讲到Seata AT分布式事务的取舍与补偿原理。"
-draft: false
 tags: ["Java", "Spring", "分布式事务", "Seata", "架构设计"]
 categories: ["后端开发"]
 images: ["/images/covers/transactional-java.webp"]

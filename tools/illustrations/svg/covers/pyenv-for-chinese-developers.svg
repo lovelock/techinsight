@@ -29,8 +29,8 @@
 <text x="325" y="305" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">系统 3.6.8</text>
 <text x="325" y="350" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.75" text-anchor="middle" font-weight="normal">Rocky Linux 8</text>
 <rect x="150" y="420" width="350" height="120" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
-<text x="325" y="465" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">pyenv 3.12.5</text>
-<text x="325" y="510" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.75" text-anchor="middle" font-weight="normal">多版本管理</text>
+<text x="325" y="465" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">Python 3.12.5</text>
+<text x="325" y="510" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.75" text-anchor="middle" font-weight="normal">pyenv 多版本管理</text>
 <text x="325" y="620" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">pyenv install 3.12</text>
 <line x1="540" y1="440" x2="635" y2="440" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
 <rect x="650" y="230" width="380" height="420" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>

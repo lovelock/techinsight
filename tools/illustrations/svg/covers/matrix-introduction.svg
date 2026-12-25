@@ -46,16 +46,16 @@
 <path d="M 142 425 L 128 425 L 128 565 L 142 565" fill="none" stroke="#22201B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 368 425 L 382 425 L 382 565 L 368 565" fill="none" stroke="#22201B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="198" y="465" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">2</text>
-<text x="312" y="465" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">1</text>
-<text x="198" y="545" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">1</text>
-<text x="312" y="545" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">3</text>
-<text x="260" y="610" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="25" font-weight="700" fill="#9C5530" text-anchor="middle">det(A) = 5</text>
-<text x="260" y="645" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.66">2×3 − 1×1 = 5</text>
+<text x="312" y="465" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">5</text>
+<text x="198" y="545" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">3</text>
+<text x="312" y="545" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" font-weight="700" fill="#22201B" text-anchor="middle">7</text>
+<text x="260" y="610" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="25" font-weight="700" fill="#9C5530" text-anchor="middle">det(A) = −1</text>
+<text x="260" y="645" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.66">2×7 − 5×3 = −1</text>
 <line x1="438" y1="515" x2="518" y2="515" stroke="#9C5530" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-copper)"/>
 <rect x="530" y="350" width="380" height="330" rx="24" fill="#D9E5ED" stroke="#3E6F91" stroke-width="2.5"/>
 <text x="560" y="394" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#3E6F91" text-anchor="start">线性方程组</text>
-<text x="720" y="472" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" font-weight="700" fill="#22201B" text-anchor="middle">2x + y = 5</text>
-<text x="720" y="536" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" font-weight="700" fill="#22201B" text-anchor="middle">x + 3y = 10</text>
+<text x="720" y="472" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" font-weight="700" fill="#22201B" text-anchor="middle">2x + 5y = 1</text>
+<text x="720" y="536" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" font-weight="700" fill="#22201B" text-anchor="middle">3x + 7y = 2</text>
 <rect x="605" y="585" width="230" height="52" rx="16" fill="#FBF8F1" stroke="#3E6F91" stroke-width="2.2"/>
 <text x="720" y="619" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="25" font-weight="700" fill="#3E6F91" text-anchor="middle">A · x = b</text>
 <line x1="918" y1="515" x2="1002" y2="515" stroke="#9C5530" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-copper)"/>
@@ -64,9 +64,9 @@
 <text x="1042" y="462" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="31" font-weight="700" fill="#22201B" text-anchor="start">A x = b</text>
 <text x="1042" y="518" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="31" font-weight="700" fill="#9C5530" text-anchor="start">x = A⁻¹ b</text>
 <line x1="1042" y1="545" x2="1478" y2="545" stroke="#9C5530" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
-<text x="1042" y="588" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#22201B" text-anchor="start">解得 x = 1，y = 3</text>
+<text x="1042" y="588" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#22201B" text-anchor="start">解得 x = 3，y = −1</text>
 <text x="1042" y="626" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">A⁻¹ = (1 / det A) · adj(A)</text>
-<text x="1042" y="658" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">det(A) ≠ 0，所以 A 可逆</text>
+<text x="1042" y="658" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">det(A) = −1 ≠ 0，所以 A 可逆</text>
 <text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">矩阵 · 行列式 · 逆矩阵</text>
 <text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">Linear Algebra</text>
 </svg>

@@ -25,12 +25,12 @@
 <text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Java 时区问题 · LocalDateTime</text>
 <circle cx="360" cy="430" r="150" fill="#FBF8F1" stroke="#22201B" stroke-width="3"/>
 <line x1="360" y1="430" x2="360" y2="330" stroke="#22201B" stroke-width="5" stroke-opacity="1.0"/>
-<line x1="360" y1="430" x2="440" y2="470" stroke="#22201B" stroke-width="5" stroke-opacity="1.0"/>
+<line x1="360" y1="430" x2="360" y2="368" stroke="#22201B" stroke-width="8" stroke-opacity="1.0" stroke-linecap="round"/>
 <circle cx="360" cy="430" r="10" fill="#22201B"/>
 <text x="360" y="650" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="32" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">UTC +0</text>
 <circle cx="1240" cy="430" r="150" fill="#D9E5ED" stroke="#22201B" stroke-width="3"/>
 <line x1="1240" y1="430" x2="1240" y2="330" stroke="#22201B" stroke-width="5" stroke-opacity="1.0"/>
-<line x1="1240" y1="430" x2="1320" y2="470" stroke="#22201B" stroke-width="5" stroke-opacity="1.0"/>
+<line x1="1240" y1="430" x2="1181" y2="464" stroke="#22201B" stroke-width="8" stroke-opacity="1.0" stroke-linecap="round"/>
 <circle cx="1240" cy="430" r="10" fill="#22201B"/>
 <text x="1240" y="650" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="32" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">GMT +8</text>
 <line x1="515" y1="430" x2="665" y2="430" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>

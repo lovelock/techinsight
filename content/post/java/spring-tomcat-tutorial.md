@@ -3,7 +3,6 @@ title: "Springboot使用内置和独立tomcat以及其他思考"
 date: 2020-03-28T12:56:22+08:00
 description: "对比Spring Boot内置Tomcat与独立Tomcat部署war包的方式，并验证热更新中断与Nginx灰度发布。"
 tags: ["Spring Boot", "Tomcat", "Java"]
-draft: false
 categories: ["tech"]
 images: ["/images/covers/spring-tomcat-tutorial.webp"]
 ---

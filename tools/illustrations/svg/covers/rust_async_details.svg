@@ -31,13 +31,12 @@
     <rect x="10" y="10" width="620" height="330" rx="22" fill="#22201B" opacity="0.13"/>
     <rect x="0" y="0" width="620" height="330" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
     <rect x="0" y="0" width="18" height="330" rx="9" fill="#3E6F91"/>
-    <text x="42" y="62" class="mono" font-size="27" font-weight="bold" fill="#3E6F91">[!NOTE] 所有权系统保证</text>
+    <text x="42" y="62" class="mono" font-size="27" font-weight="bold" fill="#3E6F91">所有权系统保证</text>
     <g class="mono" font-size="27" font-weight="bold" fill="#22201B">
       <text x="42" y="130">1. 要么有一个可变引用 &amp;mut T</text>
       <text x="42" y="186">2. 要么有多个不可变引用 &amp;T</text>
       <text x="42" y="242">3. 两者不能同时存在</text>
     </g>
-    <rect x="42" y="270" width="380" height="13" rx="6" fill="#22201B" opacity="0.18"/>
   </g>
 
   <!-- data box left -->

@@ -1,4 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="145" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="60" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">三个核心注解的差异</text><rect x="165" y="285" width="360" height="250" rx="24" fill="#C36D3F" stroke="#22201B" stroke-width="4"/><text x="345" y="435" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">@Configuration</text><rect x="620" y="285" width="360" height="250" rx="24" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="800" y="435" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">@Service</text><rect x="1075" y="285" width="360" height="250" rx="24" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="1255" y="435" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" font-weight="bold" fill="#7D8C6F" text-anchor="middle" letter-spacing="0">@Component</text><circle cx="800" cy="690" r="70" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="800" y="705" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="bold" fill="#9C5530" text-anchor="middle" letter-spacing="0">CGLIB</text><path d="M800 550 L800 610" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="800,610 789.5,590.7 810.5,590.7" fill="#22201B"/><path d="M165 610 L165 690 L430 690" fill="none" stroke="#22201B" stroke-width="8" stroke-linecap="round"/><path d="M1075 610 L1075 690 L1170 690" fill="none" stroke="#22201B" stroke-width="8" stroke-linecap="round"/><text x="800" y="805" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">配置类 · 业务层 · 通用组件</text></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Spring Boot · 三个核心注解</text>
+<rect x="150" y="210" width="380" height="210" rx="22" fill="#C36D3F" stroke="#22201B" stroke-width="2.5"/>
+<text x="340" y="330" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" fill="#FBF8F1" text-anchor="middle" font-weight="bold">@Configuration</text>
+<rect x="610" y="210" width="380" height="210" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="330" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" fill="#3E6F91" text-anchor="middle" font-weight="bold">@Service</text>
+<rect x="1070" y="210" width="380" height="210" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1260" y="330" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" fill="#5D6B4E" text-anchor="middle" font-weight="bold">@Component</text>
+<line x1="340" y1="435" x2="340" y2="500" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="340" cy="590" r="80" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="340" y="582" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#9C5530" text-anchor="middle" font-weight="bold">CGLIB</text>
+<text x="340" y="618" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#9C5530" text-anchor="middle" font-weight="bold">代理</text>
+<line x1="800" y1="435" x2="800" y2="520" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="625" y="535" width="350" height="100" rx="18" fill="#FBF8F1" stroke="#3E6F91" stroke-width="2.5"/>
+<text x="800" y="578" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#3E6F91" text-anchor="middle" font-weight="bold">直接实例化</text>
+<text x="800" y="615" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" text-anchor="middle">无 CGLIB 代理</text>
+<line x1="1260" y1="435" x2="1260" y2="520" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1085" y="535" width="350" height="100" rx="18" fill="#FBF8F1" stroke="#5D6B4E" stroke-width="2.5"/>
+<text x="1260" y="578" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#5D6B4E" text-anchor="middle" font-weight="bold">直接实例化</text>
+<text x="1260" y="615" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" text-anchor="middle">无 CGLIB 代理</text>
+<text x="800" y="765" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" fill="#22201B" text-anchor="middle" font-weight="bold">仅 @Configuration 生成 CGLIB 代理</text>
+</svg>

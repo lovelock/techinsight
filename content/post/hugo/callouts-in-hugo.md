@@ -18,7 +18,7 @@ Callout 是一种用于突出显示重要信息的设计元素，通常以框的
 
 OINK 主题直接支持 GitHub 风格的引用块 Callout 语法，不需要额外安装或编写 shortcode。你只需要在普通的 Markdown 引用块第一行写上类型标记，例如 `[!NOTE]`，主题就会自动渲染出对应的 Callout 样式。
 
-支持的类型有：
+常用的类型有：
 
 - `[!NOTE]`：普通提示或补充说明
 - `[!TIP]`：实用技巧或建议
@@ -26,6 +26,8 @@ OINK 主题直接支持 GitHub 风格的引用块 Callout 语法，不需要额�
 - `[!WARNING]`：警告与风险提示
 - `[!CAUTION]`：需要谨慎对待的操作
 - `[!QUESTION]`：问题或待确认事项
+
+此外还支持 `[!SUCCESS]`、`[!DANGER]`、`[!EXAMPLE]`、`[!QUOTE]` 和 `[!DETAILS]`。
 
 ### 基本写法
 

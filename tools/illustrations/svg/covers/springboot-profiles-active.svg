@@ -1,4 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="145" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="60" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Spring Boot Profiles</text><rect x="160" y="265" width="1280" height="150" rx="24" fill="#22201B" stroke="#22201B" stroke-width="4"/><text x="210" y="360" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="40" font-weight="normal" fill="#FBF8F1" text-anchor="start" letter-spacing="0">export SPRING_PROFILES_ACTIVE=prod,web</text><rect x="260" y="515" width="300" height="150" rx="24" fill="#C36D3F" stroke="#22201B" stroke-width="4"/><text x="410" y="610" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">prod</text><circle cx="410" cy="715" r="26" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><line x1="410" y1="715" x2="410" y2="695" stroke="#22201B" stroke-width="7" stroke-linecap="round"/><rect x="650" y="515" width="300" height="150" rx="24" fill="#3E6F91" stroke="#22201B" stroke-width="4"/><text x="800" y="610" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">web</text><circle cx="800" cy="715" r="26" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><line x1="800" y1="715" x2="800" y2="695" stroke="#22201B" stroke-width="7" stroke-linecap="round"/><rect x="1040" y="515" width="300" height="150" rx="24" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="1190" y="610" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">dev</text><circle cx="1190" cy="715" r="26" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><line x1="1190" y1="715" x2="1190" y2="695" stroke="#22201B" stroke-width="7" stroke-linecap="round"/><text x="800" y="805" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">环境变量始终可靠</text></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Spring Boot · Profiles 配置</text>
+<rect x="120" y="190" width="1360" height="140" rx="22" fill="#22201B" stroke="#22201B" stroke-width="2.5"/>
+<text x="170" y="278" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" fill="#FBF8F1" text-anchor="start">export SPRING_PROFILES_ACTIVE=prod,web</text>
+<rect x="170" y="400" width="360" height="180" rx="22" fill="#C36D3F" stroke="#22201B" stroke-width="2.5"/>
+<text x="350" y="502" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#FBF8F1" text-anchor="middle" font-weight="bold">prod</text>
+<rect x="620" y="400" width="360" height="180" rx="22" fill="#3E6F91" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="502" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#FBF8F1" text-anchor="middle" font-weight="bold">web</text>
+<rect x="1070" y="400" width="360" height="180" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1250" y="502" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" text-anchor="middle" font-weight="bold">dev</text>
+<rect x="295" y="625" width="110" height="54" rx="27" fill="#C36D3F" stroke="#22201B" stroke-width="2.5"/>
+<circle cx="378" cy="652" r="20" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="350" y="730" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#9C5530" text-anchor="middle" font-weight="bold">已激活</text>
+<rect x="745" y="625" width="110" height="54" rx="27" fill="#3E6F91" stroke="#22201B" stroke-width="2.5"/>
+<circle cx="828" cy="652" r="20" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="730" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#3E6F91" text-anchor="middle" font-weight="bold">已激活</text>
+<rect x="1195" y="625" width="110" height="54" rx="27" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<circle cx="1222" cy="652" r="20" fill="#22201B"/>
+<text x="1250" y="730" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="0.55" text-anchor="middle">未激活</text>
+<text x="800" y="795" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" text-anchor="middle">环境变量始终可靠</text>
+</svg>

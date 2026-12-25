@@ -1,4 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="145" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="58" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Spring 事务与 Seata 演进</text><rect x="140" y="285" width="380" height="165" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="330" y="380" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">DB1</text><rect x="1080" y="285" width="380" height="165" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="1270" y="380" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" font-weight="bold" fill="#7D8C6F" text-anchor="middle" letter-spacing="0">DB2</text><circle cx="800" cy="430" r="105" fill="#C36D3F" stroke="#22201B" stroke-width="4"/><text x="800" y="420" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">Seata</text><text x="800" y="470" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">AT</text><path d="M530 365 L680 395" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="680,395 659.0,401.6 663.1,380.9" fill="#22201B"/><path d="M920 395 L1070 365" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="1070,365 1053.1,379.1 1049.0,358.4" fill="#22201B"/><rect x="190" y="565" width="420" height="150" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="400" y="655" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="36" font-weight="normal" fill="#9C5530" text-anchor="middle" letter-spacing="0">undo_log</text><rect x="990" y="565" width="420" height="150" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="1200" y="655" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="36" font-weight="normal" fill="#9C5530" text-anchor="middle" letter-spacing="0">undo_log</text><path d="M400 565 L400 470" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="400,470 410.5,489.3 389.5,489.3" fill="#22201B"/><path d="M1200 565 L1200 470" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="1200,470 1210.5,489.3 1189.5,489.3" fill="#22201B"/><text x="800" y="790" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">本地提交 + 反向补偿 + 全局锁</text></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">分布式事务 · Seata AT 演进</text>
+<rect x="110" y="300" width="390" height="150" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="305" y="392" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#3E6F91" text-anchor="middle" font-weight="bold">DB1</text>
+<rect x="1100" y="300" width="390" height="150" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1295" y="392" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#5D6B4E" text-anchor="middle" font-weight="bold">DB2</text>
+<circle cx="800" cy="415" r="105" fill="#C36D3F" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="405" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" fill="#FBF8F1" text-anchor="middle" font-weight="bold">Seata</text>
+<text x="800" y="455" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#FBF8F1" text-anchor="middle" font-weight="bold">AT</text>
+<line x1="515" y1="375" x2="690" y2="398" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1085" y1="375" x2="910" y2="398" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="580" width="390" height="140" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="305" y="663" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" fill="#9C5530" text-anchor="middle">undo_log</text>
+<rect x="1100" y="580" width="390" height="140" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1295" y="663" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="34" fill="#9C5530" text-anchor="middle">undo_log</text>
+<line x1="305" y1="562" x2="305" y2="465" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1295" y1="562" x2="1295" y2="465" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="800" y="790" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.72" text-anchor="middle">本地提交 + 反向补偿 + 全局锁</text>
+</svg>

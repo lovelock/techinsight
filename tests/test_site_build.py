@@ -71,11 +71,16 @@ class SiteBuildTest(unittest.TestCase):
 
         comments = cfg["params"].get("comments")
         assert not comments or not comments.get("enable")
+
         passthrough = (
             cfg["markup"]["goldmark"].get("extensions", {}).get("passthrough", {})
         )
+        assert passthrough.get("enable") is True
         delimiters = passthrough.get("delimiters", {})
-        assert "$" not in str(delimiters)
+        assert delimiters["block"] == [[r"\[", r"\]"], ["$$", "$$"]]
+        assert delimiters["inline"] == [[r"\(", r"\)"]]
+        # Single-dollar math is intentionally unsupported.
+        assert all(item not in ("$", "$$") for item in delimiters["inline"])
 
     def test_stack_files_removed(self) -> None:
         removed = [
@@ -101,6 +106,20 @@ class SiteBuildTest(unittest.TestCase):
         ]:
             with self.subTest(favicon=favicon):
                 assert (ROOT / favicon).exists(), f"{favicon} should be retained"
+
+    def test_math_pages_render_katex(self) -> None:
+        destination = build_site()
+        math_pages = [
+            "p/线性代数快速入门从矩阵到线性方程组用例子看懂核心概念/index.html",
+            "p/java基础/index.html",
+            "p/深度解构-flink2000-并行度下的性能延迟与一致性博弈/index.html",
+        ]
+        for relative in math_pages:
+            with self.subTest(page=relative):
+                html = (destination / relative).read_text(encoding="utf-8")
+                assert 'class="katex"' in html, f"{relative} did not render KaTeX"
+                assert r"\(" not in html, f"{relative} leaked inline LaTeX source"
+                assert "$$" not in html, f"{relative} leaked block LaTeX source"
 
     def test_build_site(self) -> None:
         destination = build_site()

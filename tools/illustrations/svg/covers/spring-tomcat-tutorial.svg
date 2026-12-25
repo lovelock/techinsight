@@ -1,4 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="145" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="58" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">内置 Tomcat 与独立部署</text><rect x="105" y="325" width="300" height="230" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="255" y="420" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="46" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">Nginx</text><text x="255" y="480" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="normal" fill="#3E6F91" text-anchor="middle" letter-spacing="0">反向代理</text><rect x="535" y="245" width="430" height="470" rx="28" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="750" y="315" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="46" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">Tomcat</text><rect x="590" y="355" width="150" height="130" rx="16" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="665" y="430" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" font-weight="bold" fill="#9C5530" text-anchor="middle" letter-spacing="0">v1</text><rect x="760" y="355" width="150" height="130" rx="16" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="835" y="430" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">v2</text><rect x="590" y="535" width="320" height="120" rx="16" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/><text x="750" y="608" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="30" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">webapps / war</text><rect x="1100" y="325" width="390" height="230" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="1295" y="415" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">灰度发布</text><text x="1295" y="475" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" font-weight="normal" fill="#9C5530" text-anchor="middle" letter-spacing="0">逐步切流</text><path d="M420 440 L520 440" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="520,440 500.7,450.5 500.7,429.5" fill="#22201B"/><path d="M980 440 L1085 440" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="1085,440 1065.7,450.5 1065.7,429.5" fill="#22201B"/></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Spring Boot · 内置 Tomcat 与独立部署</text>
+<rect x="100" y="345" width="290" height="220" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="245" y="440" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#3E6F91" text-anchor="middle" font-weight="bold">Nginx</text>
+<text x="245" y="495" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#3E6F91" text-anchor="middle">反向代理</text>
+<rect x="500" y="225" width="480" height="470" rx="24" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="740" y="295" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" text-anchor="middle" font-weight="bold">Tomcat</text>
+<rect x="550" y="335" width="170" height="130" rx="16" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="635" y="414" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" fill="#9C5530" text-anchor="middle" font-weight="bold">v1</text>
+<rect x="760" y="335" width="170" height="130" rx="16" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="845" y="414" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" fill="#3E6F91" text-anchor="middle" font-weight="bold">v2</text>
+<rect x="550" y="505" width="380" height="120" rx="16" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="740" y="578" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="28" fill="#22201B" text-anchor="middle">webapps / war</text>
+<rect x="1140" y="345" width="360" height="220" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1320" y="440" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" fill="#22201B" text-anchor="middle" font-weight="bold">灰度发布</text>
+<text x="1320" y="495" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#9C5530" text-anchor="middle">逐步切流</text>
+<line x1="405" y1="455" x2="480" y2="455" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="995" y1="455" x2="1120" y2="455" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

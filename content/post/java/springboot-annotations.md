@@ -5,7 +5,6 @@ description: "辨析Spring Boot中@Configuration、@Service与@Component的语�
 categories: ["Spring Boot", "后端开发"]
 tags: ["Spring Boot", "注解", "IoC容器", "CGLIB代理", "Bean管理"]
 images: ["/images/covers/springboot-annotations.webp"]
-draft: false
 ---
 
 ## 引言

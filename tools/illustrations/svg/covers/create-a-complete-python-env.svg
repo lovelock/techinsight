@@ -67,22 +67,25 @@
 <path d="M 836 520 C 884 520 884 430 924 430" fill="none" stroke="#9C5530" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-copper)"/>
 <path d="M 836 520 C 884 520 884 610 924 610" fill="none" stroke="#9C5530" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-copper)"/>
 <rect x="930" y="345" width="580" height="165" rx="22" fill="#F2D9C8" stroke="#9C5530" stroke-width="2.5"/>
-<text x="962" y="392" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="25" font-weight="700" fill="#9C5530" text-anchor="start">工具链选择</text>
-<rect x="960" y="412" width="150" height="46" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
-<text x="1035.0" y="442" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#22201B" text-anchor="middle">PyInstaller</text>
-<rect x="1122" y="412" width="108" height="46" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
-<text x="1176.0" y="442" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#22201B" text-anchor="middle">Nuitka</text>
-<rect x="1242" y="412" width="148" height="46" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
-<text x="1316.0" y="442" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#22201B" text-anchor="middle">PyOxidizer</text>
-<rect x="1402" y="412" width="78" height="46" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
-<text x="1441.0" y="442" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#22201B" text-anchor="middle">shiv</text>
-<text x="962" y="492" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">打包成单个可执行文件，或封装成独立归档</text>
+<text x="962" y="385" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#9C5530" text-anchor="start">工具链选择</text>
+<rect x="960" y="398" width="154" height="42" rx="13" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
+<text x="1037.0" y="425" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="700" fill="#22201B" text-anchor="middle">PyInstaller</text>
+<rect x="1120" y="398" width="92" height="42" rx="13" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
+<text x="1166.0" y="425" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="700" fill="#22201B" text-anchor="middle">Nuitka</text>
+<rect x="1218" y="398" width="138" height="42" rx="13" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
+<text x="1287.0" y="425" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="700" fill="#22201B" text-anchor="middle">PyOxidizer</text>
+<rect x="1362" y="398" width="78" height="42" rx="13" fill="#FBF8F1" stroke="#9C5530" stroke-width="2"/>
+<text x="1401.0" y="425" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="700" fill="#22201B" text-anchor="middle">shiv</text>
+<text x="962" y="470" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">PyInstaller / Nuitka / PyOxidizer：独立单文件</text>
+<text x="962" y="496" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="700" fill="#9C5530" text-anchor="start">shiv：.pyz 不含解释器，需配合 Docker 运行</text>
 <rect x="930" y="535" width="580" height="160" rx="22" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
-<text x="962" y="582" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="25" font-weight="700" fill="#22201B" text-anchor="start">最终产物</text>
-<rect x="962" y="602" width="210" height="54" rx="14" fill="#22201B" stroke="#22201B" stroke-width="2"/>
-<text x="1067" y="638" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="25" font-weight="700" fill="#DDAA4A" text-anchor="middle">$ ./myapp</text>
-<circle cx="1206" cy="629" r="16" fill="#7D8C6F"/><path d="M 1198.8 629.3 L 1204.7 635.1 L 1214.3 623.6" fill="none" stroke="#FBF8F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1232" y="638" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#22201B" text-anchor="start">解压即可运行</text>
-<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">PyInstaller · Nuitka · PyOxidizer</text>
+<text x="962" y="573" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="23" font-weight="700" fill="#22201B" text-anchor="start">交付形态</text>
+<rect x="962" y="585" width="280" height="40" rx="12" fill="#22201B" stroke="#22201B" stroke-width="2"/>
+<text x="1102" y="612" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#DDAA4A" text-anchor="middle">$ ./myapp</text>
+<text x="1264" y="612" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#22201B" text-anchor="start">独立可执行文件</text>
+<rect x="962" y="637" width="280" height="40" rx="12" fill="#FBF8F1" stroke="#7D8C6F" stroke-width="2"/>
+<text x="1102" y="664" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="15" font-weight="700" fill="#22201B" text-anchor="middle">docker run -it my_app_image</text>
+<text x="1264" y="664" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" fill="#22201B" text-anchor="start">shiv 需搭配 Docker</text>
+<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">PyInstaller · Nuitka · PyOxidizer · shiv</text>
 <text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">Portable Python</text>
 </svg>

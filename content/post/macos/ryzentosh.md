@@ -3,7 +3,7 @@ title: "AMD黑苹果的装机经验"
 date: 2020-03-29T10:49:38+08:00
 description: "记录在 AMD 3600 与 B450 平台上组装黑苹果的硬件选型、OpenCore 安装流程，以及免 U 盘启动和遗留问题的处理经验。"
 categories: ["macOS"]
-tags: ["amd", "hackintosh", "macOS", "OpenCore"]
+tags: ["AMD", "hackintosh", "macOS", "OpenCore"]
 images:
   - /images/covers/ryzentosh.webp
 ---

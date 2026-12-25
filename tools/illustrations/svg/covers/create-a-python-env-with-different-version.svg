@@ -52,22 +52,22 @@
 <text x="599" y="459" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#3E6F91" text-anchor="middle">3.12</text>
 <line x1="670" y1="450" x2="702" y2="450" stroke="#22201B" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
 <rect x="716" y="422" width="118" height="56" rx="14" fill="#F2D9C8" stroke="#9C5530" stroke-width="2.5"/>
-<text x="775" y="459" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#9C5530" text-anchor="middle">3.8</text>
-<text x="540" y="540" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" font-weight="700" fill="#9C5530" text-anchor="start">$ pyenv shell 3.8</text>
+<text x="775" y="459" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#9C5530" text-anchor="middle">3.8.12</text>
+<text x="540" y="540" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" font-weight="700" fill="#9C5530" text-anchor="start">$ pyenv shell 3.8.12</text>
 <line x1="918" y1="468" x2="952" y2="468" stroke="#9C5530" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-copper)"/>
 <rect x="960" y="350" width="550" height="370" rx="24" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="3"/>
-<text x="992" y="398" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="700" fill="#22201B" text-anchor="start">独立虚拟环境 venv</text>
+<text x="992" y="398" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="700" fill="#22201B" text-anchor="start">独立虚拟环境 myenv</text>
 <text x="992" y="432" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.7">解释器与依赖单独隔离</text>
 <rect x="990" y="452" width="490" height="172" rx="16" fill="#FBF8F1" stroke="#7D8C6F" stroke-width="2"/>
-<text x="1020" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="25" font-weight="700" fill="#9C5530" text-anchor="start">Python 3.8</text>
+<text x="1020" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="25" font-weight="700" fill="#9C5530" text-anchor="start">Python 3.8.12</text>
 <text x="1020" y="544" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">site-packages/ 独立依赖</text>
 <text x="1020" y="590" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">不污染系统 Python 3.12</text>
-<text x="992" y="674" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="start">$ source venv/bin/activate</text>
-<text x="992" y="704" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">进入隔离环境，再运行项目</text>
+<text x="992" y="670" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="700" fill="#22201B" text-anchor="start">$ python -m venv myenv</text>
+<text x="992" y="706" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="700" fill="#22201B" text-anchor="start">$ source myenv/bin/activate</text>
 <rect x="90" y="610" width="820" height="110" rx="20" fill="#FBF8F1" stroke="#22201B" stroke-width="2.2"/>
 <circle cx="140" cy="665" r="24" fill="#F2D9C8" stroke="#9C5530" stroke-width="2.5"/><path d="M 129.2 665.5 L 138.1 674.1 L 152.5 656.8" fill="none" stroke="#9C5530" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="185" y="658" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#22201B" text-anchor="start">不同项目各用各的依赖</text>
 <text x="185" y="692" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">切换版本不污染系统环境</text>
-<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">$ pyenv shell 3.8 · source venv/bin/activate</text>
+<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">$ pyenv shell 3.8.12 · source myenv/bin/activate</text>
 <text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">版本隔离</text>
 </svg>

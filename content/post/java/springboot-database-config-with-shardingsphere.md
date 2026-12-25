@@ -292,7 +292,7 @@ public class EmployeeController {
 [Employee(id=8, name=John, age=13), Employee(id=8, name=John, age=13), Employee(id=8, name=John, age=13), Employee(id=8, name=John, age=13), Employee(id=8, name=John, age=13), Employee(id=8, name=John, age=13), Employee(id=8, name=John, age=13)]
 ```
 
-这和我们理解的 Json 是有区别的，更多信息可以参考[实现 toJson() 方法](https://blog.happyhacker.fun/post/java/to-string-implementation/)
+这和我们理解的 Json 是有区别的，更多信息可以参考[实现 toJson() 方法](/p/实现-tojson-方法/)
 
 ### JPA和MyBatis
 

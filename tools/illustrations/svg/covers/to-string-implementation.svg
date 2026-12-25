@@ -1,4 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#F3EEE4"/>
-<rect x="48" y="48" width="1504" height="804" rx="28" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
-<text x="800" y="145" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="62" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">实现 toJson() 方法</text><rect x="160" y="285" width="430" height="330" rx="24" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="375" y="420" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="48" font-weight="bold" fill="#22201B" text-anchor="middle" letter-spacing="0">POJO</text><text x="375" y="485" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="36" font-weight="normal" fill="#9C5530" text-anchor="middle" letter-spacing="0">Employee</text><text x="375" y="550" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">toString() ≠ JSON</text><rect x="1010" y="285" width="430" height="330" rx="24" fill="#D9E5ED" stroke="#22201B" stroke-width="4"/><text x="1225" y="405" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="64" font-weight="bold" fill="#3E6F91" text-anchor="middle" letter-spacing="0">{</text><text x="1225" y="485" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="38" font-weight="normal" fill="#3E6F91" text-anchor="middle" letter-spacing="0">"id": 1</text><text x="1225" y="550" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="38" font-weight="normal" fill="#3E6F91" text-anchor="middle" letter-spacing="0">"name": null</text><path d="M610 450 L990 450" stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none"/><polygon points="990,450 970.7,460.5 970.7,439.5" fill="#22201B"/><circle cx="800" cy="675" r="66" fill="#7D8C6F" stroke="#22201B" stroke-width="4"/><text x="800" y="690" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" font-weight="bold" fill="#FBF8F1" text-anchor="middle" letter-spacing="0">Gson</text><rect x="450" y="620" width="240" height="110" rx="20" fill="#E1E7D8" stroke="#22201B" stroke-width="4"/><text x="570" y="685" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="normal" fill="#22201B" text-anchor="middle" letter-spacing="0">@ExtensionMethod</text><rect x="890" y="620" width="260" height="110" rx="20" fill="#F2D9C8" stroke="#22201B" stroke-width="4"/><text x="1020" y="685" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="bold" fill="#9C5530" text-anchor="middle" letter-spacing="0">Lombok</text></svg>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+  <marker id="arrow-reload" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Java · 实现 toJson() 方法</text>
+<rect x="120" y="220" width="560" height="360" rx="24" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="400" y="335" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="46" fill="#22201B" text-anchor="middle" font-weight="bold">POJO</text>
+<text x="400" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="32" fill="#9C5530" text-anchor="middle">Employee</text>
+<text x="400" y="465" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" text-anchor="middle">toString() ≠ JSON</text>
+<rect x="920" y="220" width="560" height="360" rx="24" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="1200" y="320" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" fill="#3E6F91" text-anchor="middle" font-weight="bold">{</text>
+<text x="1200" y="390" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="32" fill="#3E6F91" text-anchor="middle">"id": 1,</text>
+<text x="1200" y="450" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="32" fill="#3E6F91" text-anchor="middle">"name": null</text>
+<text x="1200" y="520" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="44" fill="#3E6F91" text-anchor="middle" font-weight="bold">}</text>
+<line x1="700" y1="400" x2="890" y2="400" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="415" y="630" width="280" height="100" rx="20" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="555" y="692" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" fill="#5D6B4E" text-anchor="middle" font-weight="bold">Gson</text>
+<text x="740" y="696" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" text-anchor="middle" font-weight="bold">+</text>
+<rect x="785" y="630" width="400" height="100" rx="20" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="985" y="690" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" text-anchor="middle">Lombok @ExtensionMethod</text>
+</svg>

@@ -42,10 +42,10 @@
 <rect x="1020" y="200" width="440" height="460" rx="22" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
 <text x="1060" y="252" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="bold">about:config</text>
 <rect x="1050" y="285" width="380" height="110" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="1070" y="325" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">mousewheel.with_meta</text>
+<text x="1070" y="325" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">mousewheel.with_meta.action</text>
 <text x="1070" y="368" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#9C5530" fill-opacity="1.0" text-anchor="start" font-weight="bold">3 → 0</text>
 <rect x="1050" y="415" width="380" height="110" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="1070" y="455" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">mousewheel.with_control</text>
+<text x="1070" y="455" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">mousewheel.with_control.action</text>
 <text x="1070" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#9C5530" fill-opacity="1.0" text-anchor="start" font-weight="bold">3 → 0</text>
 <text x="1060" y="590" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">改完立即生效，无需重启</text>
 <text x="800" y="750" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">关闭 Cmd / Ctrl + 鼠标滚轮缩放网页</text>

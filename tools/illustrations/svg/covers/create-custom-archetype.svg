@@ -31,8 +31,7 @@
   <circle cx="152" cy="219" r="8" fill="#C36D3F" stroke="#22201B" stroke-width="3"/>
   <circle cx="180" cy="219" r="8" fill="#DDAA4A" stroke="#22201B" stroke-width="3"/>
   <circle cx="208" cy="219" r="8" fill="#7D8C6F" stroke="#22201B" stroke-width="3"/>
-  <text x="164" y="310" class="mono" font-size="23" fill="#FBF8F1">$ mvn archetype</text>
-  <text x="192" y="346" class="mono" font-size="23" fill="#DDAA4A">  create-from-project</text>
+  <text x="164" y="324" class="mono" font-size="21" fill="#FBF8F1">$ mvn archetype:create-from-project</text>
   <text x="164" y="410" class="mono" font-size="23" fill="#FBF8F1">$ mvn clean install</text>
   <rect x="164" y="448" width="180" height="8" rx="4" fill="#FBF8F1" opacity="0.25"/>
   <rect x="164" y="472" width="240" height="8" rx="4" fill="#FBF8F1" opacity="0.25"/>

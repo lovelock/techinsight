@@ -39,12 +39,13 @@
 <text x="575" y="392" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">README.md  src/</text>
 <text x="575" y="434" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">$ brew install iterm2</text>
 <rect x="1010" y="205" width="450" height="300" rx="22" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="1050" y="255" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="bold">Preferences</text>
-<text x="1050" y="300" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.8" text-anchor="start" font-weight="normal">搜索区域高亮设置</text>
-<text x="1050" y="355" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">外框高亮提示</text>
-<rect x="1300" y="330" width="100" height="48" rx="24" fill="#22201B" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<circle cx="1324" cy="354" r="18" fill="#FBF8F1"/>
-<text x="1050" y="405" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" fill="#22201B" fill-opacity="0.8" text-anchor="start" font-weight="normal">关闭后不再自动出现</text>
+<text x="1050" y="255" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="bold">Settings</text>
+<text x="1050" y="300" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.8" text-anchor="start" font-weight="normal">General &gt; Selection</text>
+<rect x="1050" y="326" width="26" height="26" rx="5" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<path d="M1056,339 l6,6 l13,-15" fill="none" stroke="#9C5530" stroke-width="4"/>
+<text x="1090" y="346" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">Clicking on a command selects it</text>
+<text x="1090" y="374" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">to restrict Find and Filter</text>
+<text x="1050" y="450" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="0.8" text-anchor="start" font-weight="normal">取消勾选即可关闭该行为</text>
 <circle cx="1400" cy="250" r="26" fill="#DDAA4A" stroke="#22201B" stroke-width="2.5"/>
 <circle cx="1400" cy="250" r="10" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
 <line x1="1400" y1="214" x2="1400" y2="226" stroke="#22201B" stroke-width="2"/>
@@ -52,7 +53,7 @@
 <line x1="1364" y1="250" x2="1376" y2="250" stroke="#22201B" stroke-width="2"/>
 <line x1="1424" y1="250" x2="1436" y2="250" stroke="#22201B" stroke-width="2"/>
 <rect x="1010" y="545" width="450" height="125" rx="20" fill="#F2D9C8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="1235" y="590" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">点一下出现外框</text>
-<text x="1235" y="630" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">再点一下消失 → 关掉</text>
+<text x="1235" y="590" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">搜索范围限制在命令选区</text>
+<text x="1235" y="630" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">展示方式很恼人 → 取消勾选</text>
 <text x="800" y="760" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="0.8" text-anchor="middle" font-weight="normal">该功能用于把搜索高亮限制在选定区域，但展示方式很恼人</text>
 </svg>

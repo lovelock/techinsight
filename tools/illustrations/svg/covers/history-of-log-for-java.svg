@@ -23,18 +23,15 @@
 <rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
 <rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
 <text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Java 日志框架演化</text>
-<rect x="160" y="250" width="270" height="110" rx="20" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="295" y="316" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="38" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">JUL</text>
-<rect x="490" y="250" width="270" height="110" rx="20" fill="#F2D9C8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="625" y="316" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="38" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Log4j</text>
-<rect x="820" y="250" width="270" height="110" rx="20" fill="#DDAA4A" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="955" y="316" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="38" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Log4j2</text>
-<rect x="1150" y="250" width="270" height="110" rx="20" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
-<text x="1285" y="316" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="36" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Logback</text>
-<line x1="295" y1="360" x2="700" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
-<line x1="625" y1="360" x2="760" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
-<line x1="955" y1="360" x2="840" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
-<line x1="1285" y1="360" x2="900" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<rect x="170" y="250" width="330" height="110" rx="20" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="335" y="318" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="40" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">JUL</text>
+<rect x="635" y="250" width="330" height="110" rx="20" fill="#F2D9C8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="318" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="40" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Log4j</text>
+<rect x="1100" y="250" width="330" height="110" rx="20" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="1265" y="318" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="38" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Logback</text>
+<line x1="335" y1="360" x2="700" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<line x1="800" y1="360" x2="800" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<line x1="1265" y1="360" x2="900" y2="538" stroke="#22201B" stroke-width="3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
 <rect x="610" y="540" width="380" height="110" rx="20" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="3"/>
 <text x="800" y="608" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="38" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">SLF4J 门面</text>
 <line x1="800" y1="650" x2="800" y2="708" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>

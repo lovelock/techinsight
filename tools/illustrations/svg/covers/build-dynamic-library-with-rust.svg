@@ -39,7 +39,7 @@
 <rect x="710" y="400" width="350" height="120" rx="14" fill="#E1E7D8" stroke="#22201B" stroke-width="2"/>
 <text x="885" y="445" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">add_numbers</text>
 <text x="885" y="480" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">create_greeting</text>
-<text x="885" y="550" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">ABI 稳定 · 内存安全</text>
+<text x="885" y="550" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">C ABI 导出 · 跨界需谨慎</text>
 <line x1="1110" y1="365" x2="1210" y2="365" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
 <rect x="1230" y="165" width="260" height="410" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
 <text x="1360" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">C 调用方</text>

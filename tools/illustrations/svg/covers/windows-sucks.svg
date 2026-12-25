@@ -67,9 +67,9 @@
 <circle cx="1150" cy="527" r="27" fill="#22201B" stroke="#FBF8F1" stroke-width="3"/>
 <text x="1150" y="535" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#FBF8F1" text-anchor="middle">VS</text>
 <rect x="790" y="556" width="720" height="158" rx="24" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
-<text x="822" y="604" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="27" font-weight="700" fill="#7D8C6F" text-anchor="start">稳定省心的日常</text>
-<text x="822" y="648" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="500" fill="#22201B" text-anchor="start">合盖休眠 · 唤醒即用 · 少打扰</text>
-<text x="822" y="684" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">一台让人安心的主力机</text>
-<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">Windows 11 · 日常使用</text>
-<text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">真实体验</text>
+<text x="822" y="604" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="27" font-weight="700" fill="#22201B" text-anchor="start">macOS 也有自己的糟心</text>
+<text x="822" y="646" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">睡眠唤醒失败 · WindowServer 崩溃 · 电池鼓包</text>
+<text x="822" y="682" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">先问能不能用，再问好不好用</text>
+<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">Windows 11 · macOS · 真实体验</text>
+<text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">各有各的糟心</text>
 </svg>

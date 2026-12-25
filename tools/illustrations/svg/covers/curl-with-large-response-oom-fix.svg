@@ -49,7 +49,7 @@
 <line x1="166" y1="522" x2="318" y2="522" stroke="#3E6F91" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
 <line x1="166" y1="552" x2="278" y2="552" stroke="#3E6F91" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
 <text x="243" y="620" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#3E6F91" text-anchor="middle">Response Body</text>
-<text x="243" y="654" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">大文件 / 大 JSON</text>
+<text x="243" y="654" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">大文件响应（&gt; 1 GB）</text>
 <line x1="428" y1="520" x2="542" y2="520" stroke="#9C5530" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-copper)"/>
 <rect x="550" y="350" width="480" height="340" rx="24" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
 <text x="582" y="398" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" font-weight="700" fill="#22201B" text-anchor="start">PHP cURL</text>
@@ -57,7 +57,7 @@
 <text x="600" y="466" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#9C5530" text-anchor="start">CURLOPT_RETURNTRANSFER =&gt; true</text>
 <text x="600" y="502" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">整个响应留在内存 → 容易 OOM</text>
 <rect x="580" y="552" width="420" height="105" rx="16" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
-<text x="600" y="594" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="start">CURLOPT_FILE =&gt; $fp</text>
+<text x="600" y="594" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="start">CURLOPT_FILE =&gt; $fh</text>
 <text x="600" y="631" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="start">边接收边写入文件，内存占用稳定</text>
 <line x1="1038" y1="520" x2="1142" y2="520" stroke="#9C5530" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-copper)"/>
 <rect x="1150" y="350" width="360" height="340" rx="24" fill="#FBF8F1" stroke="#7D8C6F" stroke-width="2.5"/>
@@ -66,7 +66,7 @@
 <path d="M 1285 435 L 1285 465 L 1315 465" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="1228" y1="498" x2="1292" y2="498" stroke="#3E6F91" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
 <line x1="1228" y1="524" x2="1278" y2="524" stroke="#3E6F91" stroke-width="3.5" stroke-linecap="round" opacity="0.4"/>
-<text x="1334" y="486" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="start">large.json</text>
+<text x="1334" y="486" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#22201B" text-anchor="start">output.dat</text>
 <text x="1334" y="520" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">磁盘文件</text>
 <rect x="1195" y="602" width="270" height="52" rx="26" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
 <circle cx="1228" cy="628" r="15" fill="#7D8C6F"/><path d="M 1221.2 628.3 L 1226.8 633.7 L 1235.8 622.9" fill="none" stroke="#FBF8F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
