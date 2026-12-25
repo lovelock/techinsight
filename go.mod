@@ -1,5 +1,5 @@
-module github.com/CaiJimmy/hugo-theme-stack-starter
+module github.com/lovelock/techinsight
 
-go 1.17
+go 1.27.4
 
-require github.com/CaiJimmy/hugo-theme-stack/v3 v3.30.0 // indirect
+require github.com/pgsty/oink v1.9.1

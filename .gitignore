@@ -1,5 +1,10 @@
-public
-resources
-.hugo_build.lock
+/public/
+/resources/
+/.hugo_build.lock
+/.hugo_cache/
+go.work
+go.work.sum
+__pycache__/
+*.py[cod]
 .vscode
 assets/jsconfig.json

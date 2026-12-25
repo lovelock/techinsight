@@ -1,0 +1,4 @@
+{{- /* Temporary bridge for legacy content; Task 5 replaces the bilibili shortcode usage. */ -}}
+{{- $src := .Get 0 -}}
+{{- if hasPrefix $src "//" -}}{{- $src = printf "https:%s" $src -}}{{- end -}}
+<iframe src="{{ $src }}" loading="lazy" allowfullscreen title="Bilibili video"></iframe>

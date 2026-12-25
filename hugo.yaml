@@ -1,0 +1,47 @@
+baseURL: https://techinsight.pages.dev/
+title: Tech In Sight
+defaultContentLanguage: zh-cn
+enableRobotsTXT: true
+hasCJKLanguage: true
+
+permalinks:
+  post: /p/:slug/
+
+outputs:
+  home: [HTML, markdown, LLMS]
+  page: [HTML, markdown]
+  section: [HTML, RSS, print, markdown]
+
+languages:
+  zh-cn:
+    label: 简体中文
+    locale: zh-CN
+    weight: 1
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    parser:
+      attribute:
+        block: true
+      wrapStandAloneImageWithinParagraph: false
+  highlight:
+    noClasses: false
+
+params:
+  description: 聊聊技术，聊聊人生
+  # Legacy links are fixed in Task 5; keep the Task 1 baseline build clean.
+  links:
+    missing: ignore
+  offline_search: true
+  ui:
+    preset: paper
+    preset_menu: [paper, slate, github, ink, news, terminal]
+    dark_mode: true
+    featured_image: banner
+    blog_section: post
+
+module:
+  imports:
+    - path: github.com/pgsty/oink
