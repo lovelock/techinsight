@@ -1,15 +1,14 @@
 ---
 title: "Springboot使用内置和独立tomcat以及其他思考"
 date: 2020-03-28T12:56:22+08:00
-description: "springboot with or without tomcat in action"
-tags: ["springboot", "tomcat", "java", "in-action"]
+description: "对比Spring Boot内置Tomcat与独立Tomcat部署war包的方式，并验证热更新中断与Nginx灰度发布。"
+tags: ["Spring Boot", "Tomcat", "Java"]
 draft: false
 categories: ["tech"]
+images: ["/images/covers/spring-tomcat-tutorial.webp"]
 ---
 
 本文探讨了Springboot应用使用jar包和war包的区别，以及使用中的一些思考。我刚开始研究Java，一些想法可能不准确，欢迎提出宝贵意见。
-
-<!--more-->
 
 在开发中我们会使用嵌入式的tomcat容器，~~但实际项目部署中一般不会这么做~~，事实证明大部分都是这么用的，独立的tomcat部署已经被淘汰了。下面在macOS环境下操作以下步骤：
 

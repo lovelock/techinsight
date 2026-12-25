@@ -1,14 +1,14 @@
 ---
 title: "macOS上管理SSH服务"
 date: 2020-03-29T10:57:10+08:00
-description: "见识一下macOS智障般的服务管理"
-tags: ["macOS", "ssh"]
+description: "记录在 macOS 上使用 launchctl 开启、停止并查看 sshd 服务的方法，以及本地部署 Flink 等集群服务为何需要开启 SSH 服务。"
 categories: ["in-action"]
+tags: ["macOS", "ssh"]
+images:
+  - /images/covers/sshd-in-macOS.webp
 ---
 
 mac本身安装了ssh服务，默认情况下不会开机自启。本文记录了开启和停止sshd服务的方法。
-
-<!--more-->
 
 ### 1. 启动sshd服务：
 
@@ -24,7 +24,7 @@ mac本身安装了ssh服务，默认情况下不会开机自启。本文记录�
 
 如果看到下面的输出表示成功启动了：
 
-```
+```text
 $ sudo launchctl list | grep ssh
 -	0	com.openssh.sshd
 ```

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">日期解析对比 · JDK 8</text>
+<text x="800" y="180" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">公元 0001-01-01 是星期几？</text>
+<rect x="180" y="210" width="500" height="480" rx="24" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="3"/>
+<path d="M180,234 Q180,210 204,210 H656 Q680,210 680,234 V300 H180 Z" fill="#F2D9C8"/>
+<text x="430" y="268" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">GregorianCalendar</text>
+<text x="430" y="375" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">0001-01-01</text>
+<text x="430" y="525" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="112" fill="#C36D3F" fill-opacity="1.0" text-anchor="middle" font-weight="bold">SAT</text>
+<text x="430" y="615" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">星期六</text>
+<rect x="920" y="210" width="500" height="480" rx="24" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="3"/>
+<path d="M920,234 Q920,210 944,210 H1396 Q1420,210 1420,234 V300 H920 Z" fill="#D9E5ED"/>
+<text x="1170" y="268" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">LocalDate</text>
+<text x="1170" y="375" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="42" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">0001-01-01</text>
+<text x="1170" y="525" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="112" fill="#3E6F91" fill-opacity="1.0" text-anchor="middle" font-weight="bold">MON</text>
+<text x="1170" y="615" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="40" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">星期一</text>
+<path d="M800,370 L880,450 L800,530 L720,450 Z" fill="#DDAA4A" stroke="#22201B" stroke-width="3"/>
+<text x="800" y="474" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="58" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">!</text>
+<text x="800" y="600" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">Conflict</text>
+</svg>
+

@@ -1,12 +1,14 @@
 ---
 title: "通过 homebrew 安装 JDK"
 date: 2021-01-14T16:28:04+08:00
-tags: ["jdk", "homebrew", "java"]
-categories: ["java"]
+description: "介绍在 macOS 上通过 Homebrew 搜索和安装不同版本 OpenJDK 的方法，并给出切换 JDK 版本的 shell 函数示例。"
+categories: ["Java"]
+tags: ["Java", "JDK", "Homebrew", "macOS"]
+images:
+  - /images/covers/install-java-with-homebrew.webp
 ---
 
 Oracle JDK 现在收费了，macOS 上安装个 JDK 还挺麻烦。
-<!--more-->
 
 ## TL；DR
 

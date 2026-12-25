@@ -1,13 +1,14 @@
 ---
 title: "Java日期函数的一个坑"
 date: 2021-01-21T16:33:43+08:00
-tags: ["java"]
+description: "记录 Java 中 GregorianCalendar 与 LocalDate 对公元 1 年 1 月 1 日星期几的解析差异，以及由此引发的 JDK 8 日期解析冲突排查过程。"
 categories: ["theory"]
+tags: ["Java", "时间处理"]
+images:
+  - /images/covers/date-class-comparison.webp
 ---
 
 我们知道 Java1.8 推荐使用 `LocalDate`和`LocalDateTime`类来处理日期和时间，但之前的版本是用`GregorianCalendar`。之前一直以为只是易用性上的差别，没想到还有一个神坑。
-
-<!--more-->
 
 ## 事情经过
 

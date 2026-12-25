@@ -1,14 +1,14 @@
 ---
 title: "配置Hugo的图片路径"
 date: 2020-03-28T23:44:36+08:00
-description: "让VSCode支持Hugo的图片路径"
-tags: ["vscode", "hugo", "markdown"]
-categories: ["records"]
+description: "介绍 Hugo 中两种本地图片路径约定，以及在 VS Code 中配合 Paste Image 插件自动保存图片并插入正确 Markdown 路径的配置方法。"
+categories: ["Hugo", "VS Code"]
+tags: ["VS Code", "Hugo", "Markdown"]
+images:
+  - /images/covers/config-hugo-image-path.webp
 ---
 
 不得不说Hugo的图片路径支持有些不友好，网上也有很多吐槽。简单说就是即便神级的Markdown编辑器Typora都无法适应Hugo的图片路径。由于Typora需要做日常的工作记录，所以就配置了一下VSCode来支持Hugo。
-
-<!--more-->
 
 ## Hugo支持两种放置本地图片的方式
 

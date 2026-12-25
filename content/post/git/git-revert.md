@@ -1,17 +1,12 @@
 ---
 title: "git revert的几种情况及解决方法"
-description: 
 date: 2024-09-11T15:22:30+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
-categories: ["git"]
-tags: ["git", "revert"]
+description: "梳理 git revert 撤销普通提交与合并提交的用法，重点说明 -m 参数的父提交选择、冲突处理，以及用 git reset --hard 或新建分支完全回退的差异与风险。"
+categories: ["Git"]
+tags: ["Git", "Revert"]
+images: ["/images/covers/git-revert.webp"]
 ---
 
-# Git Revert 的各种情况及解决方法
 
 在使用 Git 进行版本控制时，偶尔会遇到需要撤销某个提交的情况。`git revert` 是一个非常实用的命令，它允许你创建一个新的提交来撤销之前的更改。本文将介绍 `git revert` 的用法，特别是在处理合并提交时的特殊情况。
 

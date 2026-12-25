@@ -1,13 +1,14 @@
 ---
 title: "Java日志演化梳理"
 date: 2020-11-21T15:21:05+08:00
-tags: ["java", "log", "log4j", "logback", "log4j2", "slf4j"]
-categories: ["java"]
+description: "梳理 Java 日志体系中 JUL、Log4j、Logback 与 SLF4J 的演化关系，讲解桥接包的工作方式及多日志实现共存时的冲突排查。"
+categories: ["Java"]
+tags: ["Java", "日志", "Log4j", "SLF4J", "Logback"]
+images:
+  - /images/covers/history-of-log-for-java.webp
 ---
 
 Java日志真是一个过于复杂的问题了，花了大量的时间在这个本不应该花时间的地方。
-
-<!--more-->
 
 ## 开篇
 
@@ -177,7 +178,7 @@ public class Log4jTest {
 
 ## 更实际的情况
 
-上面讲述的这种情况很少见，但更常见的是什么呢？其中一个就是[配置Spymemcached的日志级别](/post/java/set-log-level-of-spymemcached)。更复杂的场景在下面。
+上面讲述的这种情况很少见，但更常见的是什么呢？其中一个就是[配置Spymemcached的日志级别](/p/配置spymemcached的日志级别/)。更复杂的场景在下面。
 
 SpringBoot可能是现在最常见的应用类型了，我们知道它默认的日志框架是logback。 而我这里还有一个基于Flink的应用，二者要复用一部分代码，也就是说需要在Flink应用里创建一个Spring容器。Spring用的是logback，Flink用的是log4j，又需要在二者中选择一个了。
 

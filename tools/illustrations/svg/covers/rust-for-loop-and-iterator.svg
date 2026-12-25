@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Rust for Loop and IntoIterator</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#F3EEE4"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.34"/>
+  <rect width="1600" height="900" fill="url(#grain)"/>
+  <rect x="30" y="30" width="1540" height="840" rx="30" fill="none" stroke="#22201B" stroke-opacity="0.17" stroke-width="2.5"/>
+  <circle cx="1460" cy="160" r="230" fill="#D9E5ED" opacity="0.7"/>
+  <circle cx="140" cy="810" r="220" fill="#F2D9C8" opacity="0.65"/>
+  <text x="110" y="128" class="mono" font-size="24" font-weight="bold" letter-spacing="3" fill="#9C5530">RUST · ITERATOR · FOR LOOP</text>
+  <text x="110" y="205" class="sans" font-size="58" font-weight="bold" fill="#22201B">for 循环，本质是迭代器</text>
+
+  <!-- main for expression -->
+  <g transform="translate(600 244)">
+    <rect x="8" y="8" width="400" height="92" rx="46" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="400" height="92" rx="46" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <text x="200" y="58" text-anchor="middle" class="mono" font-size="36" font-weight="bold" fill="#22201B">for x in v</text>
+  </g>
+  <g stroke="#22201B" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M800 350 L800 392"/>
+    <path d="M800 392 L770 364 M800 392 L830 364"/>
+    <path d="M800 392 L800 520"/>
+    <path d="M800 520 L430 520"/>
+    <path d="M800 520 L1170 520"/>
+  </g>
+  <g transform="translate(800 418)">
+    <rect x="-128" y="-26" width="256" height="52" rx="26" fill="#DDAA4A" stroke="#22201B" stroke-width="5"/>
+    <text x="0" y="9" text-anchor="middle" class="mono" font-size="22" font-weight="bold" fill="#22201B">IntoIterator</text>
+  </g>
+
+  <!-- 3 cards -->
+  <g transform="translate(110 560)">
+    <rect x="8" y="8" width="430" height="202" rx="20" fill="#22201B" opacity="0.12"/>
+    <rect x="0" y="0" width="430" height="202" rx="20" fill="#FBF8F1" stroke="#22201B" stroke-width="6"/>
+    <rect x="0" y="0" width="430" height="56" rx="20" fill="#D9E5ED"/>
+    <rect x="8" y="36" width="414" height="20" fill="#D9E5ED"/>
+    <text x="24" y="39" class="mono" font-size="24" font-weight="bold" fill="#22201B">&amp;vec  →  iter()</text>
+    <text x="28" y="104" class="sans" font-size="30" font-weight="bold" fill="#22201B">只读借用</text>
+    <text x="28" y="146" class="mono" font-size="26" font-weight="bold" fill="#3E6F91">&amp;T · 不修改</text>
+    <text x="28" y="176" class="sans" font-size="20" fill="#22201B" opacity="0.7">可同时存在多个引用</text>
+  </g>
+  <g transform="translate(585 560)">
+    <rect x="8" y="8" width="430" height="202" rx="20" fill="#22201B" opacity="0.12"/>
+    <rect x="0" y="0" width="430" height="202" rx="20" fill="#FBF8F1" stroke="#22201B" stroke-width="6"/>
+    <rect x="0" y="0" width="430" height="56" rx="20" fill="#F2D9C8"/>
+    <rect x="8" y="36" width="414" height="20" fill="#F2D9C8"/>
+    <text x="24" y="39" class="mono" font-size="24" font-weight="bold" fill="#22201B">&amp;mut vec → iter_mut()</text>
+    <text x="28" y="104" class="sans" font-size="30" font-weight="bold" fill="#22201B">可变借用</text>
+    <text x="28" y="146" class="mono" font-size="26" font-weight="bold" fill="#9C5530">&amp;mut T · 原地修改</text>
+    <text x="28" y="176" class="sans" font-size="20" fill="#22201B" opacity="0.7">独占借用，不能并发读</text>
+  </g>
+  <g transform="translate(1060 560)">
+    <rect x="8" y="8" width="430" height="202" rx="20" fill="#22201B" opacity="0.12"/>
+    <rect x="0" y="0" width="430" height="202" rx="20" fill="#FBF8F1" stroke="#22201B" stroke-width="6"/>
+    <rect x="0" y="0" width="430" height="56" rx="20" fill="#E1E7D8"/>
+    <rect x="8" y="36" width="414" height="20" fill="#E1E7D8"/>
+    <text x="24" y="39" class="mono" font-size="24" font-weight="bold" fill="#22201B">vec → into_iter()</text>
+    <text x="28" y="104" class="sans" font-size="30" font-weight="bold" fill="#22201B">获取所有权</text>
+    <text x="28" y="146" class="mono" font-size="26" font-weight="bold" fill="#22201B">T · 消费集合</text>
+    <text x="28" y="176" class="sans" font-size="20" fill="#22201B" opacity="0.7">原变量被移动，不可再用</text>
+  </g>
+  <!-- arrows to cards -->
+  <g stroke="#22201B" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M400 520 L400 548"/><path d="M400 548 L378 526 M400 548 L422 526"/>
+    <path d="M800 520 L800 548"/><path d="M800 548 L778 526 M800 548 L822 526"/>
+    <path d="M1200 520 L1200 548"/><path d="M1200 548 L1178 526 M1200 548 L1222 526"/>
+  </g>
+  <!-- range pills -->
+  <g transform="translate(1110 330)">
+    <rect x="0" y="0" width="180" height="58" rx="29" fill="#E1E7D8" stroke="#22201B" stroke-width="5"/>
+    <text x="90" y="37" text-anchor="middle" class="mono" font-size="23" font-weight="bold" fill="#22201B">1..5</text>
+    <rect x="196" y="0" width="180" height="58" rx="29" fill="#F2D9C8" stroke="#22201B" stroke-width="5"/>
+    <text x="286" y="37" text-anchor="middle" class="mono" font-size="23" font-weight="bold" fill="#22201B">1..=5</text>
+  </g>
+  <text x="150" y="846" class="mono" font-size="20" font-weight="bold" letter-spacing="2.0" fill="#22201B" opacity="0.6">RUST · FOR IN · ITERATOR TRAITS</text>
+</svg>

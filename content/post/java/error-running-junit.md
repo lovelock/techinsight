@@ -1,13 +1,14 @@
 ---
 title: "执行单元测试时报错分析及解决"
 date: 2020-04-08T00:30:39+08:00
-tags: ["junit", "java"]
+description: "分析 Spring Boot 单元测试出现 No runnable methods 报错的原因，对比 JUnit 4 与 JUnit 5 所需的类注解和方法注解差异。"
 categories: ["in-action"]
+tags: ["JUnit", "Java"]
+images:
+  - /images/covers/error-running-junit.webp
 ---
 
 Java报错真是多，一不小心单元测试也报错。
-
-<!--more-->
 
 代码是这样的
 ```java
@@ -24,7 +25,7 @@ public class MyTestClass {
 
 执行`mvn test -Dtest=MyTestClass#testShowBatch`报错
 
-```
+```text
 [INFO] Running MyTestClass
 [ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.001 s <<< FAILURE! - in MyTestClass
 [ERROR] initializationError  Time elapsed: 0.001 s  <<< ERROR!

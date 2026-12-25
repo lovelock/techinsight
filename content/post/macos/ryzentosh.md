@@ -1,13 +1,14 @@
 ---
 title: "AMD黑苹果的装机经验"
 date: 2020-03-29T10:49:38+08:00
-description: "AMD YES!!!"
-tags: ["amd", "hackintosh", "macOS"]
-categories: ["ryzentosh"]
+description: "记录在 AMD 3600 与 B450 平台上组装黑苹果的硬件选型、OpenCore 安装流程，以及免 U 盘启动和遗留问题的处理经验。"
+categories: ["macOS"]
+tags: ["amd", "hackintosh", "macOS", "OpenCore"]
+images:
+  - /images/covers/ryzentosh.webp
 ---
 
 实在是受不了MBP13孱弱的性能和糟糕的发热，终于下定决心组装一台台式机。最终还是真香。
-<!--more-->
 
 **本文操作过程基于白苹果，Windows环境的小伙伴可参考其他教程**
 
@@ -86,8 +87,7 @@ categories: ["ryzentosh"]
 #### 1. 下载操作系统
 
 从Mac AppStore下载最新的macOS Catalina 10.15.3，然后执行
-
-```
+```bash
 sudo /Applications/Install\ macOS\ Catalina.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
 ```
 
@@ -95,7 +95,7 @@ sudo /Applications/Install\ macOS\ Catalina.app/Contents/Resources/createinstall
 
 执行`./MountEFI.command`，会弹出
 
-![image-20200321191930513](image-20200321191930513.png)
+![MountEFI 选择 EFI 挂载点的示意图](/images/posts/ryzentosh/mount-efi-selection.webp)
 
 正常制作完USB启动盘之后会有一个上图标红的挂载点，选它就行了。然后输入密码，这时在Finder里会看到有一个EFI挂载点，正常是空的。后面配置完OpenCore之后把EFI目录放在里面就行了。
 

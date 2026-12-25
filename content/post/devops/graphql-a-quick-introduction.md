@@ -1,14 +1,10 @@
 ---
 title: "GraphQL 入门与实践：从零到生产环境"
-description: 
 date: 2025-02-28T16:08:11+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "介绍 GraphQL 的核心概念、与 REST 的对比及适用场景，梳理多语言实现与生产级服务端方案，并总结生产环境中的性能、监控、安全与高可用最佳实践。"
 categories: ["系统设计"]
-tags: ["GraphQL"]
+tags: ["GraphQL", "API", "系统设计"]
+images: ["/images/covers/graphql-a-quick-introduction.webp"]
 ---
 
 ## 引言

@@ -1,10 +1,11 @@
 ---
 title: "Virtualenv快速设置"
 date: 2024-04-10T00:28:44+08:00
-image: /images/covers/python-virtualenv.png
-hidden: false
-comments: true
+description: "记录 virtualenv 的快速配置流程，包括在 macOS 与 Debian 上的安装命令、指定 Python 版本创建环境，以及激活与退出虚拟环境的操作。"
+categories: ["Python"]
 tags: ["Python", "virtualenv"]
+images:
+  - /images/covers/virtualenv.webp
 ---
 记录一下快速配置virtualenv。
 
@@ -40,7 +41,7 @@ source venv/bin/activate
 
 这时命令行提示符前会有一个 `(venv)`的前缀，如下，这时在这里执行 `pip install`就不会影响到别的环境。
 
-```
+```text
 (venv) frost@debian:~/workspace/
 ```
 

@@ -1,14 +1,16 @@
 ---
 title: "中国大陆安装homebrew的最优方法"
 date: 2020-05-16T00:20:48+08:00
-tags: ["macOS", "homebrew"]
+description: "介绍国内网络访问 GitHub 困难时安装 Homebrew 的替代方案：改写官方安装脚本，改用中科大镜像源并补充 brew-core 与 brew-cask，附完整脚本。"
+tags: ["macOS", "Homebrew", "镜像源", "中科大"]
 categories: ["in-action"]
+images:
+  - /images/covers/install-homebrew-in-china.webp
 ---
 
 不知道为什么好像家里的网络对github很不友好，网页能打开，但通过curl访问就有问题，所以安装homebrew时如果使用官方提供的花里胡哨的curl或者wget的方式就安装不上。
-<!--more-->
 
-姑且说安装成功了吧，后面安装其他软件的时候又会各种慢。国内[中科大](http://mirrors.ustc.edu.cn)(个人认为国内做的最好的开源镜像站点)和清华大学都提供了homebrew的镜像，但比较吊诡的是他们提供的都是**post-installation**，也就是前提是你已经安装好了brew。殊不知很多人（网络环境）这一步都过不了关了。
+姑且说安装成功了吧，后面安装其他软件的时候又会各种慢。国内[中科大](https://mirrors.ustc.edu.cn)(个人认为国内做的最好的开源镜像站点)和清华大学都提供了homebrew的镜像，但比较吊诡的是他们提供的都是**post-installation**，也就是前提是你已经安装好了brew。殊不知很多人（网络环境）这一步都过不了关了。
 
 所以我看了一下官方的安装脚本，参考了中科大的文档，把安装脚本中的github地址给改成中科大的，然后加上了brew-cask和brew-core，并把其中的`brew update --force`命令后面加了个`-v`，方便在安装的时候可以看到具体的进度。
 

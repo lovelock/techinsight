@@ -1,13 +1,14 @@
 ---
 title: "黑苹果更新升级"
 date: 2020-06-14T10:12:22+08:00
-tags: ["ryzentosh"]
+description: "记录黑苹果从 macOS 10.15.3 升级的过程：先更新 OpenCore EFI 配置与驱动文件，再按正常系统更新流程完成 macOS 升级。"
 categories: ["in-action"]
+tags: ["macOS", "OpenCore", "hackintosh"]
+images:
+  - /images/covers/update-ryzentosh.webp
 ---
 
 装黑苹果的时候是10.15.3，后来经历了两次官方的更新，但我又不太清楚需要的更新过程，现在更新成功之后记录一下。
-
-<!--more-->
 
 ## 1. 更新EFI
 

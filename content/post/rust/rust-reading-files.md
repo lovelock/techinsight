@@ -1,14 +1,11 @@
 ---
 title: "深度解析 Rust 中读取文本文件与字节流（二进制文件）的核心注意事项"
-description: 
 date: 2025-11-01T23:13:20+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "梳理 Rust 读取文本文件与二进制字节流的关键差异，涵盖 UTF-8 与 GBK 编码解码、按行读取、结构体对齐和字节序处理。"
 categories: ["Rust"]
-tags: ["file"]
+tags: ["Rust", "文件读取", "编码", "二进制"]
+images:
+  - /images/covers/rust-reading-files.webp
 ---
 
 

@@ -1,12 +1,11 @@
 ---
 title: "VSCode远程开发初体验"
-description: 
 date: 2024-07-17T14:53:16+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
+description: "记录在 Rocky Linux 8 容器中配置 SSH 远程开发环境并在 VS Code 中连接的步骤，包括密钥生成、开发账号权限与禁用密码登录。"
+categories: ["VS Code", "DevOps"]
+tags: ["VS Code", "远程开发", "SSH", "Rocky Linux"]
+images:
+  - /images/covers/vscode-remote-development.webp
 ---
 
 之前体验过一把IDEA的远程开发，只能说能看出来IntelliJ想把功能做到很完善，也确实做到了，但由于占用资源太多，即使远程使用的是配置相对非常高的服务器，占用10G+的内存也不是一个好的选择吧，尝试了几次之后就被惊人的延迟和频繁丢失的输入给劝退了。

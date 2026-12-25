@@ -1,9 +1,11 @@
 ---
 title: "使用Lima管理macOS上的Linux虚拟机"
 date: 2024-04-05T23:11:59+08:00
-image: /images/covers/Lima-for-linux-virtual-machine-on-macOS.png
-hidden: false
-comments: true
+description: "介绍在 macOS 上使用 Lima 配合 QEMU 管理 Linux 虚拟机的安装、模板配置、目录挂载与 SSH 访问方法，并说明 Apple Silicon 与 Ryzentosh 下的架构差异与限制。"
+categories: ["macOS", "Linux"]
+tags: ["Lima", "QEMU", "Linux", "macOS", "虚拟机"]
+images:
+  - /images/covers/lima-for-linux-machine-on-macos.webp
 ---
 
 ## 背景
@@ -38,7 +40,7 @@ limactl start
 
 这时会弹出几个选项，不要着急选，先看下自己的需求
 
-```
+```text
 $ limactl start
 ? Creating an instance "default"  [Use arrows to move, type to filter]
 > Proceed with the current configuration
@@ -51,7 +53,7 @@ INFO[0029] READY. Run `lima` to open the shell.
 
 默认用的是Ubuntu 23.10，我不喜欢用Ubuntu，所以会先选择` Choose another template (docker, podman, archlinux, fedora, ...)`来重新配置，比如我选择了Debian 12，配置如下
 
-```
+```yaml
 # This template requires Lima v0.7.0 or later
 images:
   # Try to use release-yyyyMMdd image if available. Note that release-yyyyMMdd will be removed after several months.
@@ -75,7 +77,7 @@ mounts:
 
 绝大多数情况下，前面`images`相关的配置我们完全不用关心，只需要知道它能虚拟出来一个完整的虚拟机就行了，最重要的是`mounts`选项，不得不说，`yaml`配置真是很难读
 
-```
+```yaml
 mounts:
   - location: "~"
   - location: "/tmp/lima"
@@ -84,7 +86,7 @@ mounts:
 
 这个配置的意思是它会把`~`也就是宿主机的家目录挂载到虚拟机，让我们可以在虚拟机内访问到宿主机家目录中的问题，但默认是只读的，不要以为这里有`writable: true`就不用管了，其实这个`writable`是给`/tmp/lima`用的，所以需要简单修改一下，改成
 
-```
+```yaml
 mounts:
   - location: "~"
     writable: true
@@ -118,15 +120,10 @@ QEMU表示：我太难了！！！
 | key      | value                      |
 | -------- | -------------------------- |
 | `vmType` | 默认QEMU就行了，vz性能更差 |
+| `os`     | 也不用动，你既然找它肯定是要用Linux |
+| `arch`   | 关键就是这里了，Apple Silicon的机器默认肯定都选的是`aarch64`，但如果确实需要X86的虚拟机，可以改成`x86_64` |
 
-|`
-os` | 也不用动，你既然找它肯定是要用Linux |
-|`
-arch` |关键就是这里了，Apple Silicon的机器默认肯定都选的是`aarch64`，但如果确实需要X86的虚拟机，可以改成
-`x86_64`
-
-第二种情况，需要手动给QEMU[指定运行参数](https://www.reddit.com/r/Ryzentosh/comments/g8pl8p/any_virtualization_support/)，把加上`
-QEMU_SYSTEM_X86_64="QEMU-system-x86_64 -cpu max -machine q35"`环境变量再执行`limactl start`就可以了，但运行速度会比较慢就是了。
+第二种情况，需要手动给QEMU[指定运行参数](https://www.reddit.com/r/Ryzentosh/comments/g8pl8p/any_virtualization_support/)，把加上`QEMU_SYSTEM_X86_64="QEMU-system-x86_64 -cpu max -machine q35"`环境变量再执行`limactl start`就可以了，但运行速度会比较慢就是了。
 
 那么好奇的小朋友就会问了，这是为什么呢？
 

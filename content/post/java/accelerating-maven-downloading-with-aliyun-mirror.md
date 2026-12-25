@@ -1,14 +1,14 @@
 ---
 title: "使用阿里云加速依赖管理"
 date: 2020-03-29T00:21:43+08:00
-description: ""
-tags: ["java", "maven", "gradle"]
-categories: ["in-action"]
+description: "介绍如何通过阿里云 Maven 镜像加速 Java 项目依赖下载，分别给出 Maven settings.xml 与 Gradle 单项目及全局初始化脚本的配置示例。"
+tags: ["Java", "Maven", "Gradle"]
+categories: ["Java", "in-action"]
+images:
+  - /images/covers/accelerating-maven-downloading-with-aliyun-mirror.webp
 ---
 
 开发Java应用的过程中通常需要依赖大量的第三方包，而由于众所周知的原因，我们访问这些资源的速度非常慢，感谢阿里云给我们提供了一个选项可以快速访问这些资源。
-
-<!--more-->
 
 下面分别是使用maven和gradle时的配置。
 

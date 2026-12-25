@@ -1,13 +1,13 @@
 ---
 title: "聊聊jar包"
 date: 2020-05-18T22:18:51+08:00
-tags: ["java", "jar"]
+description: "介绍jar包的基本结构、清单文件与打包执行方式，并对比Spring Boot Fat Jar和war包。"
+tags: ["Java", "jar"]
 categories: ["research"]
+images: ["/images/covers/what-is-jar.webp"]
 ---
 
 jar包应该是java应用使用最多的分发形式了，jar包中包含什么东西，怎么创建和执行它呢？
-
-<!--more-->
 
 ## jar包是什么
 
@@ -75,7 +75,7 @@ public class App {
 ```
 
 目录结构如下：
-```
+```text
 .
 ├── App.java
 └── entity
@@ -84,7 +84,7 @@ public class App {
 
 如果没有jar包，就需要执行如下命令
 
-```
+```text
 ➜  demo javac App.java entity/Dog.java
 ➜  demo tree
 .
@@ -101,7 +101,7 @@ I am Bailey and I am 11 years old
 
 这时候源码(.java)已经不需要了，删了它们一样可以运行。为了更方便的分发，可以把这些.class文件打包成jar包，并指定运行的入口类
 
-```
+```bash
 ➜  demo jar cvfe App.jar App entity/*.class App.class
 added manifest
 adding: entity/Dog.class(in = 442) (out= 286)(deflated 35%)
@@ -113,7 +113,7 @@ entity/Dog.class
 App.class
 ```
 这时候执行`java -jar App.jar`，输出如下
-```
+```text
 ➜  demo java -jar App.jar
 I am Bailey and I am 11 years old
 ```
@@ -127,7 +127,7 @@ I am Bailey and I am 11 years old
 2. 将需要添加的属性假如新的清单文件
 3. 执行`jar ufvm App.jar MANIFEST-ADDITION.MF`
 
-```
+```properties
 Main-Class: App
 Author: happyhakcer
 ```
@@ -137,7 +137,7 @@ Author: happyhakcer
 
 需要注意一点，在执行`jar vcfme`这种命令时，`f` `m` `e`这三个选项的顺序也决定了后面传入的参数表示的含义，`f`表示目标文件（jar包的名称），`m`表示清单文件，`e`(entry)则表示入口点。
 比如可以是
-```
+```bash
 jar vcfme app.jar MANIFEST.MF App App.class entity/*.class
 ```
 > 这里是为了说明问题，如果MANIFEST.MF中已经指定了`Main-Class`属性，则在执行上面的命令时会因为又通过`e`选项指定了入口点而执行失败。
@@ -145,7 +145,7 @@ jar vcfme app.jar MANIFEST.MF App App.class entity/*.class
 ## jar包的官方标准
 
 现在我们已经有了一个标准的jar包了，下面打开它看看这个清单文件中究竟包含了什么信息
-```
+```properties
 Manifest-Version: 1.0
 Created-By: 1.8.0_252 (AdoptOpenJDK)
 Main-Class: App
@@ -158,7 +158,7 @@ Main-Class: App
 
 通常一个jar包只包含了**应用代码**（区别于依赖），但Springboot的jar包则动辄几百MB，其实就是因为它把所有的依赖全部都打到jar包里了。一个典型的Springboot应用的jar包的清单文件内容如下
 ![](/images/2020-05-18-23-25-37.png)
-可以看到，下面有波浪线的其实就是标准的清单文件中不包含的部分。而Springboot能从jar包启动，核心就在于`Main-Class`配置。关于`org.springframework.boot.loader.JarLauncher`的原理，详见[Springboot启动](/post/springboot-chapter-01)
+可以看到，下面有波浪线的其实就是标准的清单文件中不包含的部分。而Springboot能从jar包启动，核心就在于`Main-Class`配置。关于`org.springframework.boot.loader.JarLauncher`的启动原理，这里不再展开
 
 ## jar包和war包的区别
 

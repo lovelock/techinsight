@@ -1,13 +1,13 @@
 ---
 title: "配置Spymemcached的日志级别"
 date: 2020-11-21T14:14:29+08:00
+description: "排查Spymemcached打印红色INFO日志的原因，并通过设置LoggerImpl属性接入log4j控制日志级别。"
 tags: ["log4j", "spymemcached"]
 categories: ["in-action"]
+images: ["/images/covers/set-log-level-of-spymemcached.webp"]
 ---
 
 用这个`net.spy.memcached`最恶心的事情就是它的日志了，不管三七二十一先打印一组红色的INFO级别日志。
-<!--more-->
-
 ![红色的INFO级别日志](/images/2020-11-21-14-17-17.png)
 
 之前也没有研究这个原因，最近在总结日志相关的坑，就把这里详细看了一下。

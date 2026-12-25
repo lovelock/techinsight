@@ -1,13 +1,13 @@
 ---
 title: "Springboot Profiles Active"
 date: 2020-10-22T16:32:44+08:00
-tags: ["springboot"]
+description: "记录Spring Boot profiles激活方式的变化，说明通过环境变量SPRING_PROFILES_ACTIVE设置最稳妥。"
+tags: ["Spring Boot", "Profiles"]
 categories: ["in-action"]
+images: ["/images/covers/springboot-profiles-active.webp"]
 ---
 
 Springboot的这个profiles的问题真是让人头疼。
-
-<!--more-->
 
 这个问题在小版本之间来瞎改，又没有明确的说明，不知道浪费了多少人的时间。
 

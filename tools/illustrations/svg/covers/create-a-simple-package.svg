@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBF8F1"/>
+    <stop offset="1" stop-color="#F3EEE4"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arr-ink" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0.5 L7,3.5 L0,6.5 z" fill="#22201B"/>
+  </marker>
+  <marker id="arr-copper" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0.5 L7,3.5 L0,6.5 z" fill="#9C5530"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0.5 L7,3.5 L0,6.5 z" fill="#3E6F91"/>
+  </marker>
+  <marker id="arr-sage" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0.5 L7,3.5 L0,6.5 z" fill="#7D8C6F"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect width="1600" height="900" fill="url(#dots)" opacity="0.55"/>
+<rect width="1600" height="900" fill="url(#grain)"/>
+<circle cx="1415" cy="205" r="150" fill="#F2D9C8" opacity="0.38"/>
+<circle cx="165" cy="735" r="125" fill="#D9E5ED" opacity="0.32"/>
+<rect x="30" y="30" width="1540" height="840" rx="34" fill="none" stroke="#22201B" stroke-width="2" opacity="0.18"/>
+<rect x="78" y="82" width="10" height="26" rx="4" fill="#9C5530"/>
+<text x="100" y="103" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="700" fill="#9C5530" text-anchor="start" letter-spacing="2.5">PYTHON · PACKAGING</text>
+<text x="78" y="182" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="52" font-weight="700" fill="#22201B" text-anchor="start">从零构建一个 Python 包</text>
+<text x="80" y="238" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.68">目录结构、元数据、构建产物与安装验证</text>
+<rect x="90" y="340" width="490" height="330" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="120" y="390" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#3E6F91" text-anchor="start">my_simple_package/</text>
+<text x="145" y="440" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">├── __init__.py</text>
+<text x="145" y="482" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">├── simple_module.py</text>
+<text x="145" y="524" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">├── setup.py</text>
+<text x="145" y="566" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="500" fill="#22201B" text-anchor="start">└── pyproject.toml</text>
+<text x="120" y="640" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" fill="#22201B" text-anchor="start" opacity="0.66">源码目录结构</text>
+<line x1="588" y1="522" x2="680" y2="522" stroke="#9C5530" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-copper)"/>
+<text x="634" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="700" fill="#9C5530" text-anchor="middle">build</text>
+<rect x="690" y="340" width="320" height="330" rx="22" fill="#F2D9C8" stroke="#9C5530" stroke-width="2.5"/>
+<text x="850" y="386" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#9C5530" text-anchor="middle">构建产物</text>
+<rect x="720" y="412" width="260" height="84" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2.2"/>
+<text x="850" y="448" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#22201B" text-anchor="middle">dist/*.tar.gz</text>
+<text x="850" y="478" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">源码包</text>
+<rect x="720" y="512" width="260" height="84" rx="14" fill="#FBF8F1" stroke="#9C5530" stroke-width="2.2"/>
+<text x="850" y="548" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" font-weight="700" fill="#22201B" text-anchor="middle">dist/*.whl</text>
+<text x="850" y="578" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">wheel 包</text>
+<text x="850" y="640" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" font-weight="700" fill="#9C5530" text-anchor="middle">python -m build</text>
+<line x1="1016" y1="522" x2="1104" y2="522" stroke="#7D8C6F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr-sage)"/>
+<text x="1060" y="492" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="700" fill="#7D8C6F" text-anchor="middle">pip</text>
+<text x="1060" y="467" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="16" font-weight="700" fill="#7D8C6F" text-anchor="middle">install</text>
+<rect x="1110" y="340" width="400" height="330" rx="22" fill="#E1E7D8" stroke="#7D8C6F" stroke-width="2.5"/>
+<text x="1142" y="386" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" fill="#22201B" text-anchor="start">安装并导入</text>
+<rect x="1138" y="412" width="344" height="112" rx="16" fill="#22201B" stroke="#22201B" stroke-width="2"/>
+<text x="1160" y="452" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" font-weight="700" fill="#FBF8F1" text-anchor="start">$ pip install pkg</text>
+<text x="1160" y="492" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" font-weight="500" fill="#E1E7D8" text-anchor="start">&gt;&gt;&gt; import simple_module</text>
+<rect x="1140" y="552" width="324" height="64" rx="18" fill="#FBF8F1" stroke="#7D8C6F" stroke-width="2.2"/>
+<circle cx="1174" cy="584" r="17" fill="#7D8C6F"/><path d="M 1166.3 584.3 L 1172.6 590.5 L 1182.8 578.2" fill="none" stroke="#FBF8F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1204" y="593" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="700" fill="#22201B" text-anchor="start">安装成功，可正常导入</text>
+<text x="1310" y="646" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="500" fill="#22201B" text-anchor="middle" opacity="0.68">源码 → 构建 → 安装</text>
+<text x="80" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" font-weight="700" fill="#9C5530" text-anchor="start">setuptools · pyproject.toml · wheel</text>
+<text x="1520" y="832" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" font-weight="500" fill="#22201B" text-anchor="end" opacity="0.55">Python Packaging</text>
+</svg>

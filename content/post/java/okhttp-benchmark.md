@@ -1,12 +1,10 @@
 ---
-title: OkHttp同步和异步方式性能比较
-description: 
+title: "OkHttp同步和异步方式性能比较"
 date: 2024-04-22T22:33:43+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
+description: "用JMH与k6对比OkHttp同步多线程和异步回调两种模式的吞吐量与内存占用。"
+categories: ["in-action"]
+tags: ["Java", "OkHttp", "JMH", "性能测试"]
+images: ["/images/covers/okhttp-benchmark.webp"]
 ---
 关于同步和异步，我理解是同步是串行执行，可以用多线程的方式来利用多核加快处理速度，而异步则是在遇到耗时操作时直接yield，待耗时操作完成时再提醒主线程执行回调的方式，所以异步能提高的是“吞吐量”而不是并发数。
 

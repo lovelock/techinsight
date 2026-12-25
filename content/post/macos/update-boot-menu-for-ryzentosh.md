@@ -1,12 +1,14 @@
 ---
 title: "黑苹果bootmenu"
 date: 2020-06-14T15:49:21+08:00
-tags: ["ryzentosh"]
+description: "解释黑苹果更新后 BIOS 启动菜单多出 OpenCore 启动项的原因：OpenCore 为防止 Windows 更新覆盖 EFI 引导文件而设置的 BootProtect 保护机制。"
 categories: ["in-action"]
+tags: ["macOS", "OpenCore", "hackintosh"]
+images:
+  - /images/covers/update-boot-menu-for-ryzentosh.webp
 ---
 
 更新完黑苹果之后发现进BIOS的时候多了一个选项，看起来很奇怪。
-<!--more-->
 
 其实是因为在安装Windows或者Windows进行系统更新时，会覆盖`/EFI/BOOT/BOOTx64.efi`文件，这个配置就是为了保护这个文件不被修改的，具体的原因我没有研究，因为暂时还没有安装Windows。（其实是因为安装不上，在Mac上创建的WindowsInstaller总是无法启动，不是刚需也就没有再继续研究了）
 

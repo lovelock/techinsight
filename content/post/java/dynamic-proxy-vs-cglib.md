@@ -1,13 +1,11 @@
 ---
-math: true
-license: 
-hidden: false
-comments: true
 title: "深度解析 Java 代理机制：JDK 动态代理、CGLIB 与 Spring 框架的底层博弈"
 date: 2026-03-13T23:40:00+09:00
-draft: false
-tags: ["Java", "动态代理", "CGLIB", "Spring", "底层原理", "架构设计"]
+description: "详细对比 JDK 动态代理与 CGLIB 的底层实现原理，通过代码示例演示接口扩展方法调用差异，并解析 Spring 框架中的代理选型演进。"
 categories: ["后端开发"]
+tags: ["Java", "动态代理", "CGLIB", "Spring", "底层原理"]
+images:
+  - /images/covers/dynamic-proxy-vs-cglib.webp
 ---
 
 在现代 Java 开发中，代理机制往往隐藏在各大主流框架的底层。开发者每天都在享受 Spring 提供的声明式事务管理、权限校验，或是通过 MyBatis 和 Feign 调用的接口抽象，但常常忽略了支撑这些能力的底层逻辑。理解 JDK 动态代理与 CGLIB 的本质差异，不仅是排查复杂框架异常的关键，更是从框架使用者向架构设计者进阶的必由之路。
@@ -225,6 +223,3 @@ public class PureInterfaceProxyTest {
 ## 五、 总结
 
 没有绝对完美的代理技术，只有最适合当前工程上下文的架构选择。JDK 动态代理以原生支持和接口约束见长，它是声明式客户端框架不可或缺的基石；而 CGLIB 凭借子类继承与 FastClass 机制，解决了实现类注入与配置类单例劫持的工程痛点。理解这些底层的字节码操控与代理逻辑，是开发者在应对复杂系统重构与框架底层异常时，掌握主动权的核心所在。
-
-
-```

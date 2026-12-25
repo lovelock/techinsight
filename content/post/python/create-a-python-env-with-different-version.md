@@ -1,12 +1,11 @@
 ---
 title: "创建一个和你系统安装版本不同的Python解释器"
-description: 
+description: "介绍在 macOS 上使用 pyenv 安装指定版本的 Python 解释器，并结合 venv 或 virtualenv 创建临时虚拟环境，使其与系统已有版本隔离。"
 date: 2024-07-12T21:26:36+08:00
-image: "images/covers/python-growing.webp"
-math: 
-license: 
-hidden: false
-comments: true
+categories: ["Python"]
+tags: ["Python", "pyenv", "virtualenv"]
+images:
+  - /images/covers/create-a-python-env-with-different-version.webp
 ---
 
 有时候在网上找一些Python项目来运行，需要用到的Python环境版本和本地已经安装好的不同，又不想真的重新安装一个，这时候就需要本文提到的方法了。

@@ -1,13 +1,13 @@
 ---
 title: "Springboot使用Shardingsphere配置数据库"
 date: 2021-02-04T22:43:50+08:00
-tags: ["springboot", "shardingsphere"]
+description: "从JDBC、连接池到JPA与MyBatis-Plus，并介绍动态数据源及ShardingSphere分库分表实践。"
+tags: ["Spring Boot", "ShardingSphere"]
 categories: ["in-action"]
+images: ["/images/covers/springboot-database-config-with-shardingsphere.webp"]
 ---
 
 我们都自称 CRUD boy 了，没有数据库拿什么 CRUD？
-
-<!--more-->
 
 ## 实验环境
 

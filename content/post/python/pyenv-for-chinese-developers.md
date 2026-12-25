@@ -1,14 +1,11 @@
 ---
 title: "Pyenv: 中国开发者必读"
-description: 
 date: 2024-08-21T18:59:46+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
-categories: ["python"]
-tags: ["pyenv", "virtualenv"]
+description: "介绍在 Rocky Linux 上用 pyenv 安装新版 Python 时官网下载缓慢的问题，通过国内镜像预下载源码包到缓存目录并自动化安装。"
+categories: ["Python"]
+tags: ["Python", "pyenv", "Linux"]
+images:
+  - /images/covers/pyenv-for-chinese-developers.webp
 ---
 
 后记：把pyenv的代码下载下来才发现，这些版本居然都是硬编码，连所有的下载链接也都是写死的，所以如果Python更新了新版本，我还得先更新pyenv才能下载新版本的Python，这真是太离谱啦！

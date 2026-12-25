@@ -1,24 +1,25 @@
 ---
 title: "Java基础"
 date: 2020-04-21T23:28:34+08:00
-tags: ["java"]
-categories: ["theory"]
+description: "整理 Java 基础语法要点，涵盖基本类型取值范围、位运算、Console 输入输出以及数组创建与拷贝等常见问题。"
+categories: ["theory", "Java"]
+tags: ["Java", "基础"]
+images:
+  - /images/covers/java-basics.webp
 ---
 
 前段时间写Java一直忙于做工程上的工作，还是得停下来看看理论的东西。
-
-<!--more-->
 
 ## 基本类型
 
 类型 | 存储需求 | 取值范围 | 备注
 ---|---|---|---
-`int` | 4 Bytes | $-2^{31}$ ~ $2^{31}-1$
-`short` | 2 Bytes | $-2^{15}$ ~ $2^{15}-1$
-`long` | 8 Bytes | $-2^{63}$ ~ $2^{63}-1$
-`byte` | 1 Byte | $-2^7$ ~ $2^7-1$
-`float` | 4 Bytes | 大约 $3.40282347E+38F$（有效位数6～7位）| 只有很少场景可以用到`float`
-`double` | 8 Bytes | 大约 $1.79769313486231570E+308$（有效位数15位）| 带小数点的默认是`double`
+`int` | 4 Bytes | \(-2^{31}\) ~ \(2^{31}-1\)
+`short` | 2 Bytes | \(-2^{15}\) ~ \(2^{15}-1\)
+`long` | 8 Bytes | \(-2^{63}\) ~ \(2^{63}-1\)
+`byte` | 1 Byte | \(-2^7\) ~ \(2^7-1\)
+`float` | 4 Bytes | 大约 \(3.40282347E+38F\)（有效位数6～7位）| 只有很少场景可以用到`float`
+`double` | 8 Bytes | 大约 \(1.79769313486231570E+308\)（有效位数15位）| 带小数点的默认是`double`
 `char` | - | | `char`描述了UTF-16编码中的一个**代码单元**，尽量不要使用
 `boolean` | 1 bit | true 和 false | 
 
@@ -77,7 +78,7 @@ public class IO {
 
 然后很开心的执行一下，结果发现报错了
 
-```
+```text
 Exception in thread "main" java.lang.NullPointerException
 	at fun.happyhacker.java.basics.IO.console(IO.java:25)
 	at fun.happyhacker.java.basics.IO.main(IO.java:9)

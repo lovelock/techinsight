@@ -1,13 +1,14 @@
 ---
 title: "Java时区问题的排查和分析"
 date: 2020-04-01T12:48:50+08:00
-tags: ["java", "timezone"]
-categories: ["in-action"]
+description: "排查 Java 项目中查询时间相差 8 小时的问题，分析容器时区与 LocalDateTime 特性，并给出 Spring Boot 设置默认时区的方案。"
+categories: ["in-action", "Java"]
+tags: ["Java", "时区"]
+images:
+  - /images/covers/java-localdatetime-timezone.webp
 ---
 
 用Java开发新项目，遇到了很多之前没见过的问题，时区算是第二头疼的一个。
-
-<!--more-->
 
 ## 现象
 
@@ -24,7 +25,7 @@ categories: ["in-action"]
 
 到数据库服务器执行以下命令，得到的输出如下
 
-```
+```text
 mysql> show variables like '%time_zone%';
 +------------------+--------+
 | Variable_name    | Value  |

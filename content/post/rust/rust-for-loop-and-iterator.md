@@ -1,14 +1,11 @@
 ---
 title: "Rust 中的 `for...in` 循环：简洁迭代的艺术"
-description: 
 date: 2025-10-31T21:14:08+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "从 IntoIterator 出发解释 Rust 中 for...in 循环的本质，对比不可变引用、可变引用和所有权三种遍历方式及其借用规则。"
 categories: ["Rust"]
-tags: ["Rust"]
+tags: ["Rust", "迭代器", "所有权"]
+images:
+  - /images/covers/rust-for-loop-and-iterator.webp
 ---
 
 在 Rust 中，`for...in` 循环是遍历集合的核心工具。它看似简单，却暗藏着 Rust 对内存安全和所有权的精妙设计。本文将聚焦 `for...in` 循环的本质，解析它如何通过迭代器实现灵活的集合遍历，以及不同迭代方式的选择逻辑。

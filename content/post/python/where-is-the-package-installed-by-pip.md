@@ -1,13 +1,11 @@
 ---
 title: "pip安装的包在哪里？"
-description: 
 date: 2024-07-08T15:07:16+08:00
-image: "images/covers/python-growing.webp"
-math: 
-license: 
-hidden: false
-comments: true
+description: "介绍 pip 安装 Python 包后的存放位置，涵盖全局环境、虚拟环境与 --user 目录下的 site-packages，并演示如何导入和检查已安装的包。"
+categories: ["Python"]
 tags: ["Python", "pip", "PyPI"]
+images:
+  - /images/covers/where-is-the-package-installed-by-pip.webp
 ---
 
 使用 `pip install dist/my_simple_package-0.1.0-py3-none-any.whl` 命令安装包后，该包会被安装到你的Python环境中。具体的安装位置取决于你使用的Python环境类型和配置。

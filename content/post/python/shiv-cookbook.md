@@ -1,13 +1,11 @@
 ---
 title: "Python shiv简明教程"
-description: 
 date: 2024-07-08T08:49:34+08:00
-image: images/covers/python-shiv.png
-math: 
-license: 
-hidden: false
-comments: true
-tags: ["Python","shiv"]
+description: "从 setup.py、pyproject.toml 讲起，介绍 shiv 如何把程序与依赖打包为 pyz 文件，并演示用 requirements.txt 补齐依赖的过程。"
+categories: ["Python"]
+tags: ["Python", "shiv", "setuptools"]
+images:
+  - /images/covers/shiv-cookbook.webp
 ---
 引用一下Flutter中的章节，说明需要用到shiv的地方。
 
@@ -47,7 +45,7 @@ setup(
 
 在其他语言里，通常一级目录就是一个包了，但Python里并不是，还需要一个通常为空的文件 `__init__.py`，可以查一下为什么要有这个文件。当存在这个文件的时候才认为这是一个包，比如说我们有一个包 `example`，就需要是这样的结构
 
-```
+```text
 -- example_project
 	-- setup.py
 	-- example
@@ -174,22 +172,22 @@ setup(
 
 这时候就可以给它打包了
 
-```python
+```bash
 shiv -c hello -o hello.pyz .
 ```
 
 这时候打包生成了一个 `hello.pyz`文件，就可以把这个文件拿到别处去执行了，然后你就会发现报错。。。
 
-到这里验证的时候我才发现，其实shiv解决的问题非常有限，参考这里[shiv解决了什么问题](../shiv解决了什么问题)，但起码它可以让你的程序在安装了相同的Python执行器的机器之间移植。下面测试一下，在另外一个目录里再执行
+到这里验证的时候我才发现，其实shiv解决的问题非常有限，参考这里[shiv解决了什么问题](/p/shiv解决了什么问题/)，但起码它可以让你的程序在安装了相同的Python执行器的机器之间移植。下面测试一下，在另外一个目录里再执行
 
-```python
+```bash
 virtualenv venv --python=3.12
 source venv/bin/activate
 ```
 
 然后执行刚刚打包生成的 `hello.pyz`，结果还是报错
 
-```
+```text
 ❯ ./hello
 Traceback (most recent call last):
   File "/private/tmp/shiv3/./hello/_bootstrap/__init__.py", line 76, in import_string
@@ -222,7 +220,7 @@ ModuleNotFoundError: No module named 'simplejson'
 
 唉？不是说好的会把依赖也打包进来吗？为什么没有？原来是因为没有添加
 
-```
+```text
 -r requirements.txt
 ```
 
@@ -230,7 +228,7 @@ ModuleNotFoundError: No module named 'simplejson'
 
 完整命令就是
 
-```
+```bash
 shiv -c hello -o hello.pyz -r requirements.txt .
 ```
 

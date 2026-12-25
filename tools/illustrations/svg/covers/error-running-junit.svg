@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">单元测试报错 · JUnit 4 / JUnit 5</text>
+<rect x="130" y="220" width="560" height="500" rx="24" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="3"/>
+<text x="410" y="282" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="bold">JUnit 4</text>
+<rect x="180" y="340" width="460" height="76" rx="14" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="410" y="388" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">@RunWith</text>
+<rect x="180" y="450" width="460" height="76" rx="14" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="410" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">@org.junit.Test</text>
+<text x="410" y="640" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">需指定 JUnit4 Runner</text>
+<rect x="910" y="220" width="560" height="500" rx="24" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="3"/>
+<text x="1190" y="282" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="36" fill="#3E6F91" fill-opacity="1.0" text-anchor="middle" font-weight="bold">JUnit 5</text>
+<rect x="960" y="340" width="460" height="76" rx="14" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1190" y="388" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">@SpringBootTest</text>
+<rect x="960" y="450" width="460" height="76" rx="14" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1190" y="498" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">@org.junit.jupiter.api.Test</text>
+<text x="1190" y="640" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">无需 @RunWith</text>
+<path d="M800,370 L890,520 L710,520 Z" fill="#DDAA4A" stroke="#22201B" stroke-width="3"/>
+<text x="800" y="488" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="50" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">!</text>
+</svg>
+

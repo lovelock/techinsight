@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62" text-anchor="start" font-weight="normal">macOS Ventura · WindowServer 崩溃排查</text>
+<rect x="150" y="230" width="430" height="270" rx="18" fill="#22201B" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<circle cx="365" cy="350" r="42" fill="#C36D3F"/>
+<text x="365" y="368" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="54" fill="#FBF8F1" fill-opacity="1.0" text-anchor="middle" font-weight="bold">!</text>
+<text x="365" y="445" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#FBF8F1" fill-opacity="1.0" text-anchor="middle" font-weight="normal">WindowServer</text>
+<rect x="120" y="505" width="490" height="18" rx="9" fill="#22201B" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="365" y="565" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">黑屏后回到登录界面</text>
+<line x1="640" y1="370" x2="820" y2="370" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="840" y="175" width="600" height="120" rx="18" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="865" y="212" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">~/Library/Preferences/ByHost/</text>
+<text x="865" y="248" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">com.apple.windowserver.displays.&lt;HEX&gt;.plist</text>
+<rect x="840" y="325" width="600" height="120" rx="18" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="865" y="362" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">/Library/Preferences/</text>
+<text x="865" y="398" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">com.apple.windowserver.displays.plist</text>
+<circle cx="1410" cy="205" r="16" fill="#C36D3F"/>
+<text x="1410" y="212" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" fill="#FBF8F1" fill-opacity="1.0" text-anchor="middle" font-weight="bold">X</text>
+<circle cx="1410" cy="355" r="16" fill="#C36D3F"/>
+<text x="1410" y="362" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="18" fill="#FBF8F1" fill-opacity="1.0" text-anchor="middle" font-weight="bold">X</text>
+<text x="1140" y="495" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="bold">删除这两个 plist 文件</text>
+<line x1="1140" y1="515" x2="1140" y2="560" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="880" y="565" width="520" height="100" rx="20" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="1140" y="625" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">重启 → 黑屏崩溃解决</text>
+<text x="800" y="780" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="0.8" text-anchor="middle" font-weight="normal">注意：仅修复黑屏崩溃，Spotlight 变慢问题仍未解决</text>
+</svg>

@@ -1,17 +1,14 @@
 ---
 title: "在Hugo中嵌入视频"
+description: "介绍如何在 Hugo 文章中通过标准 HTML iframe 嵌入 B 站视频，并利用外层容器样式实现移动端自适应显示。"
 date: 2024-04-16T21:50:49+08:00
-image: /images/covers/embed-video-in-hugo.png
-math: 
-license: 
-hidden: false
-comments: true
-tags:
-    - hugo
+categories: ["Hugo"]
+tags: ["Hugo", "HTML", "iframe"]
+images:
+  - /images/covers/embed-video-in-hugo.webp
 ---
 
-仅半年在B站也发了不少视频，想着在博客上也能引用一下，但国内的视频网站嘛，海外的产品支持可能没有那么好，加上也想看看[Hugo的shortcode](https://gohugo.io/content-management/shortcodes/)到底是怎么工作的，所以就有了这篇文章。
-
+仅半年在B站也发了不少视频，想着在博客上也能引用一下，但国内的视频网站嘛，海外的产品支持可能没有那么好。本文将记录如何在 Hugo 文章中用标准的 HTML `iframe` 嵌入并自适应显示 B 站视频。
 
 ## 找到要引用的视频地址
 
@@ -22,11 +19,10 @@ tags:
 具体的内容是这样
 
 ```html
-<iframe src="//player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
+<iframe src="https://player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
 ```
 
 就是一段HTML片段。
-
 
 ## 优化引用地址
 
@@ -34,31 +30,50 @@ tags:
 
 ```html
 <div style="position: relative; padding: 30% 45%;">
-<iframe style="position: absolute; width: 100%; height: 100%; left: 0; top: 0;" src="//player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1" frameborder="no" scrolling="no" allowfullscreen="true"></iframe>
+<iframe style="position: absolute; width: 100%; height: 100%; left: 0; top: 0;" src="https://player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1" frameborder="no" scrolling="no" allowfullscreen="true"></iframe>
 </div>
 ```
 
 简单对比一下就能发现其实是在外层嵌套了一些支持Responsive的样式，妙！
 
-## Hugo的shortcode
+## 在 Hugo 文章中使用
 
-没有仔细研读，看了一个例子基本就理解了，几个基本的规则
+OINK 主题的 Hugo 配置启用了 Goldmark 的 `unsafe` 渲染选项，因此文章中的标准 HTML 片段会被原样保留。直接把上面优化后的 `iframe` 片段粘贴到 Markdown 正文中即可，不需要再依赖旧主题的 shortcode。
 
-1. 基于新版本的目录结构，应该放在`layouts/shortcodes/name-of-short-code.html`中，其中`name-of-short-code`就是在文章中插入的名字，比如这里新建的文件名叫`bilibili`，那么就应该放在`layouts/shortcodes/bilibili.html`，而且具体的shortcode应该这么写`{{</* bilibili */>}}`
-2. shortcode中除了写名字之外还有一些其他东西，这里就涉及到模板引擎了，写在shortcode名字后面的东西，可以通过`{{ .Get 0 }}`这种语法来获取，比如这个例子就是获取第一个参数
-
-根据上面的例子，具体的shortcode内容是这样的
+为了让嵌入视频在文章排版中更整齐，可以给外层容器加上一个 CSS 类，并在样式表中设置响应式宽高比：
 
 ```html
-<div style="position: relative; padding: 30% 45%;">
-<iframe style="position: absolute; width: 100%; height: 100%; left: 0; top: 0;" src="{{ .Get 0 }}" frameborder="no" scrolling="no" allowfullscreen="true"></iframe>
+<div class="video-container">
+  <iframe
+    src="https://player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1"
+    frameborder="no"
+    scrolling="no"
+    allowfullscreen="true">
+  </iframe>
 </div>
 ```
 
-在需要引用它的地方这么写
+对应的样式可以写成：
 
-```markdown
-{{</* bilibili "//player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1" */>}}
+```css
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  margin: 1.5rem 0;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 ```
 
-搞定收工！如果要引用别的视频网站，可以根据需求写相应的shortcode。
+其中 `padding-bottom: 56.25%` 对应 16:9 的宽高比。如果是其他比例的视频，调整这个百分比即可。
+
+搞定收工！如果要引用别的视频网站，同样可以获取其 iframe 嵌入代码，再套用相同的响应式容器样式。

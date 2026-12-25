@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="112" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62" text-anchor="start" font-weight="normal">shiv 解决了什么问题 · 设计取舍</text>
+<rect x="110" y="165" width="400" height="350" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="150" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">轻量 .pyz</text>
+<rect x="180" y="260" width="260" height="165" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="310" y="330" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="36" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">app.pyz</text>
+<text x="310" y="380" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">仅应用与依赖</text>
+<text x="310" y="480" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="normal">不含解释器</text>
+<rect x="630" y="165" width="380" height="350" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="820" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">依赖系统 Python</text>
+<circle cx="820" cy="355" r="85" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="820" y="350" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">Python</text>
+<text x="820" y="390" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">/usr/bin</text>
+<text x="820" y="485" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">兼容即可运行</text>
+<line x1="520" y1="340" x2="615" y2="340" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1015" y1="340" x2="1110" y2="340" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1130" y="165" width="360" height="350" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1310" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">适用场景</text>
+<rect x="1170" y="255" width="280" height="48" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="1310" y="287" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">内部工具</text>
+<rect x="1170" y="317" width="280" height="48" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="1310" y="349" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">CI / CD</text>
+<rect x="1170" y="379" width="280" height="48" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="1310" y="411" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">开发测试</text>
+<rect x="1170" y="441" width="280" height="48" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="1310" y="473" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">临时脚本</text>
+<rect x="110" y="585" width="1380" height="225" rx="22" fill="#DDAA4A" stroke="#22201B" stroke-width="2.5"/>
+<text x="150" y="640" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">增强可移植性</text>
+<rect x="150" y="670" width="520" height="100" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="410" y="715" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">Docker 镜像</text>
+<text x="410" y="750" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">python:3.8-slim + app.pyz</text>
+<rect x="730" y="670" width="360" height="100" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="910" y="715" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">PyInstaller / Nuitka</text>
+<text x="910" y="750" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">打包解释器</text>
+<rect x="1150" y="670" width="300" height="100" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="1300" y="715" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="25" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">跨机器分发</text>
+<text x="1300" y="750" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">选择合适边界</text>
+</svg>

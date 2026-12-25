@@ -1,14 +1,11 @@
 ---
 title: "Wezterm Config"
-description: 
 date: 2025-10-03T23:09:31+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "分享 Windows 10 下 WezTerm 终端的个性化配置，涵盖配色字体、启动菜单、快捷键绑定、鼠标操作与默认 Shell 等 Lua 配置项。"
 categories: ["Windows"]
-tags: ["wezterm", "terminal"]
+tags: ["WezTerm", "terminal", "Windows"]
+images:
+  - /images/covers/wezterm-config.webp
 ---
 
 Windows 11下的Windows Terminal堪堪一用，但在Windows 10 上官方的这些东西就完全没法用了，Wezterm还稍微有点定制性，花了点时间设置了一个自己需要的。

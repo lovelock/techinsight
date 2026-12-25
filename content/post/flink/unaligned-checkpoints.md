@@ -1,13 +1,14 @@
 ---
 title: "Flink的新特性——Unaligned Checkpoints"
 date: 2021-02-04T22:55:48+08:00
-tags: ["flink"]
-categories: ["flink"]
+description: "介绍 Flink 的 Unaligned Checkpoints 新特性如何缓解高背压下的检查点超时问题，结合线上使用经验说明其减少检查点耗时与增大状态存储、无法自动缩容等代价。"
+categories: ["Flink"]
+tags: ["Flink", "Checkpoint", "背压"]
+images: ["/images/covers/unaligned-checkpoints.webp"]
 ---
 
 终于看到Flink承认自己在背压高的时候Checkpoint慢的事实了。甚至详细介绍的文章都才只写了第一篇。
 
-<!--more-->
 
 关于**Unaligned Checkpoint**（非对齐检查点）的详细介绍官网上已经有很多了，前段时间刚发布了系列文章的第一篇[
 From Aligned to Unaligned Checkpoints - Part 1: Checkpoints, Alignment, and Backpressure](https://flink.apache.org/2020/10/15/from-aligned-to-unaligned-checkpoints-part-1.html)。其中明确提到了以下内容

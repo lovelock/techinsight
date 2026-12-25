@@ -1,12 +1,10 @@
 ---
 title: "SpringBoot应用的Sharding方案"
-description: 
 date: 2024-07-19T10:56:38+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
+description: "介绍在Spring Boot中结合ShardingSphere实现多数据源、分库分表与读写分离的方案及注意事项。"
+categories: ["in-action"]
+tags: ["Spring Boot", "ShardingSphere", "分库分表", "数据库"]
+images: ["/images/covers/sharding-solution-for-springboot-app.webp"]
 ---
 
 > 这是GPT给的答案，看起来很不错，但实际上shardingsphere问题也很多，而且API变更非常频繁。

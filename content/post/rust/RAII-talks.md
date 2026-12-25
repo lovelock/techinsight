@@ -1,14 +1,11 @@
 ---
 title: "从C++和Rust聊聊RAII"
-description:
 date: 2025-01-23T09:21:25+08:00
-image:
-math: true
-license:
-hidden: false
-comments: true
+description: "从 C++ 手动管理资源与智能指针讲起，介绍 RAII 资源获取即初始化的思想，并对比 Go 的 defer 与 Rust 借助所有权和 Drop 自动释放资源的差异。"
 categories: ["Rust"]
 tags: ["Rust", "RAII", "C++"]
+images:
+  - /images/covers/RAII-talks.webp
 ---
 
 在一些介绍Rust的文章中经常会说Rust具有RAII的机制，所谓的Resource Acquisition Is Initialization，也即"资源获取即初始化"，那到底什么是RAII呢？我们从**资源管理**最初的问题开始说起。

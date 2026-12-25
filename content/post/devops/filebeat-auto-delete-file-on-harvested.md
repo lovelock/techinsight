@@ -1,13 +1,14 @@
 ---
 title: "Filebeat 自动删除已经收集完的文件"
 date: 2022-01-04T11:46:03+08:00
-tags: ["linux", "filebeat", "go", "golang", "devops"]
-categories: ["in-action"]
+description: "介绍 Filebeat 自动删除已采集文件的思路：比对 registry 中记录的 offset 与文件实际大小，读取多行 JSON 的 log.json，并处理文件已删除等异常情况。"
+categories: ["in-action", "DevOps"]
+tags: ["Linux", "Filebeat", "Go", "DevOps"]
+images: ["/images/covers/filebeat-auto-delete-file-on-harvested.webp"]
 ---
 
 用Filebeat收集日志一直有一个痛点，就是不知道要什么时候才能把要收集的文件删除。
 
-<!--more-->
 
 之前的解决方案是定时删除文件，但删除的时候其实也不保证已经收集了，所以肯定是有概率会删除正在收集中的文件，这时候其实文件句柄正在被filebeat持有，所以删除也不能释放空间。
 

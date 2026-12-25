@@ -1,13 +1,11 @@
 ---
 title: "Apache Commons 系列库简介"
-description: 
+description: "简要介绍 Apache Commons 系列常用组件库，概括 Lang、IO、Collections、Codec、Net、Math 等模块的用途与 Maven 依赖写法。"
 date: 2024-07-19T14:43:20+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
-tags: ["apache", "java", "commons", "library"]
+categories: ["Java"]
+tags: ["Apache Commons", "Java", "Maven"]
+images:
+  - /images/covers/apache-commons-series.webp
 ---
 
 Apache Commons 是一个由Apache软件基金会维护的Java库的集合，旨在提供一系列可重用的开源Java组件。这些库通常解决了广泛的编程问题，使得Java开发者可以更加高效地编码，避免重复造轮子。Apache Commons 系列包括许多不同的组件，每个组件都专注于解冒特定的问题域。下面是一些比较常用的Apache Commons组件的简介：

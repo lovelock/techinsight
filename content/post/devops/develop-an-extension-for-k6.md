@@ -1,14 +1,10 @@
 ---
 title: "为 Grafana k6 编写 YAR 协议扩展：从 Go 到 JavaScript 的无缝集成"
-description: 
 date: 2025-02-25T19:00:09+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
-categories: ["go"]
-tags: ["基准测试", "性能优化", "k6"]
+description: "记录从零为 Grafana k6 编写 YAR 协议扩展的过程，涵盖 Go 客户端封装、xk6 编译、JavaScript 调用，以及 Go 方法名自动转换与依赖替换的排错经验。"
+categories: ["Go", "DevOps"]
+tags: ["Go", "k6", "基准测试", "性能优化"]
+images: ["/images/covers/develop-an-extension-for-k6.webp"]
 ---
 
 最近，我为 Grafana k6 编写了一个支持 YAR 协议的扩展，整个过程非常有趣且充满挑战。在这篇博客中，我将分享如何从零开始实现这个扩展，并解释其中的一些关键细节。特别地，我会详细说明为什么在 Go 中定义的是 `NewClient` 方法，但在 JavaScript 中调用的是 `newClient`，以及这背后的机制。

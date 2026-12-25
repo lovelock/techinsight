@@ -1,14 +1,10 @@
 ---
 title: "修复GitHub上的上游改动引起的不兼容问题"
-description:
 date: 2025-01-26T10:15:30+08:00
-image:
-math: true
-license:
-hidden: false
-comments: true
-categories: ["git"]
+description: "记录同步雾凇拼音上游更新后自用输入法方案失效的排查过程，分析为何 git bisect 不适用、如何用二分合并定位问题提交，并比较 git merge 与 rebase 的适用场景。"
+categories: ["Git"]
 tags: ["rime", "squirrel", "输入法", "鼠须管"]
+images: ["/images/covers/git-fix-upstream-compatibilty-issues.webp"]
 ---
 
 这几年入坑输入法，自己根据一堆开源项目拼凑出了**基于小鹤双拼，使用小鹤音形作为辅助码**的方案，使用了也快2年了，效率非常高。项目是基于[雾凇拼音](https://github.com/iDvel/rime-ice)二次开发的，我自己的fork在[小鹤流](https://github.com/lovelock/rime-ice)，最近同步了上游的更新之后发现我的方案无法使用了，因为几个月才同步一次，中间上游的提交非常多，所以比较难以定位是什么原因。本文记录一下排查的过程以及面对这种问题的处理方式。

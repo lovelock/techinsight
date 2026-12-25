@@ -1,13 +1,11 @@
 ---
 title: "shiv解决了什么问题"
-description: 
 date: 2024-07-09T11:18:50+08:00
-image: "images/covers/python-growing.webp"
-math: 
-license: 
-hidden: false
-comments: true
-tags: ["Python", "shiv"]
+description: "解释 shiv 不包含 Python 解释器却仍有价值的原因，说明其轻量部署与依赖系统 Python 的优势，并列举适用场景及结合 Docker 的可移植方案。"
+categories: ["Python"]
+tags: ["Python", "shiv", "Docker"]
+images:
+  - /images/covers/what-problems-does-shiv-solve.webp
 ---
 如果shiv不能把解释器打包进去，不就丧失了可移植性吗？如果只能在当前机器上移动，这还有什么实际的应用场景呢？
 

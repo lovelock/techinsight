@@ -1,13 +1,14 @@
 ---
 title: "Java内存泄漏排查记录"
 date: 2020-04-05T23:11:28+08:00
-tags: ["java", "memory-leak"]
-categories: ["in-action"]
+description: "记录一次 Java 项目内存异常增长的排查过程，最终定位为旧版 Docker 导致的问题，并总结 jps、VisualVM、MAT 等排查工具的使用场景。"
+categories: ["in-action", "Java"]
+tags: ["Java", "内存泄漏", "Docker"]
+images:
+  - /images/covers/java-memory-leak-record.webp
 ---
 
 我们用Java是为了让它自动管理内存，然后我的第一个Java项目上线就面临排查线程数过多导致无法创建新线程、内存泄漏导致机器重启各种个样的问题。这和我原本想象的可不一样。
-
-<!--more-->
 
 最近几天比较忙，排查的过程没有有效的记录下来，但其实也不影响最终的结果，因为并不是代码的问题导致的内存泄漏，而是docker的版本问题。
 

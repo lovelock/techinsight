@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Rust to WebAssembly in the Browser</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#F3EEE4"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.34"/>
+  <rect width="1600" height="900" fill="url(#grain)"/>
+  <rect x="30" y="30" width="1540" height="840" rx="30" fill="none" stroke="#22201B" stroke-opacity="0.17" stroke-width="2.5"/>
+  <circle cx="1440" cy="150" r="220" fill="#F2D9C8" opacity="0.62"/>
+  <circle cx="140" cy="810" r="200" fill="#D9E5ED" opacity="0.66"/>
+  <text x="110" y="128" class="mono" font-size="24" font-weight="bold" letter-spacing="3" fill="#9C5530">RUST · WEBASSEMBLY · BROWSER</text>
+  <text x="110" y="205" class="sans" font-size="58" font-weight="bold" fill="#22201B">Rust 编译成 Wasm，跑进浏览器</text>
+
+  <!-- Rust source card -->
+  <g transform="translate(110 330)">
+    <rect x="10" y="10" width="360" height="300" rx="22" fill="#22201B" opacity="0.13"/>
+    <rect x="0" y="0" width="360" height="300" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <rect x="0" y="0" width="360" height="66" rx="22" fill="#F2D9C8"/>
+    <rect x="8" y="44" width="344" height="22" fill="#F2D9C8"/>
+    <text x="24" y="44" class="mono" font-size="26" font-weight="bold" fill="#22201B">src/lib.rs</text>
+    <g class="mono" font-size="23" font-weight="bold" fill="#22201B">
+      <text x="26" y="122" fill="#9C5530">#[wasm_bindgen]</text>
+      <text x="26" y="166">pub fn greet(</text>
+      <text x="26" y="204">  name: &amp;str</text>
+      <text x="26" y="242">) { ... }</text>
+    </g>
+    <text x="180" y="286" text-anchor="middle" class="mono" font-size="20" font-weight="bold" fill="#3E6F91">RUST · SOURCE</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <g stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M500 466 L590 466"/>
+    <path d="M590 466 L562 452 M590 466 L562 480"/>
+  </g>
+  <text x="545" y="430" text-anchor="middle" class="mono" font-size="20" font-weight="bold" fill="#9C5530">wasm-pack</text>
+
+  <!-- Wasm module card -->
+  <g transform="translate(620 310)">
+    <rect x="10" y="10" width="380" height="340" rx="22" fill="#22201B" opacity="0.13"/>
+    <rect x="0" y="0" width="380" height="340" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <rect x="0" y="0" width="380" height="66" rx="22" fill="#D9E5ED"/>
+    <rect x="8" y="44" width="364" height="22" fill="#D9E5ED"/>
+    <text x="24" y="44" class="mono" font-size="26" font-weight="bold" fill="#22201B">hello_bg.wasm</text>
+    <g transform="translate(34 100)" class="mono" font-size="25" font-weight="bold" fill="#22201B" text-anchor="middle">
+      <rect x="0" y="0" width="92" height="70" rx="10" fill="#D9E5ED" stroke="#22201B" stroke-width="5"/><text x="46" y="45">00</text>
+      <rect x="104" y="0" width="92" height="70" rx="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><text x="150" y="45">61</text>
+      <rect x="208" y="0" width="92" height="70" rx="10" fill="#D9E5ED" stroke="#22201B" stroke-width="5"/><text x="254" y="45">73</text>
+      <rect x="312" y="0" width="0" height="0"/>
+    </g>
+    <g transform="translate(34 184)" class="mono" font-size="25" font-weight="bold" fill="#22201B" text-anchor="middle">
+      <rect x="0" y="0" width="150" height="70" rx="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+      <text x="75" y="45">6D</text>
+      <rect x="162" y="0" width="150" height="70" rx="10" fill="#E1E7D8" stroke="#22201B" stroke-width="5"/>
+      <text x="237" y="45">...</text>
+    </g>
+    <text x="190" y="312" text-anchor="middle" class="mono" font-size="20" font-weight="bold" fill="#3E6F91">BINARY MODULE · SANDBOX</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <g stroke="#22201B" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M1024 466 L1114 466"/>
+    <path d="M1114 466 L1086 452 M1114 466 L1086 480"/>
+  </g>
+  <text x="1068" y="430" text-anchor="middle" class="mono" font-size="20" font-weight="bold" fill="#9C5530">load / run</text>
+
+  <!-- Browser window -->
+  <g transform="translate(1140 300)">
+    <rect x="10" y="10" width="330" height="360" rx="22" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="330" height="360" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <rect x="0" y="0" width="330" height="62" rx="22" fill="#22201B"/>
+    <rect x="8" y="42" width="314" height="20" fill="#22201B"/>
+    <circle cx="34" cy="31" r="8" fill="#C36D3F"/><circle cx="60" cy="31" r="8" fill="#DDAA4A"/><circle cx="86" cy="31" r="8" fill="#7D8C6F"/>
+    <rect x="24" y="90" width="282" height="70" rx="14" fill="#D9E5ED" stroke="#22201B" stroke-width="5"/>
+    <text x="165" y="134" text-anchor="middle" class="mono" font-size="25" font-weight="bold" fill="#22201B">Hello, Wasm!</text>
+    <rect x="24" y="192" width="282" height="106" rx="14" fill="#F3EEE4" stroke="#22201B" stroke-width="4" stroke-dasharray="10 8"/>
+    <text x="165" y="244" text-anchor="middle" class="mono" font-size="24" font-weight="bold" fill="#22201B">&lt;canvas / DOM&gt;</text>
+    <text x="165" y="282" text-anchor="middle" class="mono" font-size="18" font-weight="bold" fill="#9C5530">JS glue · wasm-bindgen</text>
+    <text x="165" y="338" text-anchor="middle" class="mono" font-size="20" font-weight="bold" fill="#22201B">浏览器 · 高性能</text>
+  </g>
+
+  <g transform="translate(620 690)">
+    <rect x="0" y="0" width="800" height="70" rx="35" fill="#FBF8F1" stroke="#22201B" stroke-width="6"/>
+    <text x="400" y="45" text-anchor="middle" class="mono" font-size="25" font-weight="bold" fill="#22201B">快速 · 小巧 · 沙箱 · 跨平台</text>
+  </g>
+  <text x="150" y="846" class="mono" font-size="20" font-weight="bold" letter-spacing="2.0" fill="#22201B" opacity="0.6">RUST · WASM · WASM-BINDGEN · BROWSER</text>
+</svg>

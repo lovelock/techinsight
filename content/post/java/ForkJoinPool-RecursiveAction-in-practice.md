@@ -1,14 +1,11 @@
 ---
 title: "ForkJoinPool RecursiveAction/RecursiveTask实例解析"
-description: 
+description: "通过完整源码示例讲解 Java 中 ForkJoinPool 的 RecursiveAction 与 RecursiveTask，对比无返回值与有返回值两种分治任务的写法。"
 date: 2024-08-16T16:37:37+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
-categories: ["java"]
-tags: ["ForkJoinPool"]
+categories: ["Java"]
+tags: ["Java", "ForkJoinPool", "并发"]
+images:
+  - /images/covers/ForkJoinPool-RecursiveAction-in-practice.webp
 ---
 
 我觉得直接从完整的源码来解释这个过程比干巴巴的文字描述可能更有说服力。两个的区别就和`Runnable`跟`Callable`的关系一毛一样，一个没有返回值，一个有返回值。

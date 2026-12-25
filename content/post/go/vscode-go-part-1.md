@@ -1,12 +1,11 @@
 ---
 title: "使用VScode开发Go的奇妙体验-part1"
-description: 
+description: "记录使用 VS Code 开发 Go 时发现的两个技巧：用类型选择声明简化类型断言，以及粘贴 JSON 自动生成 Go 结构体定义。"
 date: 2024-07-25T14:12:15+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
+categories: ["Go", "VS Code"]
+tags: ["Go", "VS Code", "Staticcheck"]
+images:
+  - /images/covers/vscode-go-part-1.webp
 ---
 
 前面我写了一篇关于实现一个像PHP风格一样的Go语言map/array/slice解析的文章，在写这篇文章的过程中我还发现了一些有意思的事情，这里记录两件。
@@ -57,7 +56,7 @@ func main() {
 }
 ```
 
-这个写法简直完美了，简洁又优雅，虽然感觉有点奇怪。具体的解释可以看[Go语言的类型选择](../Go语言的类型选择)。
+这个写法简直完美了，简洁又优雅，虽然感觉有点奇怪。具体的解释可以看[Go语言的类型选择](/p/go语言的类型选择/)。
 
 补充：刚才验证了下，如果想直接获取一个变量的类型，正常的做法是`reflect.TypeOf(structure)`，而不是`structure.(type)`，后者就是只能在`switch/case`语句中使用的，所以它就是这么一个结构，无论如何，这确实是一个非常好的设计。
 

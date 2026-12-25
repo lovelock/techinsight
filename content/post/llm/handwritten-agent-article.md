@@ -3,7 +3,6 @@ title: "手写一个 AI Agent：从零理解它的原理和本质"
 description: "用 300 行 Python 代码手写一个 ReAct Agent，带你从零理解 AI Agent 的核心原理——LLM + 工具 + 循环。"
 date: 2026-05-24T17:00:00+08:00
 lastmod: 2026-05-24T17:00:00+08:00
-draft: false
 tags:
   - AI
   - Agent
@@ -12,18 +11,9 @@ tags:
   - 实战
 categories:
   - 技术文章
-keywords:
-  - AI Agent
-  - ReAct
-  - 手写Agent
-  - LLM
-  - DeepSeek
-  - Python
-featured: false
-weight: 10
+images:
+  - /images/covers/handwritten-agent-article.webp
 ---
-
-# 手写一个 AI Agent：从零理解它的原理和本质
 
 > 用 300 行代码，让你看穿所有 Agent 框架的底牌
 
@@ -46,7 +36,7 @@ weight: 10
 
 我们先不看代码，先理解这个循环长什么样。
 
-```
+```text
 你: "我的机器有几个 CPU 核心？"
                   │
                   ▼
@@ -138,7 +128,7 @@ class CLIExecutor:
 
 我们在 System Prompt 里告诉 LLM：
 
-```
+```text
 可用工具:
 - run_command: 执行 shell 命令
 
@@ -211,7 +201,7 @@ def run_agent(user_input: str):
 
 这个循环就是 Agent 的全部。用流程图看更清楚：
 
-```
+```text
 用户输入
     │
     ▼
@@ -266,7 +256,7 @@ description: 审查代码质量，检查 bug、安全漏洞和代码风格
 
 ### 加载流程
 
-```
+```text
 User: "帮我审查这段代码"
                       │
                       ▼
@@ -307,7 +297,7 @@ LLM（现在拥有了审查专家的指令）:
 
 你完全可以自己定义协议：
 
-```
+```text
 // 不用 Action/Final Answer，用 XML
 <tool_call>
   <name>search_web</name>

@@ -1,15 +1,11 @@
 ---
 title: "Spring Boot 核心注解辨析：@Configuration vs @Service vs @Component"
-description: 
 date: 2026-03-10T16:56:47+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
-draft: false
+description: "辨析Spring Boot中@Configuration、@Service与@Component的语义差异、CGLIB代理机制及使用原则。"
 categories: ["Spring Boot", "后端开发"]
 tags: ["Spring Boot", "注解", "IoC容器", "CGLIB代理", "Bean管理"]
+images: ["/images/covers/springboot-annotations.webp"]
+draft: false
 ---
 
 ## 引言

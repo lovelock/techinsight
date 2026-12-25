@@ -1,12 +1,10 @@
 ---
 title: "从 150 分钟到 4 分钟：Flink 批量作业编译优化与 AspectJ 字节码织入实践"
 date: 2026-03-13T23:00:00+09:00
-draft: false
-tags: ["Java", "Flink", "AspectJ", "AOP", "架构设计", "工程实践"]
+description: "记录一次 Flink 批量作业构建优化：通过把编译期参数改为运行期参数将 50 个作业打包时间从 150 分钟降到 4 分钟，并用 AspectJ 编译期织入解决参数初始化问题。"
 categories: ["后端开发"]
-license:
-hidden: false
-comments: true
+tags: ["Java", "Flink", "AspectJ", "AOP", "架构设计"]
+images: ["/images/covers/runtime-parameters-handling.webp"]
 ---
 
 在大型 Flink 数据处理项目的演进过程中，随着业务复杂度的提升，工程构建与作业部署的效率往往会成为制约团队交付的瓶颈。本文将记录一次真实的 Flink 项目架构优化过程：从最初冗长的多作业分别打包，到统一构建并利用 AspectJ 进行编译期字节码织入，最终在不侵入业务代码的前提下，优雅地解决了运行期全局参数初始化的难题。

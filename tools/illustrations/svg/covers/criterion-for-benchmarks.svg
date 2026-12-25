@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Benchmarking Rust with Criterion</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#F3EEE4"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.34"/>
+  <rect width="1600" height="900" fill="url(#grain)"/>
+  <rect x="30" y="30" width="1540" height="840" rx="30" fill="none" stroke="#22201B" stroke-opacity="0.17" stroke-width="2.5"/>
+  <circle cx="1440" cy="170" r="230" fill="#F2D9C8" opacity="0.6"/>
+  <circle cx="140" cy="790" r="210" fill="#E1E7D8" opacity="0.7"/>
+  <text x="110" y="128" class="mono" font-size="24" font-weight="bold" letter-spacing="3" fill="#9C5530">RUST · PERFORMANCE · CRITERION</text>
+  <text x="110" y="205" class="sans" font-size="58" font-weight="bold" fill="#22201B">性能基准测试，用数据说话</text>
+
+  <!-- Code card left -->
+  <g transform="translate(110 270)">
+    <rect x="10" y="10" width="590" height="430" rx="22" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="590" height="430" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <rect x="0" y="0" width="590" height="68" rx="22" fill="#22201B"/>
+    <rect x="8" y="48" width="574" height="20" fill="#22201B"/>
+    <circle cx="38" cy="34" r="9" fill="#C36D3F"/><circle cx="66" cy="34" r="9" fill="#DDAA4A"/><circle cx="94" cy="34" r="9" fill="#7D8C6F"/>
+    <text x="130" y="42" class="mono" font-size="23" font-weight="bold" fill="#FBF8F1">benches/bench_hash.rs</text>
+    <text x="34" y="122" class="mono" font-size="23" font-weight="bold" fill="#9C5530">criterion_group!</text>
+    <text x="34" y="164" class="mono" font-size="23" font-weight="bold" fill="#22201B">  (benches, bench_sha256);</text>
+    <text x="34" y="224" class="mono" font-size="23" font-weight="bold" fill="#3E6F91">criterion_main!</text>
+    <text x="34" y="266" class="mono" font-size="23" font-weight="bold" fill="#22201B">  (benches);</text>
+    <rect x="34" y="308" width="520" height="86" rx="14" fill="#F2D9C8"/>
+    <text x="56" y="346" class="mono" font-size="21" font-weight="bold" fill="#22201B">sample_size · warm_up_time</text>
+    <rect x="56" y="362" width="340" height="12" rx="6" fill="#22201B" opacity="0.32"/>
+  </g>
+
+  <!-- Chart card right -->
+  <g transform="translate(790 240)">
+    <rect x="10" y="10" width="690" height="480" rx="22" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="690" height="480" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <text x="38" y="58" class="mono" font-size="25" font-weight="bold" fill="#22201B">cargo bench · 报告</text>
+    <line x1="64" y1="406" x2="630" y2="406" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+    <line x1="64" y1="406" x2="64" y2="118" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+    <!-- bars -->
+    <rect x="110" y="250" width="86" height="156" rx="8" fill="#3E6F91" stroke="#22201B" stroke-width="5"/>
+    <rect x="244" y="188" width="86" height="218" rx="8" fill="#C36D3F" stroke="#22201B" stroke-width="5"/>
+    <rect x="378" y="302" width="86" height="104" rx="8" fill="#7D8C6F" stroke="#22201B" stroke-width="5"/>
+    <rect x="512" y="160" width="86" height="246" rx="8" fill="#DDAA4A" stroke="#22201B" stroke-width="5"/>
+    <g class="mono" font-size="17" font-weight="bold" fill="#22201B" opacity="0.72" text-anchor="middle">
+      <text x="153" y="440">old</text>
+      <text x="287" y="440">new</text>
+      <text x="421" y="440">base</text>
+      <text x="555" y="440">opt</text>
+    </g>
+    <!-- trend line -->
+    <path d="M100 300 L235 232 L370 332 L504 200 L620 214" fill="none" stroke="#22201B" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/>
+    <circle cx="504" cy="200" r="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+    <text x="38" y="462" class="mono" font-size="20" font-weight="bold" fill="#9C5530">CI / REGRESSION · THROUGHPUT</text>
+  </g>
+
+  <!-- stopwatch badge -->
+  <g transform="translate(715 500)">
+    <circle cx="0" cy="0" r="76" fill="#22201B" opacity="0.14"/>
+    <circle cx="0" cy="0" r="76" fill="#C36D3F" stroke="#22201B" stroke-width="7"/>
+    <circle cx="0" cy="0" r="52" fill="#FBF8F1" stroke="#22201B" stroke-width="4"/>
+    <line x1="0" y1="0" x2="0" y2="-34" stroke="#22201B" stroke-width="6" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="26" y2="14" stroke="#22201B" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-14" y="-96" width="28" height="20" rx="5" fill="#22201B"/>
+  </g>
+
+  <!-- command pill -->
+  <g transform="translate(555 742)">
+    <rect x="8" y="8" width="480" height="78" rx="39" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="480" height="78" rx="39" fill="#22201B"/>
+    <text x="240" y="50" text-anchor="middle" class="mono" font-size="30" font-weight="bold" fill="#FBF8F1">$ cargo bench</text>
+  </g>
+  <text x="150" y="846" class="mono" font-size="20" font-weight="bold" letter-spacing="2.0" fill="#22201B" opacity="0.6">RUST · CRITERION · BENCHMARKS</text>
+</svg>

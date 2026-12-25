@@ -1,12 +1,14 @@
 ---
 title: "Java Stream Api"
 date: 2020-04-29T23:23:57+08:00
-tags: ["java", "basics"]
-categories: ["theory"]
+description: "系统整理 Java Stream API 的常用知识点，包括流的创建方式、中间与终止操作、map 与 flatMap 的区别以及 collect 收集方法。"
+categories: ["theory", "Java"]
+tags: ["Java", "Stream API"]
+images:
+  - /images/covers/java-stream-api.webp
 ---
 Java的stream api真是功能强大，但写的时候总是忘，这里简单记录以下。
 
-<!--more-->
 ## 概念
 经常会搞混淆的应该就是Stream和Collection的区别。从定义上讲，Collection是一个内存数据结构，它包含了这个数据结构拥有的所有元素，每个元素都必须是确定的。也就是说，一个元素在加入到一个集合（Collection）中之前一定是计算好了的、确定的。而Stream从概念上固定的数据结构，它里面的元素可以按需计算。
 
@@ -156,7 +158,7 @@ System.out.println(upper);
 ```
 
 从这个例子可以看出，通过`map`，让这个`List<String>`中的每个元素都执行了`e.toUpperCase()`方法，输出的结果就是
-```
+```text
 [a, b, c, d]
 [A, B, C, D]
 ```
@@ -178,7 +180,7 @@ System.out.println(flat);
 举个不太恰当的例子，这里有3包牛奶，`map`方法只能把3包牛奶倒到3个杯子里，而`flatMap`可以把它们倒到1个杯子里。如何实现呢？当然就是在`flatMap`中把每个牛奶的袋子撕开，然后倒出来。
 
 例2的输出如下
-```
+```text
 [[a, b, c, d], [A, B, C, D]]
 [A, B, C, D, A, B, C, D]
 ```
@@ -217,24 +219,26 @@ System.out.println(g);
 System.out.println(h);
 ```
 结果如下
-```
+```text
 {k1=v1, k2=v2, k3=v3, k4=v4, k5=v5}
 {v1=k1, v2=k2, v3=k3, v4=k4, v5=k5}
 ```
+
 > 注意这个方法可能会有异常，因为如果原始输入中不同的key对应了相同的value，就无法生成新map了
-> ```
-> Exception in thread "main" java.lang.IllegalStateException: Duplicate key v3 (attempted merging values k3 and k4)
->	at java.base/java.util.stream.Collectors.duplicateKeyException(Collectors.java:133)
->	at java.base/java.util.stream.Collectors.lambda$uniqKeysMapAccumulator$1(Collectors.java:180)
->	at java.base/java.util.stream.ReduceOps$3ReducingSink.accept(ReduceOps.java:169)
->	at java.base/java.util.HashMap$EntrySpliterator.forEachRemaining(HashMap.java:1746)
->	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
->	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
->	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
->	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
->	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
->	at fun.happyhacker.java.stream.MapDemo.main(MapDemo.java:56)
->
+
+```text
+Exception in thread "main" java.lang.IllegalStateException: Duplicate key v3 (attempted merging values k3 and k4)
+	at java.base/java.util.stream.Collectors.duplicateKeyException(Collectors.java:133)
+	at java.base/java.util.stream.Collectors.lambda$uniqKeysMapAccumulator$1(Collectors.java:180)
+	at java.base/java.util.stream.ReduceOps$3ReducingSink.accept(ReduceOps.java:169)
+	at java.base/java.util.HashMap$EntrySpliterator.forEachRemaining(HashMap.java:1746)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
+	at fun.happyhacker.java.stream.MapDemo.main(MapDemo.java:56)
+```
 
 `Map`还有一个方法，可以把它的所有key输出到一个`List`，PHPer肯定又想到了`array_keys()`，没错，就是`keySet()`
 
@@ -257,6 +261,6 @@ val f = lower.stream().collect(Collectors.toMap(e -> e, String::toUpperCase));
 System.out.println(f);
 ```
 输出如下
-```
+```text
 {a=A, b=B, c=C, d=D}
 ```

@@ -1,13 +1,11 @@
 ---
 title: "可执行文件启动慢的原因分析"
-description: 
 date: 2024-07-09T14:49:27+08:00
-image: "images/covers/python-growing.webp"
-math: 
-license: 
-hidden: false
-comments: true
+description: "分析 PyInstaller 与 Nuitka 打包后的可执行文件启动变慢的原因，涵盖文件体积、冗余代码、动态库加载、调试信息和首次缓存，并给出优化建议。"
+categories: ["Python"]
 tags: ["Python", "PyInstaller", "Nuitka"]
+images:
+  - /images/covers/the-reason-why-executables-start-slowly.webp
 ---
 PyInstaller 和 Nuitka 在将 Python 应用程序打包成独立的可执行文件时，可能会导致启动时间变慢。以下是一些可能导致启动时间变慢的原因以及相应的解决方法：
 

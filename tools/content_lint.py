@@ -145,6 +145,8 @@ def _post_corpus(root: Path) -> dict[str, bool]:
     if not post_root.is_dir():
         return corpus
     for path in sorted(post_root.rglob("*.md")):
+        if path.name == "_index.md":
+            continue
         draft = False
         try:
             lines = path.read_text(encoding="utf-8").splitlines()
@@ -511,7 +513,13 @@ def lint_post(path: Path, root: Path = ROOT) -> list[str]:
 
 def _all_posts(root: Path) -> list[Path]:
     post_root = root / "content" / "post"
-    return sorted(post_root.rglob("*.md")) if post_root.is_dir() else []
+    if not post_root.is_dir():
+        return []
+    return [
+        path
+        for path in sorted(post_root.rglob("*.md"))
+        if path.name != "_index.md"
+    ]
 
 
 def _batch_posts(root: Path, batch_id: int) -> tuple[list[Path], str | None]:

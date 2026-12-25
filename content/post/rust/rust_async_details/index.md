@@ -1,15 +1,12 @@
 ---
 title: "Rust并发编程从入门到入门"
-description: 
 date: 2025-01-28T20:03:37+08:00
-image: 
-math: true
-license: 
-hidden: false
-draft: true
-comments: true
+description: "从所有权规则出发讲解 Rust 并发编程的基础，区分引用与借用概念，并结合借用检查器与实际代码说明并发安全的设计逻辑。"
 categories: ["Rust"]
-tags: ["并发编程", "高性能"]
+tags: ["并发编程", "高性能", "所有权"]
+images:
+  - /images/covers/rust_async_details.webp
+draft: true
 ---
 
 Rust以高性能和内存安全性著称，高性能的一个很重要的特性就是**无畏并发**，本文就来从最基础的概念开始来讲讲Rust的并发编程。
@@ -26,13 +23,12 @@ Rust以高性能和内存安全性著称，高性能的一个很重要的特性�
 
 Rust的所有权系统有这样一条规则：
 
-{{<callout "info" "所有权系统保证">}}
-1. 要么有一个可变引用 &mut  T<br>
-2. 要么有多个不可变引用 &T<br>
-3. 两者不能同时存在
-{{</callout>}}
+> [!NOTE] 所有权系统保证
+> 1. 要么有一个可变引用 `&mut T`
+> 2. 要么有多个不可变引用 `&T`
+> 3. 两者不能同时存在
 
-![alt text](mutable_and_imutable_borrows.png)
+![借用规则示例：可变引用与不可变引用不能同时存在](/images/posts/rust_async_details/mutable_and_imutable_borrows.png)
 
 这里要注意，如果上面的代码没有最后一行println!，就不会报错，这是由于NLL(Non-Lexical Lifetime)优化。
 

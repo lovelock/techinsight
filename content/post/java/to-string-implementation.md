@@ -1,13 +1,13 @@
 ---
 title: "实现 toJson() 方法"
 date: 2021-01-21T17:53:05+08:00
-tags: ["java", "json"]
+description: "使用Gson与Lombok ExtensionMethod为Java POJO实现toJson()方法并讨论其设计取舍。"
+tags: ["Java", "JSON", "Gson", "Lombok"]
 categories: ["theory"]
+images: ["/images/covers/to-string-implementation.webp"]
 ---
 
 Java 中 POJO 的`toString()`方法和我们预期的 JSON 格式不符合，而如果直接覆盖它写一个生成 JSON 的又不合适，因为当需要那种格式的时候就没得用的，所以本着各司其职的原则，我们来实现一个`toJson()`方法。
-
-<!--more-->
 
 ## 序列化库选择
 

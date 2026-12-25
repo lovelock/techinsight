@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="112" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62" text-anchor="start" font-weight="normal">Rust 动态链接库 (.so) 开发流程</text>
+<rect x="110" y="165" width="430" height="410" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="150" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">Rust 库项目</text>
+<rect x="150" y="255" width="350" height="190" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="175" y="300" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">crate-type = ["cdylib"]</text>
+<text x="175" y="345" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#9C5530" fill-opacity="1.0" text-anchor="start" font-weight="normal">extern "C" fn</text>
+<text x="175" y="390" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">#[unsafe(no_mangle)]</text>
+<text x="325" y="500" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">cbindgen 生成头文件</text>
+<text x="325" y="545" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">Makefile 构建安装</text>
+<line x1="550" y1="365" x2="650" y2="365" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="670" y="165" width="430" height="410" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="885" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">动态链接库</text>
+<rect x="710" y="255" width="350" height="110" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="885" y="320" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">librust_so_lib.so</text>
+<rect x="710" y="400" width="350" height="120" rx="14" fill="#E1E7D8" stroke="#22201B" stroke-width="2"/>
+<text x="885" y="445" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">add_numbers</text>
+<text x="885" y="480" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">create_greeting</text>
+<text x="885" y="550" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">ABI 稳定 · 内存安全</text>
+<line x1="1110" y1="365" x2="1210" y2="365" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1230" y="165" width="260" height="410" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1360" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">C 调用方</text>
+<rect x="1260" y="255" width="200" height="160" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="1360" y="300" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">test.c</text>
+<text x="1360" y="340" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="19" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">#include</text>
+<text x="1360" y="370" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="18" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">"rust_so_lib.h"</text>
+<text x="1360" y="480" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">gcc test.c</text>
+<text x="1360" y="515" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">-lrust_so_lib</text>
+<text x="1360" y="550" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">运行并验证</text>
+<rect x="110" y="620" width="1380" height="190" rx="22" fill="#DDAA4A" stroke="#22201B" stroke-width="2.5"/>
+<rect x="150" y="665" width="305" height="105" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="302" y="710" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="normal">cargo build</text>
+<text x="302" y="745" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">release 构建</text>
+<line x1="462" y1="718" x2="478" y2="718" stroke="#22201B" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="485" y="665" width="305" height="105" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="637" y="710" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="normal">cbindgen</text>
+<text x="637" y="745" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">导出 C 头文件</text>
+<line x1="797" y1="718" x2="813" y2="718" stroke="#22201B" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="820" y="665" width="305" height="105" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="972" y="710" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="normal">make install</text>
+<text x="972" y="745" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">安装库与头文件</text>
+<line x1="1132" y1="718" x2="1148" y2="718" stroke="#22201B" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="1155" y="665" width="305" height="105" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="1307" y="710" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#9C5530" fill-opacity="1.0" text-anchor="middle" font-weight="normal">gcc / C 程序</text>
+<text x="1307" y="745" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">链接调用</text>
+</svg>

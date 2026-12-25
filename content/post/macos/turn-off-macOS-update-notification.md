@@ -1,12 +1,14 @@
 ---
 title: "彻底关闭macOS系统升级提示"
 date: 2020-06-10T10:52:37+08:00
-tags: ["macOS", "tips"]
+description: "介绍在黑苹果 macOS 上彻底关闭系统升级提示的方法，包括关闭自动更新、用 softwareupdate 忽略指定版本以及重置 Dock 通知标记。"
 categories: ["in-action"]
+tags: ["macOS", "tips"]
+images:
+  - /images/covers/turn-off-macOS-update-notification.webp
 ---
 
 作为黑苹果用户，不知道直接更新系统会发生什么不可预知的问题，所以还是尽量避免升级。
-<!--more-->
 
 ## 设置方法
 
@@ -20,7 +22,7 @@ categories: ["in-action"]
 
 ### 2. 在终端执行以下命令
 
-```
+```bash
 sudo softwareupdate --ignore "macOS Catalina"
 defaults write com.apple.systempreferences AttentionPrefBundleIDs 0 
 killall Dock 

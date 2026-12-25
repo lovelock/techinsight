@@ -1,12 +1,11 @@
 ---
 title: "创建一个完整的可移植的Python运行环境"
-description: 
+description: "对比 PyInstaller、Nuitka、PyOxidizer 以及 shiv 搭配 Docker 等 Python 打包方案，说明如何把解释器、依赖与二进制文件一起打包成可移植的独立环境。"
 date: 2024-07-09T11:31:01+08:00
-image: "images/covers/python-growing.webp"
-math: 
-license: 
-hidden: false
-comments: true
+categories: ["Python"]
+tags: ["Python", "PyInstaller", "Nuitka", "shiv"]
+images:
+  - /images/covers/create-a-complete-python-env.webp
 ---
 有几种方法可以将 Python 解释器和您的应用程序一起打包，以创建一个完全独立的可执行文件。以下是几种常见的方法：
 
@@ -114,4 +113,4 @@ docker run -it my_app_image
 
 以上方法都可以将 Python 解释器和应用程序一起打包，创建一个完全独立的可执行文件。选择哪种方法取决于您的具体需求和目标平台。
 
-但是测试发现PyInstaller和Nuitka打包成的可执行文件，在启动时都有一个明显的延迟，这里是[解释](../可执行文件启动慢的原因分析)
+但是测试发现PyInstaller和Nuitka打包成的可执行文件，在启动时都有一个明显的延迟，这里是[解释](/p/可执行文件启动慢的原因分析/)

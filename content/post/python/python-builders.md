@@ -1,13 +1,11 @@
 ---
 title: "Python构建工具"
-description: 
 date: 2024-07-08T14:25:52+08:00
-image: images/covers/python-builders.png
-math: 
-license: 
-hidden: false
-comments: true
+description: "梳理 setuptools、wheel、build、tox、flit、poetry 等常见 Python 构建工具，并解释构建步骤的作用及 sdist、wheel 等产物。"
+categories: ["Python"]
 tags: ["Python", "setuptools", "wheel"]
+images:
+  - /images/covers/python-builders.webp
 ---
 虽然 Python 是一种解释型脚本语言，不需要像 C 或 C++ 那样进行编译，但在开发和发布 Python 项目时，仍然有一些构建步骤是必要的。这些步骤可以包括依赖管理、打包、测试、文档生成等。因此，Python 项目通常需要一些构建工具来简化和自动化这些任务。
 

@@ -1,12 +1,11 @@
 ---
 title: "像PHP风格一样的Go Array"
-description: 
+description: "介绍用 PHP 风格访问嵌套 JSON 数据的 Go 库 garray，对比结构体解析、map 类型断言与 PHP 数组写法的差异。"
 date: 2024-07-25T14:12:47+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
+categories: ["Go"]
+tags: ["Go", "JSON", "PHP"]
+images:
+  - /images/covers/go-array-in-php-style.webp
 ---
 
 ## Why?

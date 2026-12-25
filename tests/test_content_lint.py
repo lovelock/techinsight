@@ -242,6 +242,38 @@ class ContentLintTest(unittest.TestCase):
                 self.assertEqual(content_lint.main([str(self.post)]), 1)
             self.assertIn("description", stdout.getvalue())
 
+    def test_all_posts_and_cli_exclude_section_index(self) -> None:
+        section = self.root / "content" / "post" / "_index.md"
+        section.write_text(
+            "---\ntitle: Section Index\ntype: blog\n---\n\nSection body.\n",
+            encoding="utf-8",
+        )
+        self.assertEqual(content_lint._all_posts(self.root), [self.post])
+        with mock.patch.object(content_lint, "ROOT", self.root):
+            stdout = io.StringIO()
+            with contextlib.redirect_stdout(stdout):
+                self.assertEqual(content_lint.main([]), 0)
+            self.assertEqual(stdout.getvalue(), "")
+
+    def test_post_corpus_excludes_section_index(self) -> None:
+        section = self.root / "content" / "post" / "_index.md"
+        section.write_text(
+            "---\ntitle: Section Index\nslug: section-index\ndraft: true\n---\n",
+            encoding="utf-8",
+        )
+        corpus = content_lint._post_corpus(self.root)
+        self.assertNotIn("section-index", corpus)
+        self.assertEqual(corpus.get("demo"), False)
+
+    def test_explicit_section_index_path_still_lints(self) -> None:
+        section = self.root / "content" / "post" / "_index.md"
+        section.write_text(
+            "---\ntitle: Section Index\ntype: blog\n---\n\nBody.\n",
+            encoding="utf-8",
+        )
+        errors = lint_post(section, root=self.root)
+        self.assertIn("forbidden front matter field: type", errors)
+
 
 if __name__ == "__main__":
     unittest.main()

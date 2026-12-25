@@ -1,13 +1,14 @@
 ---
 title: "Java Optional Api Examples"
 date: 2020-12-23T22:27:03+08:00
-tags: ["java"]
-categories: []
+description: "通过 Person 和 Book 示例演示 Java Optional 的基本用法，说明链式调用仍可能抛出空指针异常及其局限性。"
+categories: ["Java"]
+tags: ["Java", "Optional"]
+images:
+  - /images/covers/java-optional-api-examples.webp
 ---
 
 自从知道了`Optional`的用法，我现在基本上能不用`if/else`就不用了，但现在发现这东西还是有一些局限性。
-
-<!--more-->
 
 ## 例子使用的两个类
 ```java
@@ -96,7 +97,7 @@ System.out.println(author);
 
 这时就会报错了
 
-```
+```text
 Exception in thread "main" java.lang.NullPointerException
 	at fun.happyhacker.optional.OptionalTest.main(OptionalTest.java:15)
 ```

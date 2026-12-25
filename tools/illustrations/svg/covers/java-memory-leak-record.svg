@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">Java 内存异常排查 · Docker</text>
+<rect x="130" y="200" width="760" height="520" rx="24" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="170" y="258" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">内存占用趋势（示意）</text>
+<line x1="185" y1="650" x2="850" y2="650" stroke="#22201B" stroke-width="2" stroke-opacity="0.35"/>
+<line x1="185" y1="310" x2="185" y2="650" stroke="#22201B" stroke-width="2" stroke-opacity="0.35"/>
+<polyline points="195,625 300,610 350,360 400,600 520,585 570,335 620,590 740,575 790,300 840,590" fill="none" stroke="#9C5530" stroke-width="5" stroke-linejoin="round"/>
+<text x="510" y="692" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">周期性突增 · 容器重启不释放</text>
+<rect x="950" y="200" width="520" height="220" rx="24" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="990" y="262" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" fill="#22201B" fill-opacity="1.0" text-anchor="bold" font-weight="normal">Docker 版本</text>
+<rect x="990" y="310" width="160" height="64" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1070" y="352" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">1.6.2</text>
+<line x1="1160" y1="342" x2="1240" y2="342" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<rect x="1260" y="310" width="180" height="64" rx="12" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1350" y="352" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">1.13.1</text>
+<text x="1210" y="398" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.75" text-anchor="middle" font-weight="normal">升级后问题解决</text>
+<rect x="950" y="460" width="520" height="260" rx="24" fill="#F2D9C8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="990" y="520" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="bold" font-weight="normal">排查工具</text>
+<rect x="990" y="550" width="140" height="58" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1060" y="588" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">jps</text>
+<rect x="1160" y="550" width="190" height="58" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1255" y="588" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">VisualVM</text>
+<rect x="990" y="630" width="150" height="58" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1065" y="668" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">perf</text>
+<rect x="1180" y="630" width="220" height="58" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1290" y="668" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">MAT / jmap</text>
+</svg>
+

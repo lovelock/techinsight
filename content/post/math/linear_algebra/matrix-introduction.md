@@ -1,14 +1,11 @@
 ---
 title: "线性代数快速入门:从矩阵到线性方程组，用例子看懂核心概念"
-description: 
+description: "从矩阵定义与常见特殊矩阵出发，结合具体计算例子讲解矩阵加法、数乘、乘法、行列式、逆矩阵，以及如何用逆矩阵求解线性方程组。"
 date: 2025-10-21T22:41:41+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
 categories: ["数学"]
-tags: ["algebra", "linear algebra", "线性代数", "矩阵"]
+tags: ["线性代数", "矩阵", "行列式", "逆矩阵"]
+images:
+  - /images/covers/matrix-introduction.webp
 ---
 
 很多人觉得线性代数难，其实是一开始没搞懂 “核心概念” 和 “具体运算” 的对应关系。今天咱们不绕弯子，从最基础的矩阵开始，每个概念都配实打实的计算例子，帮你把入门知识学扎实。
@@ -86,6 +83,7 @@ tags: ["algebra", "linear algebra", "线性代数", "矩阵"]
 所以结果：\(A×B = \begin{bmatrix} 58 & 64 \\ 139 & 154 \end{bmatrix}\)
 
 提醒：矩阵乘法不满足 “交换律”，比如 A×B 和 B×A 不一定相等（甚至可能一个能乘，一个不能乘），计算时千万别搞反顺序。
+
 ## 三、同型矩阵：理解 “为什么只有同型才能相加”
 
 ### 1. 什么是同型矩阵？

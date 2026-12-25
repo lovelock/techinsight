@@ -1,18 +1,17 @@
 ---
 title: "构建一个最简单的Python包"
-description: 
+description: "以一个最小示例逐步演示 Python 包的目录结构、__init__.py、setup.py 与 pyproject.toml 的编写，以及如何构建、安装并测试这个包。"
 date: 2024-07-08T15:04:13+08:00
-image: "images/covers/python-growing.webp"
-math: 
-license: 
-hidden: false
-comments: true
+categories: ["Python"]
+tags: ["Python", "setuptools", "pip"]
+images:
+  - /images/covers/create-a-simple-package.webp
 ---
 要创建一个最简单的 Python 包来演示包的作用，你只需创建一个包含必要文件和目录结构的项目。这个示例包不会有实际的功能，但它会展示如何构建和打包一个 Python 项目。
 
 ### 目录结构
 
-```
+```text
 my_simple_package/
 ├── my_simple_package/
 │   ├── __init__.py
@@ -118,7 +117,7 @@ python setup.py sdist bdist_wheel
 pip install dist/my_simple_package-0.1.0-py3-none-any.whl
 ```
 
-> 那么安装了之后的包去了哪里呢？参考[pip安装的包去了哪里](../pip安装的包在哪里)
+> 那么安装了之后的包去了哪里呢？参考[pip安装的包去了哪里](/p/pip安装的包在哪里/)
 
 ### 测试包
 

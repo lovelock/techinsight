@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="112" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62" text-anchor="start" font-weight="normal">Python 构建工具全景</text>
+<rect x="110" y="165" width="330" height="540" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="2.5"/>
+<text x="150" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">项目源码</text>
+<rect x="150" y="255" width="250" height="180" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="185" y="310" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">setup.py</text>
+<text x="185" y="350" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">setup.cfg</text>
+<text x="185" y="390" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">pyproject.toml</text>
+<text x="275" y="520" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">元数据与依赖</text>
+<line x1="465" y1="420" x2="535" y2="420" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="555" y="165" width="570" height="540" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="2.5"/>
+<text x="840" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">构建工具</text>
+<rect x="600" y="260" width="220" height="70" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="710" y="305" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">setuptools</text>
+<rect x="850" y="260" width="220" height="70" rx="14" fill="#E1E7D8" stroke="#22201B" stroke-width="2"/>
+<text x="960" y="305" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">wheel</text>
+<rect x="600" y="355" width="220" height="70" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="710" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">pip</text>
+<rect x="850" y="355" width="220" height="70" rx="14" fill="#E1E7D8" stroke="#22201B" stroke-width="2"/>
+<text x="960" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">build</text>
+<rect x="600" y="450" width="220" height="70" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="710" y="495" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">tox</text>
+<rect x="850" y="450" width="220" height="70" rx="14" fill="#E1E7D8" stroke="#22201B" stroke-width="2"/>
+<text x="960" y="495" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">flit</text>
+<rect x="600" y="545" width="220" height="70" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="2"/>
+<text x="710" y="590" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">poetry</text>
+<rect x="850" y="545" width="220" height="70" rx="14" fill="#E1E7D8" stroke="#22201B" stroke-width="2"/>
+<text x="960" y="590" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">pbr</text>
+<rect x="1150" y="165" width="340" height="540" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="2.5"/>
+<text x="1320" y="220" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">构建产物</text>
+<rect x="1190" y="270" width="260" height="155" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="1320" y="325" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">sdist</text>
+<text x="1320" y="375" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">.tar.gz</text>
+<line x1="1320" y1="465" x2="1320" y2="505" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1190" y="520" width="260" height="140" rx="22" fill="#DDAA4A" stroke="#22201B" stroke-width="2.5"/>
+<text x="1320" y="580" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">wheel</text>
+<text x="1320" y="625" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="23" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">.whl</text>
+<rect x="110" y="730" width="1380" height="70" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="776" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">依赖管理 · 打包分发 · C 扩展编译 · 测试检查 · 文档生成</text>
+</svg>

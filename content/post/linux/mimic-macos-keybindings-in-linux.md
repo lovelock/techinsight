@@ -1,14 +1,11 @@
 ---
 title: "Linux下模拟macOS键位绑定"
-description: 
 date: 2025-03-08T10:38:14+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "记录在 Linux 下借助 Toshy 模拟 macOS 键位绑定的过程，并分享在 VS Code 中解决快捷键冲突及 Vim 模式剪贴板问题的配置方法。"
 categories: ["Linux", "macOS"]
-tags: ["Linux", "macOS", "键位绑定", "Toshy", "VS Code", "Vim", "剪贴板"]
+tags: ["Linux", "macOS", "Toshy", "VS Code", "Vim"]
+images:
+  - /images/covers/mimic-macos-keybindings-in-linux.webp
 ---
 
 
@@ -90,7 +87,7 @@ cd toshy
 
 具体做法是，在Vim扩展配置中，勾选使用系统剪贴板。
 
-![](/static/images/vscode-vim-clipboard.png)
+![](/images/vscode-vim-clipboard.png)
 
 
 其他app如果想使用系统剪贴板可以自行搜索，一般都很简单。

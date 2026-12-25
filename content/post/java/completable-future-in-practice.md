@@ -1,14 +1,11 @@
 ---
 title: "CompletableFuture实例讲解"
-description: 
+description: "结合实例讲解 Java CompletableFuture 的常用方法，包括 thenApply、thenCompose、thenCombine、异常处理以及自定义线程池的异步执行。"
 date: 2024-08-16T16:22:17+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
-categories: ["java"]
-tags: ["future", "ForkJoinPool"]
+categories: ["Java"]
+tags: ["Java", "CompletableFuture", "ForkJoinPool"]
+images:
+  - /images/covers/completable-future-in-practice.webp
 ---
 
 这是为搞定Flink AsyncIO做的准备工作，要搞清楚CompletableFuture。基本都是[Guide To CompletableFuture](https://www.baeldung.com/java-completablefuture)这篇文章中的例子，在此基础上扩展了一些，最主要的就是在`Async`结尾的方法指定自定义线程池时，用默认的例子直接改成`Async`发现使用的仍然是`ForkJoinPool.commonPool`，但看前面人家的解释，说的是当并行度大于1时，所以就给这个例子加了一些并行度，也就是让这个Future内的任务本身又有一些并行，这时就符合文章的描述了。

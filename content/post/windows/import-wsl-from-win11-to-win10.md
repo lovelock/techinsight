@@ -1,14 +1,11 @@
 ---
 title: "把在Win11中生成的WSL导入到新安装的Win10中"
-description: 
 date: 2025-10-03T12:59:02+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "记录将 Windows 11 中已配置的 Debian WSL 通过 ext4.vhdx 导入新装 Windows 10 的过程，梳理 wsl --import、--vhd 与 wsl --update 等排查步骤。"
 categories: ["Windows"]
-tags: ["WSL"]
+tags: ["WSL", "Windows 10", "vhdx"]
+images:
+  - /images/covers/import-wsl-from-win11-to-win10.webp
 ---
 
 最近实在是受不了Windows 11 的卡顿和延迟，先在台式机上安装了Windows 10验证了一番，确实是指哪打哪、干脆利落，于是就把笔记本上预装的Win11给抹掉安装Win10了，安装之后也遇到了一些问题，最主要的是WSL。
@@ -25,7 +22,7 @@ tags: ["WSL"]
 
 ## 换了一个命令之后变成了未知错误
 
-```
+```powershell
 wsl --import Debian D:\WSL\Debian13 D:\WSL\Deiban\ext4.vhdx
 ```
 
@@ -34,13 +31,13 @@ wsl --import Debian D:\WSL\Debian13 D:\WSL\Deiban\ext4.vhdx
 ## 接近成功
 
 
-```
+```powershell
 wsl --import Debian D:\WSL\Debian13 D:\WSL\Deiban\ext4.vhdx
 ```
 
 这时候报的是vhdx文件需要用``--vhd`选项执行，因为默认要导入的是tar包。这时候我就理解了，因为正常的备份方式是先导出tar包，再导入，我这里使用的是vhdx，所以要指定不用tar包，所以在上面的命令上加上`--vhd`就可以了。
 
-```
+```powershell
 wsl --import Debian D:\WSL\Debian13 D:\WSL\Deiban\ext4.vhdx --vhd
 ```
 

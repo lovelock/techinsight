@@ -1,16 +1,15 @@
 ---
 title: "Learn Cmake in 30 Min"
 date: 2023-01-06T22:17:27+08:00
-tags: ["linux", "cmake", "c", "cxx"]
+description: "面向初学者的 CMake 入门教程，从最简单的可执行项目讲到静态库管理、依赖引用与单元测试，解释构建目录、生成器与 target 链接参数等关键概念。"
 categories: ["in-action"]
-image: cover.png
+tags: ["Linux", "CMake", "C", "C++"]
+images: ["/images/covers/learn-cmake-in-30-min.webp"]
 ---
 
 ## 什么是 CMake？它能干什么？
 
 CMake 是一个开源的跨平台自动化构建系统，它使用平台和编译器独立的配置文件来生成标准的构建文件，这使得开发者可以使用统一的方法来管理项目的构建过程。CMake的配置文件通常命名为 `CMakeLists.txt`，在这个文件中，开发者可以定义项目的源码文件、依赖关系、目标（如可执行文件和库）、编译选项以及其他构建参数。
-
-<!--more-->
 
 CMake的主要优势在于它的跨平台能力：它可以生成适用于多种平台和IDE的构建配置，包括Unix的Makefiles、Microsoft Visual Studio的解决方案文件、Apple的Xcode项目等。这样，使用CMake的项目可以轻松地在不同的开发环境中编译和运行，无需修改构建配置。
 
@@ -64,10 +63,9 @@ mkdir build && cd build
 cmake ..
 ```
 
-{{<callout "info" "为什么要费这劲呢？">}}
-{{</callout>}}
-你可能已经看到了，我们先创建了 `build` 目录，然后在它里面执行的是 `cmake ..`，也就是说 `cmake` 需要的文件在 `build` 的上层目录，那是不是直接在它的上层目录执行 `cmake .` 也是可以的呢？
-是的，但是这样做其实是个最佳实践，好处在于在必要时可以直接删除 `build` 目录，而不会对项目产生影响，否则 CMake 生成的文件散落在你的代码中，一定不是你想看到的结果。
+> [!NOTE] 为什么要费这劲呢？
+> 你可能已经看到了，我们先创建了 `build` 目录，然后在它里面执行的是 `cmake ..`，也就是说 `cmake` 需要的文件在 `build` 的上层目录，那是不是直接在它的上层目录执行 `cmake .` 也是可以的呢？
+> 是的，但是这样做其实是个最佳实践，好处在于在必要时可以直接删除 `build` 目录，而不会对项目产生影响，否则 CMake 生成的文件散落在你的代码中，一定不是你想看到的结果。
 
 这个命令通常在一个空的构建目录（通常是项目根目录的子目录，如 `build`）中执行。这是一种被推荐的外部构建方法，可以避免在源代码目录中生成构建文件。`.` 表示当前目录，而 `..` 表示当前目录的父目录，通常这个父目录包含顶层的 `CMakeLists.txt` 文件。
 
@@ -77,15 +75,14 @@ cmake ..
 - 根据顶层 `CMakeLists.txt` 文件来确定如何编译项目的源代码。
 - 生成对应于当前系统的构建文件（如Makefiles或者Visual Studio解决方案等）。
 
-{{<callout "info" "CMake 怎么知道要生成什么平台的文件呢？">}}
-{{</callout>}}
-
-CMake 确定使用哪种具体构建工具（如 Make 或 Visual Studio）的过程是在初次配置构建系统时发生的，也就是在你运行 `cmake` 命令来生成构建文件时。这个决定基于两个主要因素：
-
-1. **可用的构建工具**：CMake 会检测你的系统上安装了哪些构建工具。例如，如果你在 Windows 上且安装了 Visual Studio，CMake 默认会生成 Visual Studio 解决方案文件。如果你在 Linux 或 macOS 上，通常默认生成 Makefile。
-2. **用户指定的生成器**：用户可以通过 `-G` 选项显式指定使用哪个生成器，也就是构建系统类型。例如，即使在 Windows 上，你也可以通过 `-G "Unix Makefiles"` 选项告诉 CMake 生成 Makefile，使用 Make 工具进行构建，而不是使用 Visual Studio。类似地，如果你想要使用其他类型的构建系统，如 Ninja，你也可以通过 `-G "Ninja"` 来指定。
-
-当运行 `cmake` 命令没有指定 `-G` 选项时，CMake 会根据它检测到的环境和默认优先顺序选择一个生成器。一旦构建文件被生成，运行 `cmake --build .` 命令时，CMake 会使用相应的构建工具来编译项目，而不需要用户关心具体是使用 Make、Visual Studio 还是其他工具。这种抽象化的好处是，你可以用相同的命令在不同的平台和环境下构建你的项目。
+> [!NOTE] CMake 怎么知道要生成什么平台的文件呢？
+>
+> CMake 确定使用哪种具体构建工具（如 Make 或 Visual Studio）的过程是在初次配置构建系统时发生的，也就是在你运行 `cmake` 命令来生成构建文件时。这个决定基于两个主要因素：
+>
+> 1. **可用的构建工具**：CMake 会检测你的系统上安装了哪些构建工具。例如，如果你在 Windows 上且安装了 Visual Studio，CMake 默认会生成 Visual Studio 解决方案文件。如果你在 Linux 或 macOS 上，通常默认生成 Makefile。
+> 2. **用户指定的生成器**：用户可以通过 `-G` 选项显式指定使用哪个生成器，也就是构建系统类型。例如，即使在 Windows 上，你也可以通过 `-G "Unix Makefiles"` 选项告诉 CMake 生成 Makefile，使用 Make 工具进行构建，而不是使用 Visual Studio。类似地，如果你想要使用其他类型的构建系统，如 Ninja，你也可以通过 `-G "Ninja"` 来指定。
+>
+> 当运行 `cmake` 命令没有指定 `-G` 选项时，CMake 会根据它检测到的环境和默认优先顺序选择一个生成器。一旦构建文件被生成，运行 `cmake --build .` 命令时，CMake 会使用相应的构建工具来编译项目，而不需要用户关心具体是使用 Make、Visual Studio 还是其他工具。这种抽象化的好处是，你可以用相同的命令在不同的平台和环境下构建你的项目。
 #### 生成最终的可执行文件或库文件
 
 ```bash
@@ -111,7 +108,7 @@ cmake --build .
 
 ### 只包含必要元素的 `CMakeLists.txt`
 
-```
+```cmake
 cmake_minimum_required(VERSION 3.27)
 project(my_math)
 
@@ -150,12 +147,11 @@ int max(int, int);
 
 ```
 
-{{<callout "info" "为什么要有 `#ifndef`、`#define`、`#endif` 这些？">}}
-{{</callout>}}
-简单讲就是为了避免重复引用。
-先判断 `#ifndef` 也就是如果没有定义过这个 HEADER，那反过来讲如果定义过这个 HEADER 呢？是不是就执行后面所有的语句了？
-然后如果进入了，说明就是还没有引入过这个文件，就定义这个常量，这也帮助了第一步的判断
-最后是 `#endif`，说明整个 `#ifndef` 结束了
+> [!NOTE] 为什么要有 `#ifndef`、`#define`、`#endif` 这些？
+> 简单讲就是为了避免重复引用。
+> 先判断 `#ifndef` 也就是如果没有定义过这个 HEADER，那反过来讲如果定义过这个 HEADER 呢？是不是就执行后面所有的语句了？
+> 然后如果进入了，说明就是还没有引入过这个文件，就定义这个常量，这也帮助了第一步的判断
+> 最后是 `#endif`，说明整个 `#ifndef` 结束了
 
 ```c
 #include "my_math/my_math.h"
@@ -171,7 +167,7 @@ int max(int a, int b) {
 
 这是整个项目的所有文件，读者可以对照一下
 
-```
+```text
 ├── CMakeLists.txt
 ├── include
 │   └── my_math
@@ -184,7 +180,7 @@ int max(int a, int b) {
 
 #### 构建这个项目
 
-```
+```bash
 mkdir build && cd build && cmake .. && cmake --build .
 ```
 
@@ -212,17 +208,16 @@ target_link_libraries(HelloWorld my_math)
 target_include_directories(HelloWorld PRIVATE include/my_math/include)
 ```
 
-{{<callout "info" "`target_include_directories` 的第二个参数 `PRIVATE` 是什么意思？">}}
-{{</callout>}}
-这个命令为目标（可执行文件或库）指定包含目录，第二个参数可选值有 3 个：`PUBLIC`、`PRIVATE` 和 `INTERFACE`，这决定了包含目录的范围和传播行为：
-
-`PRIVATE`：指定的包含目录仅用于这个目标的构建，并且不会传递给依赖这个目标的其他目标。如果你有一个目标（如一个库或可执行文件），而这个目标的头文件仅在源文件中内部使用，没有在任何对外的头文件中使用，则应该将这些内部使用的头文件目录标记为 `PRIVATE`。
-
-`PUBLIC`：指定的包含目录既用于这个目标的构建，也会传递给依赖这个目标的其他目标。使用 `PUBLIC` 意味着连接到这个库的任何目标也将自动添加这些包含目录到它们的包含目录列表中。如果你的库的公共头文件需要某些路径才能被找到，那么这些路径应该被标记为 `PUBLIC`。
-
-`INTERFACE`：指定的包含目录不用于这个目标的构建，但会传递给依赖这个目标的其他目标。这通常用在只包含头文件的接口库上，这种情况下构建目标本身并不需要这些包含目录，但是使用该目标的其他目标需要。
-
-简而言之，`PRIVATE` 意味着仅用于构建当前目标，`PUBLIC` 意味着既用于构建当前目标也用于依赖它的目标，而 `INTERFACE` 意味着仅用于依赖当前目标的其他目标。
+> [!NOTE] `target_include_directories` 的第二个参数 `PRIVATE` 是什么意思？
+> 这个命令为目标（可执行文件或库）指定包含目录，第二个参数可选值有 3 个：`PUBLIC`、`PRIVATE` 和 `INTERFACE`，这决定了包含目录的范围和传播行为：
+>
+> `PRIVATE`：指定的包含目录仅用于这个目标的构建，并且不会传递给依赖这个目标的其他目标。如果你有一个目标（如一个库或可执行文件），而这个目标的头文件仅在源文件中内部使用，没有在任何对外的头文件中使用，则应该将这些内部使用的头文件目录标记为 `PRIVATE`。
+>
+> `PUBLIC`：指定的包含目录既用于这个目标的构建，也会传递给依赖这个目标的其他目标。使用 `PUBLIC` 意味着连接到这个库的任何目标也将自动添加这些包含目录到它们的包含目录列表中。如果你的库的公共头文件需要某些路径才能被找到，那么这些路径应该被标记为 `PUBLIC`。
+>
+> `INTERFACE`：指定的包含目录不用于这个目标的构建，但会传递给依赖这个目标的其他目标。这通常用在只包含头文件的接口库上，这种情况下构建目标本身并不需要这些包含目录，但是使用该目标的其他目标需要。
+>
+> 简而言之，`PRIVATE` 意味着仅用于构建当前目标，`PUBLIC` 意味着既用于构建当前目标也用于依赖它的目标，而 `INTERFACE` 意味着仅用于依赖当前目标的其他目标。
 
 ```c
 #include "my_math/my_math.h"
@@ -331,7 +326,7 @@ int main() {
 
 这时候去 `my_math` 的 `build` 目录里执行 ` cmake .. && cmake --build . && ctest` ，就会发现单元测试已经可以执行了。
 
-```
+```text
 ❯ ctest
 Test project /Users/frost/workspace/private/cmake-tutorial/simple-demo/third_party/my_math/build
     Start 1: my_math_tests

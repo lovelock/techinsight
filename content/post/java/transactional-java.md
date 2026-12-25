@@ -1,14 +1,11 @@
 ---
 title: "从单机代理到分布式博弈：彻底吃透 Spring 事务与 Seata 架构演进"
 date: 2026-03-14T12:00:00+09:00
+description: "从Spring @Transactional代理机制与自调用失效，讲到Seata AT分布式事务的取舍与补偿原理。"
 draft: false
-tags: ["Java", "Spring", "分布式事务", "Seata", "架构设计", "微服务"]
+tags: ["Java", "Spring", "分布式事务", "Seata", "架构设计"]
 categories: ["后端开发"]
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+images: ["/images/covers/transactional-java.webp"]
 ---
 
 在 Java 后端开发中，处理数据库事务往往是业务逻辑的重中之重。在单体应用时代，Spring 提供的 `@Transactional` 注解仿佛拥有黑魔法，只需轻轻一点，繁琐的提交与回滚便迎刃而解。然而，当系统迈入微服务与多数据源时代，这层魔法瞬间失效，开发者被迫直面分布式系统中最残酷的 CAP 定理。

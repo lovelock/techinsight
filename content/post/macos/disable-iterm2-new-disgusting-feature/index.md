@@ -1,14 +1,11 @@
 ---
 title: "关掉iTerm一个非常恼人的功能"
-description:
+description: "记录 iTerm2 点击终端窗口后出现恼人外框的问题排查过程，以及通过偏好设置关闭该区域高亮框选功能的方法。"
 date: 2025-01-15T10:49:20+08:00
-image:
-math: true
-license:
-hidden: false
-comments: true
-categories: ["macos"]
-tags: ["iterm"]
+categories: ["macOS"]
+tags: ["iTerm2", "macOS", "终端", "Homebrew"]
+images:
+  - /images/covers/disable-iterm2-new-disgusting-feature.webp
 ---
 
 近期不知道是怎么回事，
@@ -16,11 +13,11 @@ iTerm鼠标点一下就会出现一个外框，再点一下就消失了，非常
 
 不点击时这样
 
-![](no-click.png)
+![](/images/posts/disable-iterm2-new-disgusting-feature/no-click.png)
 
 点击一下就变成这样
 
-![](on-click.png)
+![](/images/posts/disable-iterm2-new-disgusting-feature/on-click.png)
 
 当然这不是我平时使用的状态，只是说明一下这个难受的状态。
 
@@ -28,10 +25,10 @@ iTerm鼠标点一下就会出现一个外框，再点一下就消失了，非常
 
 用appcleaner卸载，又重新安装之后终于复现了
 
-![](shit.png)
+![](/images/posts/disable-iterm2-new-disgusting-feature/shit.png)
 
 点击那个链接就跳到这个配置页
 
-![](the-root-of-the-shit.png)
+![](/images/posts/disable-iterm2-new-disgusting-feature/the-root-of-the-shit.png)
 
 仔细看这个功能是为了让搜索高亮字符串的时候限制在选定的区域，看起来是个非常有用的功能，但这个展示方式真是太annoying了。

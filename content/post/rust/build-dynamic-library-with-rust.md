@@ -1,14 +1,11 @@
 ---
 title: "使用 Rust 开发动态链接库（.so）完整指南"
-description: 
 date: 2025-08-01T16:14:03+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
-categories: ["rust"]
-tags: ["clang"]
+description: "完整介绍使用 Rust 开发动态链接库的流程，涵盖 Cargo 配置、extern C 接口、cbindgen 头文件生成、Makefile 构建、C 调用示例及跨平台注意事项。"
+categories: ["Rust"]
+tags: ["Rust", "FFI", "C", "Makefile"]
+images:
+  - /images/covers/build-dynamic-library-with-rust.webp
 ---
 
 ## 目录
@@ -219,7 +216,7 @@ make install PREFIX=/custom/install/path
 
 建议包含以下文件结构：
 
-```
+```text
 dist/
 ├── include/
 │└── rust_so_lib.h# 头文件

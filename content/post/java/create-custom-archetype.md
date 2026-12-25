@@ -1,13 +1,14 @@
 ---
 title: "创建一个自定义的Archetype"
 date: 2020-11-18T23:03:17+08:00
-tags: ["maven", "java", "archetype"]
-categories: ["in-action"]
+description: "介绍如何基于 maven-archetype-quickstart 定制并安装自己的 Maven Archetype，让新建项目自动带上常用依赖与配置，减少重复修改。"
+tags: ["Maven", "Java", "Archetype"]
+categories: ["Java", "in-action"]
+images:
+  - /images/covers/create-custom-archetype.webp
 ---
 
 用默认的archetype太烦了，每次都要改很多东西，不如自己创建一个。
-
-<!--more-->
 
 ## 为什么要自己定义archetype
 
@@ -49,7 +50,7 @@ categories: ["in-action"]
 
 执行`mvn archetype:generate -DarchetypeCatalog=local`，会产生一个交互
 
-```
+```text
 ➜  my-project mvn archetype:generate -DarchetypeCatalog=local
 [INFO] Scanning for projects...
 [INFO]

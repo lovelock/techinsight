@@ -1,14 +1,11 @@
 ---
 title: "细说流处理和消息队列的区别"
-description: 
 date: 2024-08-15T14:40:12+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
-categories: []
-tags: ["架构设计"]
+description: "结合 Flink 使用经验，分析流处理框架与消息队列在业务处理、检查点和扩容上的本质差异，并给出解耦的消息消费架构设想。"
+categories: ["后端开发", "系统设计"]
+tags: ["架构设计", "Flink", "消息队列"]
+images:
+  - /images/covers/differences-between-streams-and-message-queue.webp
 ---
 
 当我们说消息队列消费时，指的是什么？

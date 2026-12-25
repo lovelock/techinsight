@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Accelerate Maven downloads with Aliyun mirror</title>
+  <defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#F3EEE4"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.34"/>
+  <rect x="30" y="30" width="1540" height="840" rx="30" fill="none" stroke="#22201B" stroke-opacity="0.17" stroke-width="2.5"/>
+  <circle cx="1440" cy="740" r="220" fill="#F2D9C8" opacity="0.58"/>
+  <circle cx="170" cy="150" r="170" fill="#D9E5ED" opacity="0.6"/>
+  <rect x="140" y="312" width="290" height="250" rx="22" fill="#22201B" opacity="0.14"/>
+  <rect x="130" y="300" width="290" height="250" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+  <text x="160" y="352" class="mono" font-size="24" font-weight="bold" letter-spacing="0.5" fill="#9C5530" opacity="1" text-anchor="start">project</text>
+  <rect x="160" y="384" width="230" height="20" rx="10" fill="#22201B" opacity="0.28"/>
+  <rect x="160" y="420" width="180" height="20" rx="10" fill="#22201B" opacity="0.28"/>
+  <rect x="160" y="470" width="110" height="44" rx="12" fill="#D9E5ED" stroke="#22201B" stroke-width="5"/>
+  <text x="215" y="500" class="mono" font-size="20" font-weight="bold" letter-spacing="0" fill="#22201B" opacity="0.9" text-anchor="middle">build</text>
+  <g>
+    <path d="M520 440 C470 440 450 404 468 374 C464 330 514 306 556 326 C584 286 660 282 700 314 C750 296 810 322 814 366 C862 372 872 424 840 440 Z" fill="#D9E5ED" stroke="#22201B" stroke-width="7" stroke-linejoin="round"/>
+    <text x="660" y="384" text-anchor="middle" class="sans" font-size="36" font-weight="bold" fill="#22201B">Aliyun</text>
+    <text x="660" y="420" text-anchor="middle" class="mono" font-size="17" fill="#22201B" opacity="0.75">maven.aliyun.com</text>
+  </g>
+  <rect x="1000" y="170" width="300" height="118" rx="20" fill="#22201B" opacity="0.12"/>
+  <rect x="992" y="162" width="300" height="118" rx="20" fill="#F2D9C8" stroke="#22201B" stroke-width="7"/>
+  <rect x="1014" y="182" width="70" height="70" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+  <path d="M1034 204 h30 M1034 222 h20" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+  <text x="1112" y="224" class="mono" font-size="28" font-weight="bold" letter-spacing="0.5" fill="#22201B" opacity="1" text-anchor="start">jar</text>
+  <text x="1112" y="258" class="sans" font-size="17" font-weight="normal" letter-spacing="0" fill="#22201B" opacity="0.62" text-anchor="start">dependency</text>
+  <rect x="1090" y="350" width="300" height="118" rx="20" fill="#22201B" opacity="0.12"/>
+  <rect x="1082" y="342" width="300" height="118" rx="20" fill="#E1E7D8" stroke="#22201B" stroke-width="7"/>
+  <rect x="1104" y="362" width="70" height="70" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+  <path d="M1124 384 h30 M1124 402 h20" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+  <text x="1202" y="404" class="mono" font-size="28" font-weight="bold" letter-spacing="0.5" fill="#22201B" opacity="1" text-anchor="start">pom</text>
+  <text x="1202" y="438" class="sans" font-size="17" font-weight="normal" letter-spacing="0" fill="#22201B" opacity="0.62" text-anchor="start">dependency</text>
+  <rect x="1180" y="530" width="300" height="118" rx="20" fill="#22201B" opacity="0.12"/>
+  <rect x="1172" y="522" width="300" height="118" rx="20" fill="#DDAA4A" stroke="#22201B" stroke-width="7"/>
+  <rect x="1194" y="542" width="70" height="70" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+  <path d="M1214 564 h30 M1214 582 h20" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+  <text x="1292" y="584" class="mono" font-size="28" font-weight="bold" letter-spacing="0.5" fill="#22201B" opacity="1" text-anchor="start">plugin</text>
+  <text x="1292" y="618" class="sans" font-size="17" font-weight="normal" letter-spacing="0" fill="#22201B" opacity="0.62" text-anchor="start">dependency</text>
+  <line x1="900" y1="480" x2="450" y2="480" stroke="#9C5530" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 480 L473.6 469.0 M450 480 L473.6 491.0" stroke="#9C5530" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <g stroke="#C36D3F" stroke-width="7" stroke-linecap="round">
+    <path d="M890 560 h70"/>
+    <path d="M920 600 h90"/>
+    <path d="M860 640 h60"/>
+  </g>
+  <path d="M760 520 L718 590 L752 590 L728 650 L796 570 L760 570 Z" fill="#DDAA4A" stroke="#22201B" stroke-width="6" stroke-linejoin="round"/>
+  <text x="660" y="200" class="sans" font-size="24" font-weight="bold" letter-spacing="0.5" fill="#22201B" opacity="0.75" text-anchor="middle">fast mirror</text>
+  <text x="660" y="560" class="sans" font-size="22" font-weight="bold" letter-spacing="0.5" fill="#9C5530" opacity="0.95" text-anchor="middle">↓ 加速下载</text>
+  <text x="150" y="806" class="mono" font-size="20" font-weight="bold" letter-spacing="2.0" fill="#22201B" opacity="0.6" text-anchor="start">JAVA · ALIYUN MAVEN MIRROR</text>
+
+</svg>

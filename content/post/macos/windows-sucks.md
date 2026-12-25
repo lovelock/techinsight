@@ -1,15 +1,11 @@
-
 ---
 title: "Windows11 怎么可以这么烂？？？"
-description: 
+description: "吐槽 Windows 11 在机械革命笔记本上的实际使用体验，涵盖休眠唤醒、系统广告、高分屏缩放、键盘输入法与浏览器等问题，并对比 macOS 的稳定性。"
 date: 2024-08-14T18:13:23+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
-categories: []
-tags: ["windows"]
+categories: ["Windows", "macOS"]
+tags: ["Windows", "Windows 11", "macOS"]
+images:
+  - /images/covers/windows-sucks.webp
 ---
 
 打脸时刻到来，我还是太年轻了。

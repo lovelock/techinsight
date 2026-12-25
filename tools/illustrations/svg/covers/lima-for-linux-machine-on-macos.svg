@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62" text-anchor="start" font-weight="normal">macOS · Lima · Linux 虚拟机</text>
+<rect x="150" y="250" width="380" height="310" rx="22" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="340" y="310" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="30" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">macOS 宿主机</text>
+<text x="340" y="360" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">$ brew install lima</text>
+<text x="340" y="405" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">$ limactl start</text>
+<line x1="550" y1="405" x2="615" y2="405" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="630" y="270" width="340" height="270" rx="24" fill="#F2D9C8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="345" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="52" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Lima</text>
+<text x="800" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="32" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">QEMU</text>
+<text x="800" y="450" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="0.8" text-anchor="middle" font-weight="normal">Linux Machine</text>
+<line x1="985" y1="405" x2="1050" y2="405" stroke="#22201B" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1070" y="240" width="380" height="330" rx="22" fill="#E1E7D8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="1260" y="300" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Linux VM · Debian</text>
+<text x="1095" y="350" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">$ lima</text>
+<text x="1095" y="395" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">debian@lima:~$</text>
+<text x="1095" y="440" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">共享目录 ~</text>
+<text x="1095" y="485" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="start" font-weight="normal">SSH 自动配置</text>
+<line x1="340" y1="560" x2="340" y2="640" stroke="#22201B" stroke-width="2" stroke-dasharray="8 8"/>
+<line x1="1260" y1="570" x2="1260" y2="640" stroke="#22201B" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="300" y="640" width="1000" height="100" rx="22" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="800" y="700" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">共享挂载：~ 与 /tmp/lima（writable: true）</text>
+<text x="800" y="810" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#22201B" fill-opacity="0.8" text-anchor="middle" font-weight="normal">Apple Silicon 跨架构 · Ryzentosh 需手写 QEMU 参数</text>
+</svg>

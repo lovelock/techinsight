@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import sys
 import unittest
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -12,6 +13,25 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from support import ROOT, build_site  # noqa: E402
+
+
+def _about_page_references(html: str) -> list[str]:
+    """Return About page/nav references without matching tags like About:config."""
+    references: list[str] = []
+    for href in re.findall(r'<a\b[^>]*\bhref=["\']([^"\']+)["\']', html, re.I):
+        if urlparse(href).path.rstrip("/") == "/about":
+            references.append(f"href={href}")
+    for tag in re.findall(r"<[^>]+>", html):
+        for attr in ("aria-label", "title", "data-td-navbar-label"):
+            values = re.findall(rf"""\b{attr}=["']([^"']*)["']""", tag, re.I)
+            for value in values:
+                if unescape(value).strip().casefold() == "about":
+                    references.append(f"{attr}={value}")
+    for anchor in re.findall(r"<a\b[^>]*>(.*?)</a>", html, re.I | re.S):
+        visible = unescape(re.sub(r"<[^>]+>", "", anchor)).strip()
+        if visible.casefold() == "about":
+            references.append(f"text={visible}")
+    return references
 
 
 def _stylesheet_files(html: str, public: Path) -> list[Path]:
@@ -76,7 +96,11 @@ class BrandHomeTest(unittest.TestCase):
     def test_footer_copyright_and_no_about(self) -> None:
         self.assertIn("2014", self.html)
         self.assertIn("CC BY-NC-SA 4.0", self.html)
-        self.assertNotIn("About", self.html)
+        self.assertEqual(
+            _about_page_references(self.html),
+            [],
+            "home page contains an About page/nav entry",
+        )
         self.assertNotIn("/about/", self.html)
 
     def test_no_logo_or_wordmark_config(self) -> None:

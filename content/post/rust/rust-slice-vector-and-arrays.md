@@ -1,14 +1,11 @@
 ---
 title: "深度解析 Rust 中的 Slice、Array 与 Vector：特性、关联与底层实现"
-description: 
 date: 2025-11-01T22:26:20+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "对比 Rust 中 Array、Vector 与 Slice 的底层内存布局、所有权模型和使用限制，并通过表格与代码示例说明三者的关联与选型依据。"
 categories: ["Rust"]
 tags: ["slice", "array", "vector"]
+images:
+  - /images/covers/rust-slice-vector-and-arrays.webp
 ---
 
 

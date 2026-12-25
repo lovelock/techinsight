@@ -1,14 +1,11 @@
 ---
 title: "Jupyter Matplotlib 的中文字体问题"
-description:
 date: 2025-01-17T14:44:07+08:00
-image:
-math: true
-license:
-hidden: false
-comments: true
-categories: ["python"]
-tags: ["python", "jupyter", "matplotlib"]
+description: "介绍在 Jupyter 中使用 Matplotlib 绘图时中文显示为方块的问题，通过查询系统可用字体名称并设置 font.family，让图表正常显示中文。"
+categories: ["Python"]
+tags: ["Python", "Jupyter", "Matplotlib"]
+images:
+  - /images/covers/jupyter-matplotlib-chinese-font.webp
 ---
 
 Jupyter Note Book是个好东西，可以很方便地写一些脚本来执行，很多时候都需要画图，但是一个很头疼的问题是画图用的matplotlib用的默认字体中不包含中文，知道可以用
@@ -30,7 +27,7 @@ for i in a:
 
 这样就可以把matplotlib能用的所有字体都打印出来，选择带heiti或者songti的就可以用了，我选择的是STHeiti，确实解决了这个问题。
 
-![](./images/matplotlib-chinese-font.png)
+![Jupyter 中使用中文字体绘制图表的示例](/images/matplotlib-chinese-font.png)
 
 简化一下，可以下面这个脚本来只打印可能是中文的字体
 

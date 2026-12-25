@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#22201B"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#FBF8F1"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="#F3EEE4"/>
+<rect x="24" y="24" width="1552" height="852" rx="28" fill="url(#grain)"/>
+<rect x="52" y="52" width="1496" height="796" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-opacity="0.10" stroke-width="2"/>
+<text x="110" y="118" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="28" fill="#22201B" fill-opacity="0.62">流处理 vs 消息队列</text>
+<rect x="120" y="190" width="650" height="560" rx="24" fill="#D9E5ED" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="445" y="260" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Stream 流处理</text>
+<rect x="170" y="350" width="130" height="80" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="235" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">filter</text>
+<rect x="380" y="350" width="130" height="80" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="445" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">map</text>
+<rect x="590" y="350" width="130" height="80" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="655" y="400" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="22" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">window</text>
+<line x1="300" y1="390" x2="380" y2="390" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<line x1="510" y1="390" x2="590" y2="390" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<path d="M175,580 Q250,520 325,580 T475,580 T625,580 T715,580" fill="none" stroke="#9C5530" stroke-width="5"/>
+<text x="445" y="680" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">集群内计算 · 依赖较少</text>
+<rect x="830" y="190" width="650" height="560" rx="24" fill="#F2D9C8" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="1155" y="260" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="32" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="bold">Message Queue 消息队列</text>
+<rect x="900" y="320" width="110" height="80" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<rect x="1030" y="320" width="110" height="80" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<rect x="1160" y="320" width="110" height="80" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<rect x="1290" y="320" width="110" height="80" rx="12" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="955" y="370" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">msg</text>
+<text x="1085" y="370" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">msg</text>
+<text x="1215" y="370" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">msg</text>
+<text x="1345" y="370" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="20" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">msg</text>
+<line x1="1010" y1="400" x2="1010" y2="490" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<line x1="1270" y1="400" x2="1270" y2="490" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<rect x="910" y="500" width="220" height="90" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1020" y="553" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">consumer</text>
+<rect x="1170" y="500" width="220" height="90" rx="14" fill="#FBF8F1" fill-opacity="1.0" stroke="#22201B" stroke-width="2"/>
+<text x="1280" y="553" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace" font-size="24" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">consumer</text>
+<line x1="1020" y1="590" x2="1020" y2="640" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<line x1="1280" y1="590" x2="1280" y2="640" stroke="#22201B" stroke-width="3" stroke-opacity="1.0" marker-end="url(#arrow)"/>
+<rect x="970" y="650" width="400" height="65" rx="18" fill="#DDAA4A" fill-opacity="1.0" stroke="#22201B" stroke-width="2.5"/>
+<text x="1170" y="692" font-family="'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif" font-size="26" fill="#22201B" fill-opacity="1.0" text-anchor="middle" font-weight="normal">外部接口 / 数据库</text>
+</svg>
+

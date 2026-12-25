@@ -1,14 +1,11 @@
 ---
 title: "WebAssembly（Wasm）入门指南：从基础到实践"
-description: 
 date: 2025-04-29T15:39:59+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
-categories: ["rust"]
-tags: ["wasm"]
+description: "介绍 WebAssembly 的基础概念、核心特点与 Rust 开发环境搭建，演示编译 Wasm 模块并在浏览器中调用的流程及应用场景。"
+categories: ["Rust"]
+tags: ["WebAssembly", "Wasm", "Rust"]
+images:
+  - /images/covers/wasm-introduction.webp
 ---
 
 ## 一、WebAssembly简介
@@ -38,7 +35,7 @@ cargo install wasm-pack
 
 ### 2. 项目结构
 
-```
+```text
 wasm-demo/
 ├── Cargo.toml
 ├── src/

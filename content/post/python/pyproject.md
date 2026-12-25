@@ -1,13 +1,11 @@
 ---
 title: "Pyproject简明介绍"
-description: 
 date: 2024-07-08T14:23:21+08:00
-image: images/covers/python-pyproject.png
-math: 
-license: 
-hidden: false
-comments: true
-tags: ["Python", "Pyproject"]
+description: "介绍 Python 标准配置文件 pyproject.toml，说明其如何定义构建系统要求、项目元数据与工具配置，并与 setup.py 对比。"
+categories: ["Python"]
+tags: ["Python", "pyproject", "setuptools"]
+images:
+  - /images/covers/pyproject.webp
 ---
 `pyproject.toml` 文件是 Python 项目的新标准配置文件，它遵循 PEP 517 和 PEP 518 的规范。这个文件的主要目的是定义项目构建系统的要求，从而使得项目的构建过程更加标准化和独立于具体的构建工具。
 

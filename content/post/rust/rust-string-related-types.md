@@ -1,14 +1,11 @@
 ---
 title: "深入解析 Rust 中的字符串类型：关系、区别与 '0x00' 处理方案"
-description: 
 date: 2025-11-01T21:46:01+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "系统梳理 Rust 中 str、String、char、OsString、Path 与 CString 等字符串与字节类型的差异和转换关系，并说明其如何避免 C/C++ 的空字符截断问题。"
 categories: ["Rust"]
-tags: ["string"]
+tags: ["Rust", "字符串", "UTF-8"]
+images:
+  - /images/covers/rust-string-related-types.webp
 ---
 
 对于刚接触 Rust 的开发者而言，字符串类型往往是一道 “入门难关”。不同于许多编程语言中单一的字符串类型，Rust 提供了`String`、`str`以及一系列相关衍生类型，它们各自承载着不同的设计目标与使用场景，且内部实现细节时常会影响到实际编码，容易引发类型错误。本文将系统梳理这些字符串类型的核心区别与关联，并结合 C/C++ 字符串处理的痛点，详解 Rust 如何优雅解决 '\0'（即 0x00）截断问题。

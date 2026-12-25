@@ -1,10 +1,11 @@
 ---
 title: "PHP解决curl响应过大时爆内存的问题"
 date: 2024-04-09T17:46:03+08:00
-image: /images/covers/curl-with-large-response-oom-fix.png
-hidden: false
-comments: true
+description: "介绍 PHP 使用 cURL 请求大响应时内存暴涨的解决思路：关闭 CURLOPT_RETURNTRANSFER，改用 CURLOPT_FILE 直接写入文件或通过写回调控制写入。"
+categories: ["PHP"]
 tags: ["PHP", "curl"]
+images:
+  - /images/covers/curl-with-large-response-oom-fix.webp
 ---
 
 PHP 调用 http 服务此前一直都是封装的 curl，这事儿我也干过不少次了，不过今天碰到了一个新问题。
@@ -21,7 +22,9 @@ curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 
 参考了[这个问题](https://stackoverflow.com/questions/7967531/php-curl-read-remote-file-and-write-contents-to-local-file)，给出了两个思路。
 
-{{< bilibili "//player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1"  >}}
+<div class="video-container" style="position:relative;width:100%;padding-bottom:56.25%;height:0;overflow:hidden;">
+  <iframe src="https://player.bilibili.com/player.html?aid=1302993488&bvid=BV1DM4m1Q71a&cid=1499653065&p=1" title="Bilibili 视频" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen="true" scrolling="no" loading="lazy"></iframe>
+</div>
 
 ## 直接写入文件
 

@@ -1,12 +1,11 @@
 ---
 title: "Go语言的类型选择"
-description: 
+description: "讲解 Go 语言中类型选择 type switch 的语法与工作原理，说明变量如何在各个 case 分支中同时持有确定的类型和实际的接口值。"
 date: 2024-07-25T14:32:18+08:00
-image: 
-math: 
-license: 
-hidden: false
-comments: true
+categories: ["Go"]
+tags: ["Go", "类型断言", "类型选择"]
+images:
+  - /images/covers/go-type-select.webp
 ---
 
 在Go语言中，类型断言(type assertion)和类型选择(type switch)是用于检查和操作空接口类型`interface{}`或`any`（自Go 1.18开始引入的别名）的两个重要特性。

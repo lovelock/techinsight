@@ -1,18 +1,10 @@
 ---
 title: 使用C语言实现一个线程安全的AC自动机
-description: 
 date: 2024-04-10T23:47:17+08:00
-image: /images/covers/a-threadsafe-ac-automaton-with-c.png
-math: 
-license: 
-hidden: false
-comments: true
-draft: false
-tags:
-  - c
-  - 线程安全
-  - 并发
-  - 算法
+description: "通过将 AC 自动机中与单次搜索相关的可变状态拆分到独立的搜索结构体，让共享 Trie 保持不可变，并配合多线程测试验证线程安全改造思路。"
+categories: ["Code"]
+tags: ["C", "线程安全", "并发", "算法"]
+images: ["/images/covers/a-threadsafe-ac-automaton-with-c.webp"]
 ---
 ## 背景
 

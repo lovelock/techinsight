@@ -1,10 +1,10 @@
 ---
 title: "使用Ninja作为CMake的后端"
 date: 2024-04-04T22:00:30+08:00
-image: /images/covers/CMake-with-Ninja-cover.png
-hidden: false
-tags: ["cmake", "ninja"]
+description: "介绍如何在 CMake 中通过 -G \"Ninja\" 指定 Ninja 作为后端生成器，对比其与 Unix Makefiles 的参数差异，并总结 Ninja 在增量构建与大型项目中的速度优势。"
 categories: ["in-action"]
+tags: ["CMake", "Ninja"]
+images: ["/images/covers/cmake-with-ninja.webp"]
 ---
 
 使用CMake的小伙伴可能大部分都是在（类）Unix环境下，所以一般都是用Unix Makefile作为默认后端，我这两天在修改一个多年前的C项目，把它从一坨Automake、Autoconf中拯救出来，改成了CMake的形式，清爽多了。
@@ -39,8 +39,8 @@ cmake --build
 
 由于代码量比较少，所以比较下来区别不大，但公司的那个C项目，实际使用时还是有点明显的。
 
-![CMake with Ninja build time](/images/CMake-with-Ninja-build-time.png)
-![CMake with Unix Makefiles build time](/images/CMake-with-Unix-Makefiles-build-time.png)
+![Ninja 增量编译概念示意：只重建受影响的模块](/images/posts/cmake-with-ninja/ninja-incremental-build.webp)
+![CMake 生成器对比概念示意：Unix Makefiles 与 Ninja](/images/posts/cmake-with-ninja/cmake-generators-compare.webp)
 
 查了一下Help，如下
 

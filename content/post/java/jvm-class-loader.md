@@ -1,13 +1,13 @@
 ---
 title: "JVM类加载器"
 date: 2020-10-27T22:04:17+08:00
+description: "通过自定义ClassLoader实现class文件变更热加载，并对比Tomcat的类加载与热部署思路。"
 tags: ["Java", "JVM"]
 categories: ["in-action"]
+images: ["/images/covers/jvm-class-loader.webp"]
 ---
 
 刚看完《Java高并发编程详解——多线程与架构设计》的第10章，实验一下类似Tomcat的热加载的方法。
-
-<!--more-->
 
 这一章的主要内容如下图
 

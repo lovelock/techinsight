@@ -1,15 +1,12 @@
 ---
 title: "001 Wsl Env Startup"
-description: 
 date: 2025-10-03T23:23:30+08:00
-image: 
-math: true
-license: 
-hidden: false
-comments: true
+description: "记录在 Windows WSL 的 Ubuntu 环境中安装配置 ROCm 6.2.4 与 HIP SDK 等依赖的初始化过程，供后续搭建本地环境参考。"
+categories: ["Linux", "LLM"]
+tags: ["WSL", "Ubuntu", "ROCm", "AMD"]
+images:
+  - /images/covers/001-wsl-env-startup.webp
 draft: true
-categories: []
-tags: []
 ---
 
 ## 安装Ubuntu WSL

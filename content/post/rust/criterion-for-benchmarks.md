@@ -1,14 +1,11 @@
 ---
 title: "使用 Rust Criterion 进行性能基准测试"
-description:
 date: 2024-11-15T09:56:01+08:00
-image:
-math: true
-license:
-hidden: false
-comments: true
-categories: ["rust"]
+description: "介绍 Rust 基准测试框架 Criterion.rs 的安装、基准编写与 cargo bench 运行方式，并说明自定义采样配置、日志和报告调优的注意事项。"
+categories: ["Rust"]
 tags: ["基准测试", "性能测试", "实战"]
+images:
+  - /images/covers/criterion-for-benchmarks.webp
 ---
 
 在 Rust 开发中，性能基准测试是非常重要的一环，能够帮助开发者评估代码的性能并进行优化。`Criterion.rs` 是一个强大的 Rust 基准测试框架，它提供了简单易用的接口和丰富的功能。本文将介绍如何使用 `Criterion` 进行基准测试，以及一些注意事项。
@@ -127,7 +124,7 @@ fn benchmark_hash(c: &mut Criterion) {
 
 安装`criterion`时有一个选项是使用`html_report`，默认会使用gnuplot来画图，但rust里有一个比较好的实现是plotters，所以如果没有安装gnuplot就会默认使用plotters。
 
-```
+```text
 Gnuplot not found, using plotters backend
 ```
 
@@ -138,7 +135,7 @@ criterion = { version = "0.5.1", features = ["html_reports"] }
 
 这样执行完之后会生成`target/criterion`目录，其中有`/report/index.html`文件，用浏览器打开，会看到类似这样的结果
 
-![](../images/rust/criterion_plotters_report.png)
+![Criterion 生成的 Plotters HTML 报告页面](/images/rust/criterion_plotters_report.png)
 
 非常美观了，从直线的情况来看，说明并没有随着运行次数的增加性能变差。
 
@@ -146,7 +143,7 @@ criterion = { version = "0.5.1", features = ["html_reports"] }
 
 运行性能测试肯定是为了调优，当你调整了代码，再次执行时，会得到一个类似这样的报告
 
-```
+```text
 benchmark_sha256        time:   [40.128 µs 40.160 µs 40.191 µs]
                         change: [-0.5928% -0.3165% -0.0596%] (p = 0.04 < 0.05)
                         Change within noise threshold.
@@ -156,13 +153,13 @@ Found 1 outliers among 10 measurements (10.00%)
 
 还是用截图会更直观一些，因为它带颜色
 
-![](../images/rust/comparison.png)
+![Criterion 基准测试结果对比截图](/images/rust/comparison.png)
 
 就能看到每次的改动优化了多少，当然我这里没有改代码，所以基本上测试结果也没变化。
 
 而运行第二次测试之后刚才的report也会更新，新增了一部分变成这样
 
-![](../images/rust/bench_comparison.png)
+![多次运行后的 Criterion 基准对比报告](/images/rust/bench_comparison.png)
 
 可以说是非常贴心了。
 

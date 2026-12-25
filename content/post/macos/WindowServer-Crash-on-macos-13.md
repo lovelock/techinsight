@@ -1,14 +1,14 @@
 ---
 title: "WindowServer Crash on Macos 13"
 date: 2022-11-29T23:28:48+08:00
-tags: ["macos", "Ventura"]
-categories: ["macos"]
+description: "记录 M1 MacBook Pro 升级 macOS 13 Ventura 后遇到 WindowServer 崩溃黑屏与 Spotlight 变慢的问题，以及删除显示配置文件修复崩溃的方法。"
+tags: ["macOS", "Ventura"]
+categories: ["macOS"]
+images:
+  - /images/covers/WindowServer-Crash-on-macos-13.webp
 ---
 
-
 公司发的2020款M1芯片MacBook Pro前几天升级了macOS 13.0.1，噩梦开始了。
-
-<!--more-->
 
 是从官网看到新版本的macOS更新了更好用的Spotlight、邮件等app，觉得是挺好用的新特性，加上已经更新了一个小的bugfix版本，就更新了，结果遇到了以下问题
 
@@ -21,7 +21,7 @@ categories: ["macos"]
 
 Reddit上扒了一些帖子，发现遇到这个问题的还不在少数，而且目前看起来13.1Beta2也没有解决。好在有[网友发现了问题的根源](https://www.reddit.com/r/MacOSBeta/comments/yq0mwd/ventura_131_beta_2_completely_breaks_external/)，按照这个帖子删除以下两个文件
 
-```
+```text
 ~/Library/Preferences/ByHost/com.apple.windowserver.displays.<LONG HEX STRING>.plist
 /Library/Preferences/com.apple.windowserver.displays.plist
 ```

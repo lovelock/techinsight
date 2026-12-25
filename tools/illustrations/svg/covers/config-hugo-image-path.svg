@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Configure Hugo image paths in VS Code</title>
+  <defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+  </pattern>
+  <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#F2D9C8" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+    <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+    <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+  </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#F3EEE4"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.34"/>
+  <rect x="30" y="30" width="1540" height="840" rx="30" fill="none" stroke="#22201B" stroke-opacity="0.17" stroke-width="2.5"/>
+  <circle cx="140" cy="750" r="220" fill="#E1E7D8" opacity="0.62"/>
+  <circle cx="1480" cy="180" r="190" fill="#F2D9C8" opacity="0.6"/>
+  <rect x="140" y="182" width="410" height="560" rx="22" fill="#22201B" opacity="0.14"/>
+  <rect x="130" y="170" width="410" height="560" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+  <rect x="130" y="170" width="410" height="68" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="7"/>
+  <rect x="138" y="218" width="394" height="20" fill="#F2D9C8"/>
+  <text x="166" y="216" class="mono" font-size="24" font-weight="bold" letter-spacing="0.5" fill="#9C5530" opacity="1" text-anchor="start">project</text>
+  <path d="M184 248 h34 l12 14 v34 h-46 z" fill="#E1E7D8" stroke="#22201B" stroke-width="5" stroke-linejoin="round"/>
+  <text x="236" y="272" class="mono" font-size="24" fill="#22201B">content/</text>
+  <path d="M218 308 h34 l12 14 v34 h-46 z" fill="#FBF8F1" stroke="#22201B" stroke-width="5" stroke-linejoin="round"/>
+  <text x="270" y="332" class="mono" font-size="24" fill="#22201B">post/</text>
+  <path d="M252 368 h34 l12 14 v34 h-46 z" fill="#FBF8F1" stroke="#22201B" stroke-width="5" stroke-linejoin="round"/>
+  <text x="304" y="392" class="mono" font-size="24" fill="#22201B">a.md</text>
+  <path d="M184 448 h34 l12 14 v34 h-46 z" fill="#D9E5ED" stroke="#22201B" stroke-width="5" stroke-linejoin="round"/>
+  <text x="236" y="472" class="mono" font-size="24" fill="#22201B">static/images/</text>
+  <path d="M218 508 h34 l12 14 v34 h-46 z" fill="#D9E5ED" stroke="#22201B" stroke-width="5" stroke-linejoin="round"/>
+  <text x="270" y="532" class="mono" font-size="24" fill="#22201B">a.png</text>
+  <rect x="172" y="572" width="326" height="4" rx="2" fill="#22201B" opacity="0.2"/>
+  <text x="172" y="630" class="mono" font-size="21" font-weight="bold" letter-spacing="0" fill="#22201B" opacity="0.85" text-anchor="start">md: ![](/images/a.png)</text>
+  <text x="172" y="684" class="mono" font-size="21" font-weight="bold" letter-spacing="0" fill="#3E6F91" opacity="0.95" text-anchor="start">static/images/a.png</text>
+  <line x1="548" y1="430" x2="618" y2="430" stroke="#22201B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M618 430 L594.4 441.0 M618 430 L594.4 419.0" stroke="#22201B" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <rect x="642" y="302" width="360" height="280" rx="22" fill="#22201B" opacity="0.14"/>
+  <rect x="632" y="290" width="360" height="280" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="7"/>
+  <rect x="668" y="326" width="288" height="176" rx="14" fill="#FBF8F1" stroke="#22201B" stroke-width="6"/>
+  <circle cx="752" cy="378" r="24" fill="#DDAA4A" stroke="#22201B" stroke-width="5"/>
+  <path d="M668 462 L752 392 L834 450 L900 408 L956 456 L956 502 L668 502 Z" fill="#E1E7D8" stroke="#22201B" stroke-width="6" stroke-linejoin="round"/>
+  <text x="812" y="548" class="mono" font-size="24" font-weight="bold" letter-spacing="0.5" fill="#22201B" opacity="0.9" text-anchor="middle">a.png</text>
+  <rect x="1060" y="152" width="420" height="300" rx="22" fill="#22201B" opacity="0.14"/>
+  <rect x="1050" y="140" width="420" height="300" rx="22" fill="#E1E7D8" stroke="#22201B" stroke-width="7"/>
+  <text x="1090" y="196" class="mono" font-size="25" font-weight="bold" letter-spacing="0.5" fill="#7D8C6F" opacity="1" text-anchor="start">Paste Image</text>
+  <text x="1090" y="250" class="mono" font-size="20" font-weight="bold" letter-spacing="0" fill="#22201B" opacity="0.65" text-anchor="start">Path</text>
+  <rect x="1090" y="266" width="340" height="46" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+  <text x="1108" y="298" class="mono" font-size="16" fill="#22201B">${projectRoot}/static/images/</text>
+  <text x="1090" y="356" class="mono" font-size="20" font-weight="bold" letter-spacing="0" fill="#22201B" opacity="0.65" text-anchor="start">Insert Pattern</text>
+  <rect x="1090" y="372" width="340" height="46" rx="12" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/>
+  <text x="1108" y="404" class="mono" font-size="16" fill="#22201B">${imageSyntaxPrefix}/images/</text>
+  <rect x="1060" y="512" width="420" height="240" rx="22" fill="#22201B" opacity="0.14"/>
+  <rect x="1050" y="500" width="420" height="240" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+  <text x="1090" y="552" class="sans" font-size="22" font-weight="bold" letter-spacing="0.5" fill="#9C5530" opacity="1" text-anchor="start">Markdown 输出</text>
+  <rect x="1090" y="576" width="340" height="58" rx="14" fill="#F2D9C8"/>
+  <text x="1260" y="614" text-anchor="middle" class="mono" font-size="21" fill="#22201B">![](/images/a.png)</text>
+  <circle cx="1430" cy="706" r="26" fill="#7D8C6F" stroke="#22201B" stroke-width="5"/>
+  <path d="M1417 706 l10 11 l17 -21" fill="none" stroke="#FBF8F1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="806" class="mono" font-size="20" font-weight="bold" letter-spacing="2.0" fill="#22201B" opacity="0.6" text-anchor="start">HUGO · IMAGE PATHS · VS CODE</text>
+
+</svg>

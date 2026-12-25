@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Reading Text and Binary Files in Rust</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.7" fill="#C36D3F" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="7" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="17" cy="3" r="0.7" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="25" cy="13" r="1" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="10" cy="19" r="0.8" fill="#22201B" fill-opacity="0.06"/>
+      <circle cx="21" cy="27" r="0.9" fill="#22201B" fill-opacity="0.07"/>
+      <circle cx="30" cy="24" r="0.6" fill="#22201B" fill-opacity="0.06"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', monospace; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#F3EEE4"/>
+  <rect width="1600" height="900" fill="url(#dots)" opacity="0.34"/>
+  <rect width="1600" height="900" fill="url(#grain)"/>
+  <rect x="30" y="30" width="1540" height="840" rx="30" fill="none" stroke="#22201B" stroke-opacity="0.17" stroke-width="2.5"/>
+  <circle cx="1440" cy="150" r="220" fill="#F2D9C8" opacity="0.62"/>
+  <circle cx="150" cy="810" r="200" fill="#D9E5ED" opacity="0.66"/>
+  <text x="110" y="128" class="mono" font-size="24" font-weight="bold" letter-spacing="3" fill="#9C5530">RUST · FILE I/O · TEXT &amp; BYTES</text>
+  <text x="110" y="205" class="sans" font-size="58" font-weight="bold" fill="#22201B">文本文件 vs 二进制字节流</text>
+
+  <!-- text file card -->
+  <g transform="translate(110 280)">
+    <rect x="10" y="10" width="560" height="440" rx="22" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="560" height="440" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <rect x="0" y="0" width="560" height="70" rx="22" fill="#D9E5ED" stroke="#22201B" stroke-width="7"/>
+    <rect x="8" y="46" width="544" height="24" fill="#D9E5ED"/>
+    <text x="30" y="45" class="mono" font-size="25" font-weight="bold" fill="#22201B">notes.txt</text>
+    <text x="30" y="126" class="mono" font-size="26" font-weight="bold" fill="#3E6F91">UTF-8 / GBK</text>
+    <g class="mono" font-size="22" font-weight="bold" fill="#22201B">
+      <text x="30" y="180">这是一个文本文件</text>
+      <text x="30" y="222">hello, 小牛顿</text>
+      <text x="30" y="264">按行读取 · BufRead</text>
+    </g>
+    <rect x="30" y="300" width="490" height="14" rx="7" fill="#22201B" opacity="0.18"/>
+    <rect x="30" y="336" width="380" height="14" rx="7" fill="#22201B" opacity="0.18"/>
+    <rect x="30" y="372" width="430" height="14" rx="7" fill="#22201B" opacity="0.18"/>
+  </g>
+
+  <!-- binary card -->
+  <g transform="translate(930 280)">
+    <rect x="10" y="10" width="560" height="440" rx="22" fill="#22201B" opacity="0.14"/>
+    <rect x="0" y="0" width="560" height="440" rx="22" fill="#FBF8F1" stroke="#22201B" stroke-width="7"/>
+    <rect x="0" y="0" width="560" height="70" rx="22" fill="#F2D9C8" stroke="#22201B" stroke-width="7"/>
+    <rect x="8" y="46" width="544" height="24" fill="#F2D9C8"/>
+    <text x="30" y="45" class="mono" font-size="25" font-weight="bold" fill="#22201B">sensor.bin</text>
+    <text x="30" y="126" class="mono" font-size="26" font-weight="bold" fill="#9C5530">#[repr(packed)] · BE / LE</text>
+    <g transform="translate(30 156)">
+      <g class="mono" font-size="24" font-weight="bold" fill="#22201B" text-anchor="middle">
+        <rect x="0" y="0" width="106" height="68" rx="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><text x="53" y="44">12</text>
+        <rect x="118" y="0" width="106" height="68" rx="10" fill="#D9E5ED" stroke="#22201B" stroke-width="5"/><text x="171" y="44">34</text>
+        <rect x="236" y="0" width="106" height="68" rx="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><text x="289" y="44">56</text>
+        <rect x="354" y="0" width="106" height="68" rx="10" fill="#D9E5ED" stroke="#22201B" stroke-width="5"/><text x="407" y="44">78</text>
+        <rect x="0" y="86" width="106" height="68" rx="10" fill="#E1E7D8" stroke="#22201B" stroke-width="5"/><text x="53" y="130">AB</text>
+        <rect x="118" y="86" width="106" height="68" rx="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><text x="171" y="130">CD</text>
+        <rect x="236" y="86" width="106" height="68" rx="10" fill="#E1E7D8" stroke="#22201B" stroke-width="5"/><text x="289" y="130">EF</text>
+        <rect x="354" y="86" width="106" height="68" rx="10" fill="#FBF8F1" stroke="#22201B" stroke-width="5"/><text x="407" y="130">00</text>
+      </g>
+    </g>
+    <text x="30" y="378" class="sans" font-size="25" font-weight="bold" fill="#22201B">明确字节长度 + 字节序 + 对齐</text>
+    <rect x="30" y="396" width="380" height="12" rx="6" fill="#22201B" opacity="0.2"/>
+  </g>
+
+  <!-- center Rust file icon -->
+  <g transform="translate(800 500)">
+    <circle cx="0" cy="0" r="104" fill="#22201B" opacity="0.14"/>
+    <circle cx="0" cy="0" r="104" fill="#C36D3F" stroke="#22201B" stroke-width="8"/>
+    <path d="M-34 -46 L18 -46 L44 -20 L44 48 L-34 48 Z" fill="#FBF8F1" stroke="#22201B" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M18 -46 L18 -20 L44 -20" fill="none" stroke="#22201B" stroke-width="6" stroke-linejoin="round"/>
+    <line x1="-14" y1="-2" x2="24" y2="-2" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-14" y1="16" x2="14" y2="16" stroke="#22201B" stroke-width="5" stroke-linecap="round"/>
+    <line x1="0" y1="48" x2="0" y2="78" stroke="#22201B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g stroke="#22201B" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M702 420 L752 464"/><path d="M752 464 L722 456 M752 464 L744 434"/>
+    <path d="M898 420 L848 464"/><path d="M848 464 L856 434 M848 464 L878 456"/>
+  </g>
+  <g transform="translate(660 700)">
+    <rect x="0" y="0" width="280" height="64" rx="32" fill="#FBF8F1" stroke="#22201B" stroke-width="6"/>
+    <text x="140" y="41" text-anchor="middle" class="mono" font-size="24" font-weight="bold" fill="#22201B">std::fs::File</text>
+  </g>
+  <text x="150" y="846" class="mono" font-size="20" font-weight="bold" letter-spacing="2.0" fill="#22201B" opacity="0.6">RUST · ENCODING · STREAM · BINARY</text>
+</svg>

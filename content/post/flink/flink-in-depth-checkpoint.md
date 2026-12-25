@@ -1,14 +1,10 @@
 ---
 title: "深度解构 Flink：2000 并行度下的性能、延迟与一致性博弈"
-description:
 date: 2026-02-24T17:24:49+08:00
-image:
-math: true
-license:
-hidden: false
-comments: true
-categories: ["flink"]
-tags: ["flink", "java", "kafka"]
+description: "结合生产调优经验，分析 Flink 在 2000 并行度下屏障对齐与全连接 Shuffle 带来的性能损耗，对比 At-Least-Once 模式、Kafka Offset 提交锯齿及托管状态恢复实践。"
+categories: ["Flink"]
+tags: ["Flink", "Java", "Kafka"]
+images: ["/images/covers/flink-in-depth-checkpoint.webp"]
 ---
 
 ### 引言
@@ -23,7 +19,7 @@ tags: ["flink", "java", "kafka"]
 
 ### 1. 全连接（All-to-All）的网络压力
 
-在使用 `keyBy` 或 `rebalance` 时，Flink 会构建一个 $2000 \times 2000$ 的逻辑网络连接。这意味着每个下游 Task 都在同时处理来自 2000 个上游通道的输入。
+在使用 `keyBy` 或 `rebalance` 时，Flink 会构建一个 \(2000 \times 2000\) 的逻辑网络连接。这意味着每个下游 Task 都在同时处理来自 2000 个上游通道的输入。
 
 * **Exactly-Once 的代价：** 在 EO 模式下，算子必须集齐全部 2000 个上游的 Barrier 才能触发快照。
 * **木桶效应的极限：** 只要 2000 个并行 Subtask 中有 **1 个** 发生毫秒级的 GC 或网络抖动，下游算子的所有通道都会因等待对齐而被迫缓存数据到内存（Buffer 积压）。
