@@ -1,0 +1,48 @@
+sections:
+  - hero
+  - cards
+  - cta
+
+hero:
+  eyebrow: Tech In Sight
+  title_lines:
+    - Tech In Sight
+  lead: 聊聊技术，聊聊人生。
+  actions:
+    - label: 阅读文章
+      url: /post/
+      style: primary
+    - label: GitHub
+      url: https://github.com/lovelock
+      style: ghost
+      external: true
+
+cards:
+  eyebrow: 分类
+  title: 按主题浏览
+  desc: 从实战记录到语言与系统笔记。
+  columns: 4
+  items:
+    - title: 实战
+      icon: fa-solid fa-fire
+      desc: 工程实践与问题排查记录。
+      url: /categories/in-action/
+    - title: Java
+      icon: fa-brands fa-java
+      desc: Java 生态与后端开发。
+      url: /categories/java/
+    - title: Python
+      icon: fa-brands fa-python
+      desc: Python 工具与数据处理。
+      url: /categories/python/
+    - title: macOS
+      icon: fa-brands fa-apple
+      desc: macOS 使用与折腾笔记。
+      url: /categories/macos/
+
+cta:
+  title: 继续阅读
+  desc: 查看全部文章，按时间与主题浏览。
+  label: 进入文章列表
+  url: /post/
+  style: primary

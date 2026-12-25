@@ -46,6 +46,7 @@ class BatchManifestTest(unittest.TestCase):
         actual = sorted(
             path.relative_to(ROOT).as_posix()
             for path in (ROOT / "content" / "post").rglob("*.md")
+            if path.name != "_index.md"
         )
         self.assertEqual(sorted(posts), actual)
         for post in posts:

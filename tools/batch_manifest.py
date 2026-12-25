@@ -17,7 +17,9 @@ def iter_posts() -> list[str]:
     """Return repository-relative post paths in deterministic order."""
     post_root = ROOT / "content" / "post"
     return sorted(
-        path.relative_to(ROOT).as_posix() for path in post_root.rglob("*.md")
+        path.relative_to(ROOT).as_posix()
+        for path in post_root.rglob("*.md")
+        if path.name != "_index.md"
     )
 
 

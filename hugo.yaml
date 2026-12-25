@@ -4,6 +4,11 @@ defaultContentLanguage: zh-cn
 enableRobotsTXT: true
 hasCJKLanguage: true
 
+# Legacy posts still carry Stack's `comments: true` front matter; comments are
+# intentionally not configured, so silence the corresponding theme warning.
+ignoreLogs:
+  - giscus-not-configured
+
 permalinks:
   post: /p/:slug/
 
@@ -17,6 +22,29 @@ languages:
     label: 简体中文
     locale: zh-CN
     weight: 1
+    title: Tech In Sight
+    params:
+      description: 聊聊技术，聊聊人生
+    menus:
+      main:
+        - identifier: post
+          name: 文章
+          pageRef: /post
+          weight: 1
+          params:
+            icon: fa-solid fa-newspaper
+        - identifier: categories
+          name: 分类
+          pageRef: /categories
+          weight: 2
+          params:
+            icon: fa-solid fa-folder-tree
+        - identifier: tags
+          name: 标签
+          pageRef: /tags
+          weight: 3
+          params:
+            icon: fa-solid fa-tags
 
 markup:
   goldmark:
@@ -31,6 +59,10 @@ markup:
 
 params:
   description: 聊聊技术，聊聊人生
+  github_repo: https://github.com/lovelock
+  copyright:
+    authors: "[lovelock](https://github.com/lovelock)。除特别注明外，本站文章采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议。"
+    from_year: 2014
   # Legacy links are fixed in Task 5; keep the Task 1 baseline build clean.
   links:
     missing: ignore
