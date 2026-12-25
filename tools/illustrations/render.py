@@ -13,7 +13,7 @@ from pathlib import Path
 from PIL import Image
 
 TEMP_DIR = Path("/tmp/opencode")
-WEBP_QUALITIES = tuple(range(90, 34, -5))
+WEBP_QUALITIES = tuple(range(90, 39, -5))
 
 
 def svg_to_webp(
