@@ -108,6 +108,39 @@ class BrandHomeTest(unittest.TestCase):
         self.assertNotIn("logo", params)
         self.assertNotIn("wordmark", params)
 
+    def test_github_repo_and_branch_config(self) -> None:
+        params = self.config["params"]
+        self.assertEqual(
+            params.get("github_repo"),
+            "https://github.com/lovelock/techinsight",
+        )
+        self.assertEqual(params.get("github_branch"), "master")
+
+    def test_built_github_action_links_target_repo_and_branch(self) -> None:
+        article_pages = sorted(self.public.glob("p/*/index.html"))
+        self.assertGreaterEqual(len(article_pages), 10)
+        for page in article_pages[:10]:
+            html = page.read_text(encoding="utf-8")
+            with self.subTest(page=page.relative_to(self.public)):
+                for expected in (
+                    "https://github.com/lovelock/techinsight/edit/master/",
+                    "https://github.com/lovelock/techinsight/commits/master/",
+                    "https://github.com/lovelock/techinsight/new/master/",
+                    "https://github.com/lovelock/techinsight/issues/new?",
+                ):
+                    self.assertIn(expected, html)
+
+    def test_no_malformed_github_action_urls_in_built_pages(self) -> None:
+        malformed = re.compile(
+            r"https://github\.com/lovelock/(?:edit|commits|new|issues)/"
+            r"|https://github\.com/lovelock/techinsight/(?:edit|commits|new)/main/"
+        )
+        for page in sorted(self.public.rglob("*.html")):
+            html = page.read_text(encoding="utf-8")
+            match = malformed.search(html)
+            with self.subTest(page=page.relative_to(self.public)):
+                self.assertIsNone(match, match.group(0) if match else "")
+
     def test_brand_images_are_hidden_by_css(self) -> None:
         css_files = _stylesheet_files(self.html, self.public)
         css = "\n".join(path.read_text(encoding="utf-8") for path in css_files)

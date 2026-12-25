@@ -63,7 +63,8 @@ markup:
 
 params:
   description: 聊聊技术，聊聊人生
-  github_repo: https://github.com/lovelock
+  github_repo: https://github.com/lovelock/techinsight
+  github_branch: master
   copyright:
     authors: "[lovelock](https://github.com/lovelock)。除特别注明外，本站文章采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议。"
     from_year: 2014

@@ -82,28 +82,28 @@ python3 tools/batch_manifest.py --check
 
 ## 插图工作流
 
-每篇文章的封面与正文插图采用同一套 SVG 源文件，放在 `tools/illustrations/svg/` 下。修改或新增 SVG 后按以下步骤生成图片：
+每篇文章的封面与正文插图采用同一套 SVG 源文件，放在 `tools/illustrations/svg/` 下：封面源文件位于 `tools/illustrations/svg/covers/<post-key>.svg`，正文插图源文件位于 `tools/illustrations/svg/posts/<post-key>/<name>.svg`。修改或新增 SVG 后按以下步骤生成图片：
 
 1. 渲染 SVG 为符合尺寸和体积限制的 WebP：
 
 ```bash
-# 封面：输出到 static/images/covers/<post-key>.webp
+# 封面：tools/illustrations/svg/covers/<post-key>.svg -> static/images/covers/<post-key>.webp
 python3 tools/illustrations/render.py \
-  tools/illustrations/svg/<batch>/<name>.svg \
+  tools/illustrations/svg/covers/<post-key>.svg \
   static/images/covers/<post-key>.webp
 
-# 正文插图：输出到 static/images/posts/<post-key>/<name>.webp
+# 正文插图：tools/illustrations/svg/posts/<post-key>/<name>.svg -> static/images/posts/<post-key>/<name>.webp
 python3 tools/illustrations/render.py \
-  tools/illustrations/svg/<batch>/<name>.svg \
+  tools/illustrations/svg/posts/<post-key>/<name>.svg \
   static/images/posts/<post-key>/<name>.webp
 ```
 
 `tools/illustrations/render.py` 默认渲染为 1600×900、WebP 体积不超过 150 KB，并自动在质量档位间选择能通过限制的最高质量；可用 `--width`、`--height`、`--max-kb` 覆盖。
 
-2. 使用接触表检查同一批图片的视觉效果与占位状态：
+2. 使用接触表检查同一批图片的视觉效果与占位状态（脚本固定输出 JPEG，请使用 `.jpg` 后缀）：
 
 ```bash
-python3 tools/illustrations/contact_sheet.py --batch 1 --out /tmp/opencode/batch-01.png
+python3 tools/illustrations/contact_sheet.py --batch 1 --out /tmp/opencode/batch-01.jpg
 ```
 
 3. 校验并运行全量测试：
@@ -117,7 +117,7 @@ python3 -m unittest discover -s tests -v
 
 ## 路由与重定向
 
-- 旧分类/标签合并到当前 canonical 路径，生成的 HTML 别名与 `static/_redirects` 均使用 301；可将 `static/_redirects` 同时部署到 Cloudflare Pages。
+- 旧分类/标签合并到当前 canonical 路径。Hugo 生成的 HTML 别名（例如 `/archives/index.html`）通过 meta refresh 与 canonical 链接做客户端跳转，并非 HTTP 301；只有 `static/_redirects` 声明 301 重定向。GitHub Pages 直接提供别名 HTML，因此这些旧 URL 是客户端跳转；支持 `_redirects` 的主机（如 Cloudflare Pages）会返回真正的 301。
 - 缺失的旧分类/标签映射记录在 `tests/fixtures/removed_taxonomy_redirects.txt`，基线 URL 来自 `tests/fixtures/live-sitemap-2026-12-25.xml`。
 - `/archives/`、`/links/`、`/page/`、`/search/` 等旧入口保留重定向；`/post/`、`/categories/`、`/tags/`、`/index.xml`、`/sitemap.xml` 为站点基础路由。
 

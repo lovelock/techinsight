@@ -146,6 +146,8 @@ class CiDocsTest(unittest.TestCase):
             "tools/illustrations/render.py",
             "tools/illustrations/contact_sheet.py",
             "tools/illustrations/svg/",
+            "tools/illustrations/svg/covers/",
+            "tools/illustrations/svg/posts/",
             "tools/content_lint.py",
             "static/images/covers/",
             "static/images/posts/",
@@ -157,6 +159,13 @@ class CiDocsTest(unittest.TestCase):
         self.assertIn("Cloudflare Pages", self.readme)
         self.assertIn("构建命令", self.readme)
         self.assertIn("Hugo 版本", self.readme)
+
+    def test_readme_illustration_and_redirect_details_match_tools(self) -> None:
+        self.assertIn("--out /tmp/opencode/batch-01.jpg", self.readme)
+        self.assertNotIn("batch-01.png", self.readme)
+        self.assertNotIn("tools/illustrations/svg/<batch>/", self.readme)
+        self.assertNotIn("均使用 301", self.readme)
+        self.assertIn("meta refresh", self.readme.lower())
 
     def test_readme_has_no_legacy_stack_instructions(self) -> None:
         lowered = self.readme.lower()
