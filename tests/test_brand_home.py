@@ -87,13 +87,23 @@ class BrandHomeTest(unittest.TestCase):
     def test_brand_images_are_hidden_by_css(self) -> None:
         css_files = _stylesheet_files(self.html, self.public)
         css = "\n".join(path.read_text(encoding="utf-8") for path in css_files)
-        for selector in ("td-nav-logo", "td-shell-brand-logo", "td-site-footer__logo"):
+        for selector in (
+            "td-nav-logo",
+            "td-nav-wordmark",
+            "td-shell-brand-logo",
+            "td-shell-sidebar__brand",
+            "td-shell-subnav__brand",
+            "td-site-footer__logo",
+        ):
             with self.subTest(selector=selector):
                 rules = _rules_with_selector(css, selector)
                 self.assertTrue(rules, f"no CSS rule found for {selector}")
                 self.assertTrue(
-                    any("display:none" in re.sub(r"\s+", "", rule).lower() for rule in rules),
-                    f"{selector} is not hidden with display:none",
+                    any(
+                        "display:none!important" in re.sub(r"\s+", "", rule).lower()
+                        for rule in rules
+                    ),
+                    f"{selector} is not hidden with display:none !important",
                 )
 
 
