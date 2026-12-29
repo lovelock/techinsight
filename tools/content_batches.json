@@ -47,13 +47,13 @@
         "content/post/java/java-localdatetime-timezone.md",
         "content/post/java/java-memory-leak-record.md",
         "content/post/java/java-optional-api-examples.md",
-        "content/post/java/java-stream-api.md"
+        "content/post/java/java-stream-api.md",
+        "content/post/java/jvm-class-loader.md"
       ]
     },
     {
       "id": 3,
       "posts": [
-        "content/post/java/jvm-class-loader.md",
         "content/post/java/okhttp-benchmark.md",
         "content/post/java/set-log-level-of-spymemcached.md",
         "content/post/java/sharding-solution-for-springboot-app.md",
@@ -63,7 +63,8 @@
         "content/post/java/springboot-profiles-active.md",
         "content/post/java/to-string-implementation.md",
         "content/post/java/transactional-java.md",
-        "content/post/java/what-is-jar.md"
+        "content/post/java/what-is-jar.md",
+        "content/post/linux/electron-wayland-polaris-mesa-regression.md"
       ]
     },
     {
