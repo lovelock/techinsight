@@ -1,0 +1,97 @@
+# 文章
+
+LLMS 索引： [llms.txt](/llms.txt)
+
+---
+
+本节页面：
+
+- [RX 570 上 Electron 原生 Wayland GPU 崩溃排查与修复](/p/electron-wayland-polaris-mesa-regression/): 排查 RX 570 上 Chromium/Electron 的 Wayland SIGILL 与 Qwen3-4B 推理时 AMDGPU reset 黑屏，记录 Mesa 26.2.4 回退后的六应用测试和大模型恢复情况。
+- [手写一个 AI Agent：从零理解它的原理和本质](/p/%E6%89%8B%E5%86%99%E4%B8%80%E4%B8%AA-ai-agent%E4%BB%8E%E9%9B%B6%E7%90%86%E8%A7%A3%E5%AE%83%E7%9A%84%E5%8E%9F%E7%90%86%E5%92%8C%E6%9C%AC%E8%B4%A8/): 用 300 行 Python 代码手写一个 ReAct Agent，带你从零理解 AI Agent 的核心原理——LLM + 工具 + 循环。
+- [从单机代理到分布式博弈：彻底吃透 Spring 事务与 Seata 架构演进](/p/%E4%BB%8E%E5%8D%95%E6%9C%BA%E4%BB%A3%E7%90%86%E5%88%B0%E5%88%86%E5%B8%83%E5%BC%8F%E5%8D%9A%E5%BC%88%E5%BD%BB%E5%BA%95%E5%90%83%E9%80%8F-spring-%E4%BA%8B%E5%8A%A1%E4%B8%8E-seata-%E6%9E%B6%E6%9E%84%E6%BC%94%E8%BF%9B/): 从Spring @Transactional代理机制与自调用失效，讲到Seata AT分布式事务的取舍与补偿原理。
+- [深度解析 Java 代理机制：JDK 动态代理、CGLIB 与 Spring 框架的底层博弈](/p/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90-java-%E4%BB%A3%E7%90%86%E6%9C%BA%E5%88%B6jdk-%E5%8A%A8%E6%80%81%E4%BB%A3%E7%90%86cglib-%E4%B8%8E-spring-%E6%A1%86%E6%9E%B6%E7%9A%84%E5%BA%95%E5%B1%82%E5%8D%9A%E5%BC%88/): 详细对比 JDK 动态代理与 CGLIB 的底层实现原理，通过代码示例演示接口扩展方法调用差异，并解析 Spring 框架中的代理选型演进。
+- [从 150 分钟到 4 分钟：Flink 批量作业编译优化与 AspectJ 字节码织入实践](/p/%E4%BB%8E-150-%E5%88%86%E9%92%9F%E5%88%B0-4-%E5%88%86%E9%92%9Fflink-%E6%89%B9%E9%87%8F%E4%BD%9C%E4%B8%9A%E7%BC%96%E8%AF%91%E4%BC%98%E5%8C%96%E4%B8%8E-aspectj-%E5%AD%97%E8%8A%82%E7%A0%81%E7%BB%87%E5%85%A5%E5%AE%9E%E8%B7%B5/): 记录一次 Flink 批量作业构建优化：通过把编译期参数改为运行期参数将 50 个作业打包时间从 150 分钟降到 4 分钟，并用 AspectJ 编译期织入解决参数初始化问题。
+- [Spring Boot 核心注解辨析：@Configuration vs @Service vs @Component](/p/spring-boot-%E6%A0%B8%E5%BF%83%E6%B3%A8%E8%A7%A3%E8%BE%A8%E6%9E%90@configuration-vs-@service-vs-@component/): 辨析Spring Boot中@Configuration、@Service与@Component的语义差异、CGLIB代理机制及使用原则。
+- [深度解构 Flink：2000 并行度下的性能、延迟与一致性博弈](/p/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%84-flink2000-%E5%B9%B6%E8%A1%8C%E5%BA%A6%E4%B8%8B%E7%9A%84%E6%80%A7%E8%83%BD%E5%BB%B6%E8%BF%9F%E4%B8%8E%E4%B8%80%E8%87%B4%E6%80%A7%E5%8D%9A%E5%BC%88/): 结合生产调优经验，分析 Flink 在 2000 并行度下屏障对齐与全连接 Shuffle 带来的性能损耗，对比 At-Least-Once 模式、Kafka Offset 提交锯齿及托管状态恢复实践。
+- [字节序：隐藏在CPU深处的“存储密码”，从原理到Rust实践](/p/%E5%AD%97%E8%8A%82%E5%BA%8F%E9%9A%90%E8%97%8F%E5%9C%A8cpu%E6%B7%B1%E5%A4%84%E7%9A%84%E5%AD%98%E5%82%A8%E5%AF%86%E7%A0%81%E4%BB%8E%E5%8E%9F%E7%90%86%E5%88%B0rust%E5%AE%9E%E8%B7%B5/): 从内存布局、CPU历史与网络传输标准出发解释大端序和小端序的差异，并演示 Rust 中检测系统字节序与使用 to_be/from_be 转换的方法。
+- [深度解析 Rust 中读取文本文件与字节流（二进制文件）的核心注意事项](/p/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90-rust-%E4%B8%AD%E8%AF%BB%E5%8F%96%E6%96%87%E6%9C%AC%E6%96%87%E4%BB%B6%E4%B8%8E%E5%AD%97%E8%8A%82%E6%B5%81%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%96%87%E4%BB%B6%E7%9A%84%E6%A0%B8%E5%BF%83%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9/): 梳理 Rust 读取文本文件与二进制字节流的关键差异，涵盖 UTF-8 与 GBK 编码解码、按行读取、结构体对齐和字节序处理。
+- [深度解析 Rust 中的 Slice、Array 与 Vector：特性、关联与底层实现](/p/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90-rust-%E4%B8%AD%E7%9A%84-slicearray-%E4%B8%8E-vector%E7%89%B9%E6%80%A7%E5%85%B3%E8%81%94%E4%B8%8E%E5%BA%95%E5%B1%82%E5%AE%9E%E7%8E%B0/): 对比 Rust 中 Array、Vector 与 Slice 的底层内存布局、所有权模型和使用限制，并通过表格与代码示例说明三者的关联与选型依据。
+- [深入解析 Rust 中的字符串类型：关系、区别与 '0x00' 处理方案](/p/%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90-rust-%E4%B8%AD%E7%9A%84%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%B1%BB%E5%9E%8B%E5%85%B3%E7%B3%BB%E5%8C%BA%E5%88%AB%E4%B8%8E-0x00-%E5%A4%84%E7%90%86%E6%96%B9%E6%A1%88/): 系统梳理 Rust 中 str、String、char、OsString、Path 与 CString 等字符串与字节类型的差异和转换关系，并说明其如何避免 C/C++ 的空字符截断问题。
+- [Rust 中的 `for...in` 循环：简洁迭代的艺术](/p/rust-%E4%B8%AD%E7%9A%84-for...in-%E5%BE%AA%E7%8E%AF%E7%AE%80%E6%B4%81%E8%BF%AD%E4%BB%A3%E7%9A%84%E8%89%BA%E6%9C%AF/): 从 IntoIterator 出发解释 Rust 中 for...in 循环的本质，对比不可变引用、可变引用和所有权三种遍历方式及其借用规则。
+- [线性代数快速入门:从矩阵到线性方程组，用例子看懂核心概念](/p/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8%E4%BB%8E%E7%9F%A9%E9%98%B5%E5%88%B0%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B%E7%BB%84%E7%94%A8%E4%BE%8B%E5%AD%90%E7%9C%8B%E6%87%82%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5/): 从矩阵定义与常见特殊矩阵出发，结合具体计算例子讲解矩阵加法、数乘、乘法、行列式、逆矩阵，以及如何用逆矩阵求解线性方程组。
+- [Wezterm Config](/p/wezterm-config/): 分享 Windows 10 下 WezTerm 终端的个性化配置，涵盖配色字体、启动菜单、快捷键绑定、鼠标操作与默认 Shell 等 Lua 配置项。
+- [把在Win11中生成的WSL导入到新安装的Win10中](/p/%E6%8A%8A%E5%9C%A8win11%E4%B8%AD%E7%94%9F%E6%88%90%E7%9A%84wsl%E5%AF%BC%E5%85%A5%E5%88%B0%E6%96%B0%E5%AE%89%E8%A3%85%E7%9A%84win10%E4%B8%AD/): 记录将 Windows 11 中已配置的 Debian WSL 通过 ext4.vhdx 导入新装 Windows 10 的过程，梳理 wsl --import、--vhd 与 wsl --update 等排查步骤。
+- [使用 Rust 开发动态链接库（.so）完整指南](/p/%E4%BD%BF%E7%94%A8-rust-%E5%BC%80%E5%8F%91%E5%8A%A8%E6%80%81%E9%93%BE%E6%8E%A5%E5%BA%93.so%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97/): 完整介绍使用 Rust 开发动态链接库的流程，涵盖 Cargo 配置、extern C 接口、cbindgen 头文件生成、Makefile 构建、C 调用示例及跨平台注意事项。
+- [WebAssembly（Wasm）入门指南：从基础到实践](/p/webassemblywasm%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97%E4%BB%8E%E5%9F%BA%E7%A1%80%E5%88%B0%E5%AE%9E%E8%B7%B5/): 介绍 WebAssembly 的基础概念、核心特点与 Rust 开发环境搭建，演示编译 Wasm 模块并在浏览器中调用的流程及应用场景。
+- [Linux下模拟macOS键位绑定](/p/linux%E4%B8%8B%E6%A8%A1%E6%8B%9Fmacos%E9%94%AE%E4%BD%8D%E7%BB%91%E5%AE%9A/): 记录在 Linux 下借助 Toshy 模拟 macOS 键位绑定的过程，并分享在 VS Code 中解决快捷键冲突及 Vim 模式剪贴板问题的配置方法。
+- [GraphQL 入门与实践：从零到生产环境](/p/graphql-%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%9E%E8%B7%B5%E4%BB%8E%E9%9B%B6%E5%88%B0%E7%94%9F%E4%BA%A7%E7%8E%AF%E5%A2%83/): 介绍 GraphQL 的核心概念、与 REST 的对比及适用场景，梳理多语言实现与生产级服务端方案，并总结生产环境中的性能、监控、安全与高可用最佳实践。
+- [为 Grafana k6 编写 YAR 协议扩展：从 Go 到 JavaScript 的无缝集成](/p/%E4%B8%BA-grafana-k6-%E7%BC%96%E5%86%99-yar-%E5%8D%8F%E8%AE%AE%E6%89%A9%E5%B1%95%E4%BB%8E-go-%E5%88%B0-javascript-%E7%9A%84%E6%97%A0%E7%BC%9D%E9%9B%86%E6%88%90/): 记录从零为 Grafana k6 编写 YAR 协议扩展的过程，涵盖 Go 客户端封装、xk6 编译、JavaScript 调用，以及 Go 方法名自动转换与依赖替换的排错经验。
+- [面向对象的C语言](/p/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%9A%84c%E8%AF%AD%E8%A8%80/): 本文主题为使用 C 语言实现面向对象编程，目前仅保留标题与基础元数据，正文内容尚未撰写完成，后续可补充具体实践内容。
+- [修复GitHub上的上游改动引起的不兼容问题](/p/%E4%BF%AE%E5%A4%8Dgithub%E4%B8%8A%E7%9A%84%E4%B8%8A%E6%B8%B8%E6%94%B9%E5%8A%A8%E5%BC%95%E8%B5%B7%E7%9A%84%E4%B8%8D%E5%85%BC%E5%AE%B9%E9%97%AE%E9%A2%98/): 记录同步雾凇拼音上游更新后自用输入法方案失效的排查过程，分析为何 git bisect 不适用、如何用二分合并定位问题提交，并比较 git merge 与 rebase 的适用场景。
+- [从C++和Rust聊聊RAII](/p/%E4%BB%8Ec-%E5%92%8Crust%E8%81%8A%E8%81%8Araii/): 从 C++ 手动管理资源与智能指针讲起，介绍 RAII 资源获取即初始化的思想，并对比 Go 的 defer 与 Rust 借助所有权和 Drop 自动释放资源的差异。
+- [Jupyter Matplotlib 的中文字体问题](/p/jupyter-matplotlib-%E7%9A%84%E4%B8%AD%E6%96%87%E5%AD%97%E4%BD%93%E9%97%AE%E9%A2%98/): 介绍在 Jupyter 中使用 Matplotlib 绘图时中文显示为方块的问题，通过查询系统可用字体名称并设置 font.family，让图表正常显示中文。
+- [关掉iTerm一个非常恼人的功能](/p/%E5%85%B3%E6%8E%89iterm%E4%B8%80%E4%B8%AA%E9%9D%9E%E5%B8%B8%E6%81%BC%E4%BA%BA%E7%9A%84%E5%8A%9F%E8%83%BD/): 记录 iTerm2 点击终端窗口后出现恼人外框的问题排查过程，以及通过偏好设置关闭该区域高亮框选功能的方法。
+- [在 Hugo 中实现 Callout 功能的指南](/p/%E5%9C%A8-hugo-%E4%B8%AD%E5%AE%9E%E7%8E%B0-callout-%E5%8A%9F%E8%83%BD%E7%9A%84%E6%8C%87%E5%8D%97/): 介绍在 Hugo 博客文章中使用 OINK 主题支持的 GitHub 风格引用块 Callout，包括提示、警告等类型及常见写法示例。
+- [AI 辅助编程的三次范式跃迁：从代码补全到 Agent 工程自治](/p/ai-%E8%BE%85%E5%8A%A9%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%89%E6%AC%A1%E8%8C%83%E5%BC%8F%E8%B7%83%E8%BF%81%E4%BB%8E%E4%BB%A3%E7%A0%81%E8%A1%A5%E5%85%A8%E5%88%B0-agent-%E5%B7%A5%E7%A8%8B%E8%87%AA%E6%B2%BB/): 梳理AI辅助编程从代码补全、对话式协作到Agent工程自治的三次范式跃迁，解析各阶段核心特征、产品形态与人机协作模式的变革。
+- [使用 Rust Criterion 进行性能基准测试](/p/%E4%BD%BF%E7%94%A8-rust-criterion-%E8%BF%9B%E8%A1%8C%E6%80%A7%E8%83%BD%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95/): 介绍 Rust 基准测试框架 Criterion.rs 的安装、基准编写与 cargo bench 运行方式，并说明自定义采样配置、日志和报告调优的注意事项。
+- [git revert的几种情况及解决方法](/p/git-revert%E7%9A%84%E5%87%A0%E7%A7%8D%E6%83%85%E5%86%B5%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/): 梳理 git revert 撤销普通提交与合并提交的用法，重点说明 -m 参数的父提交选择、冲突处理，以及用 git reset --hard 或新建分支完全回退的差异与风险。
+- [Pyenv: 中国开发者必读](/p/pyenv-%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E8%80%85%E5%BF%85%E8%AF%BB/): 介绍在 Rocky Linux 上用 pyenv 安装新版 Python 时官网下载缓慢的问题，通过国内镜像预下载源码包到缓存目录并自动化安装。
+- [ForkJoinPool RecursiveAction/RecursiveTask实例解析](/p/forkjoinpool-recursiveaction/recursivetask%E5%AE%9E%E4%BE%8B%E8%A7%A3%E6%9E%90/): 通过完整源码示例讲解 Java 中 ForkJoinPool 的 RecursiveAction 与 RecursiveTask，对比无返回值与有返回值两种分治任务的写法。
+- [CompletableFuture实例讲解](/p/completablefuture%E5%AE%9E%E4%BE%8B%E8%AE%B2%E8%A7%A3/): 结合实例讲解 Java CompletableFuture 的常用方法，包括 thenApply、thenCompose、thenCombine、异常处理以及自定义线程池的异步执行。
+- [细说流处理和消息队列的区别](/p/%E7%BB%86%E8%AF%B4%E6%B5%81%E5%A4%84%E7%90%86%E5%92%8C%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97%E7%9A%84%E5%8C%BA%E5%88%AB/): 结合 Flink 使用经验，分析流处理框架与消息队列在业务处理、检查点和扩容上的本质差异，并给出解耦的消息消费架构设想。
+- [Windows11 怎么可以这么烂？？？](/p/windows11-%E6%80%8E%E4%B9%88%E5%8F%AF%E4%BB%A5%E8%BF%99%E4%B9%88%E7%83%82/): 吐槽 Windows 11 在这台机械革命笔记本上的使用体验，涵盖休眠唤醒、系统广告、高分屏缩放、输入法与浏览器等问题，并指出 macOS 同样存在稳定性问题。
+- [Go语言的类型选择](/p/go%E8%AF%AD%E8%A8%80%E7%9A%84%E7%B1%BB%E5%9E%8B%E9%80%89%E6%8B%A9/): 讲解 Go 语言中类型选择 type switch 的语法与工作原理，说明变量如何在各个 case 分支中同时持有确定的类型和实际的接口值。
+- [像PHP风格一样的Go Array](/p/%E5%83%8Fphp%E9%A3%8E%E6%A0%BC%E4%B8%80%E6%A0%B7%E7%9A%84go-array/): 介绍用 PHP 风格访问嵌套 JSON 数据的 Go 库 garray，对比结构体解析、map 类型断言与 PHP 数组写法的差异。
+- [使用VScode开发Go的奇妙体验-part1](/p/%E4%BD%BF%E7%94%A8vscode%E5%BC%80%E5%8F%91go%E7%9A%84%E5%A5%87%E5%A6%99%E4%BD%93%E9%AA%8C-part1/): 记录使用 VS Code 开发 Go 时发现的两个技巧：用类型选择声明简化类型断言，以及粘贴 JSON 自动生成 Go 结构体定义。
+- [Apache Commons 系列库简介](/p/apache-commons-%E7%B3%BB%E5%88%97%E5%BA%93%E7%AE%80%E4%BB%8B/): 简要介绍 Apache Commons 系列常用组件库，概括 Lang、IO、Collections、Codec、Net、Math 等模块的用途与 Maven 依赖写法。
+- [SpringBoot应用的Sharding方案](/p/springboot%E5%BA%94%E7%94%A8%E7%9A%84sharding%E6%96%B9%E6%A1%88/): 介绍在Spring Boot中结合ShardingSphere实现多数据源、分库分表与读写分离的方案及注意事项。
+- [VSCode远程开发初体验](/p/vscode%E8%BF%9C%E7%A8%8B%E5%BC%80%E5%8F%91%E5%88%9D%E4%BD%93%E9%AA%8C/): 记录在 Rocky Linux 8 容器中配置 SSH 远程开发环境并在 VS Code 中连接的步骤，包括密钥生成、开发账号权限与禁用密码登录。
+- [创建一个和你系统安装版本不同的Python解释器](/p/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%92%8C%E4%BD%A0%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85%E7%89%88%E6%9C%AC%E4%B8%8D%E5%90%8C%E7%9A%84python%E8%A7%A3%E9%87%8A%E5%99%A8/): 介绍在 macOS 上使用 pyenv 安装指定版本的 Python 解释器，并结合 venv 或 virtualenv 创建临时虚拟环境，使其与系统已有版本隔离。
+- [可执行文件启动慢的原因分析](/p/%E5%8F%AF%E6%89%A7%E8%A1%8C%E6%96%87%E4%BB%B6%E5%90%AF%E5%8A%A8%E6%85%A2%E7%9A%84%E5%8E%9F%E5%9B%A0%E5%88%86%E6%9E%90/): 分析 PyInstaller 与 Nuitka 打包后的可执行文件启动变慢的原因，涵盖文件体积、冗余代码、动态库加载、调试信息和首次缓存，并给出优化建议。
+- [创建一个完整的可移植的Python运行环境](/p/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%AE%8C%E6%95%B4%E7%9A%84%E5%8F%AF%E7%A7%BB%E6%A4%8D%E7%9A%84python%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/): 对比 PyInstaller、Nuitka、PyOxidizer 以及 shiv 搭配 Docker 等 Python 打包方案，说明如何把解释器、依赖与二进制文件一起打包成可移植的独立环境。
+- [shiv解决了什么问题](/p/shiv%E8%A7%A3%E5%86%B3%E4%BA%86%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98/): 解释 shiv 不包含 Python 解释器却仍有价值的原因，说明其轻量部署与依赖系统 Python 的优势，并列举适用场景及结合 Docker 的可移植方案。
+- [pip安装的包在哪里？](/p/pip%E5%AE%89%E8%A3%85%E7%9A%84%E5%8C%85%E5%9C%A8%E5%93%AA%E9%87%8C/): 介绍 pip 安装 Python 包后的存放位置，涵盖全局环境、虚拟环境与 --user 目录下的 site-packages，并演示如何导入和检查已安装的包。
+- [构建一个最简单的Python包](/p/%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E6%9C%80%E7%AE%80%E5%8D%95%E7%9A%84python%E5%8C%85/): 以一个最小示例逐步演示 Python 包的目录结构、__init__.py、setup.py 与 pyproject.toml 的编写，以及如何构建、安装并测试这个包。
+- [Python构建工具](/p/python%E6%9E%84%E5%BB%BA%E5%B7%A5%E5%85%B7/): 梳理 setuptools、wheel、build、tox、flit、poetry 等常见 Python 构建工具，并解释构建步骤的作用及 sdist、wheel 等产物。
+- [Pyproject简明介绍](/p/pyproject%E7%AE%80%E6%98%8E%E4%BB%8B%E7%BB%8D/): 介绍 Python 标准配置文件 pyproject.toml，说明其如何定义构建系统要求、项目元数据与工具配置，并与 setup.py 对比。
+- [Python shiv简明教程](/p/python-shiv%E7%AE%80%E6%98%8E%E6%95%99%E7%A8%8B/): 从 setup.py、pyproject.toml 讲起，介绍 shiv 如何把程序与依赖打包为 pyz 文件，并演示用 requirements.txt 补齐依赖的过程。
+- [OkHttp同步和异步方式性能比较](/p/okhttp%E5%90%8C%E6%AD%A5%E5%92%8C%E5%BC%82%E6%AD%A5%E6%96%B9%E5%BC%8F%E6%80%A7%E8%83%BD%E6%AF%94%E8%BE%83/): 用JMH与k6对比OkHttp同步多线程和异步回调两种模式的吞吐量与内存占用。
+- [在Hugo中嵌入视频](/p/%E5%9C%A8hugo%E4%B8%AD%E5%B5%8C%E5%85%A5%E8%A7%86%E9%A2%91/): 介绍如何在 Hugo 文章中通过标准 HTML iframe 嵌入 B 站视频，并利用外层容器样式实现移动端自适应显示。
+- [使用C语言实现一个线程安全的AC自动机](/p/%E4%BD%BF%E7%94%A8c%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E7%9A%84ac%E8%87%AA%E5%8A%A8%E6%9C%BA/): 通过将 AC 自动机中与单次搜索相关的可变状态拆分到独立的搜索结构体，让共享 Trie 保持不可变，并配合多线程测试验证线程安全改造思路。
+- [Virtualenv快速设置](/p/virtualenv%E5%BF%AB%E9%80%9F%E8%AE%BE%E7%BD%AE/): 记录 virtualenv 的快速配置流程，包括在 macOS 与 Debian 上的安装命令、指定 Python 版本创建环境，以及激活与退出虚拟环境的操作。
+- [PHP解决curl响应过大时爆内存的问题](/p/php%E8%A7%A3%E5%86%B3curl%E5%93%8D%E5%BA%94%E8%BF%87%E5%A4%A7%E6%97%B6%E7%88%86%E5%86%85%E5%AD%98%E7%9A%84%E9%97%AE%E9%A2%98/): 介绍 PHP 使用 cURL 请求大响应时内存暴涨的解决思路：关闭 CURLOPT_RETURNTRANSFER，改用 CURLOPT_FILE 直接写入文件或通过写回调控制写入。
+- [使用Lima管理macOS上的Linux虚拟机](/p/%E4%BD%BF%E7%94%A8lima%E7%AE%A1%E7%90%86macos%E4%B8%8A%E7%9A%84linux%E8%99%9A%E6%8B%9F%E6%9C%BA/): 介绍在 macOS 上使用 Lima 配合 QEMU 管理 Linux 虚拟机的安装、模板配置、目录挂载与 SSH 访问方法，并说明 Apple Silicon 与 Ryzentosh 下的架构差异与限制。
+- [使用Ninja作为CMake的后端](/p/%E4%BD%BF%E7%94%A8ninja%E4%BD%9C%E4%B8%BAcmake%E7%9A%84%E5%90%8E%E7%AB%AF/): 介绍如何在 CMake 中通过 -G "Ninja" 指定 Ninja 作为后端生成器，对比其与 Unix Makefiles 的参数差异，并总结 Ninja 在增量构建与大型项目中的速度优势。
+- [Learn Cmake in 30 Min](/p/learn-cmake-in-30-min/): 面向初学者的 CMake 入门教程，从最简单的可执行项目讲到静态库管理、依赖引用与单元测试，解释构建目录、生成器与 target 链接参数等关键概念。
+- [WindowServer Crash on Macos 13](/p/windowserver-crash-on-macos-13/): 记录 M1 MacBook Pro 升级 macOS 13 Ventura 后遇到 WindowServer 崩溃黑屏与 Spotlight 变慢的问题，以及删除显示配置文件修复崩溃的方法。
+- [Filebeat 自动删除已经收集完的文件](/p/filebeat-%E8%87%AA%E5%8A%A8%E5%88%A0%E9%99%A4%E5%B7%B2%E7%BB%8F%E6%94%B6%E9%9B%86%E5%AE%8C%E7%9A%84%E6%96%87%E4%BB%B6/): 介绍 Filebeat 自动删除已采集文件的思路：比对 registry 中记录的 offset 与文件实际大小，读取多行 JSON 的 log.json，并处理文件已删除等异常情况。
+- [Flink的新特性——Unaligned Checkpoints](/p/flink%E7%9A%84%E6%96%B0%E7%89%B9%E6%80%A7unaligned-checkpoints/): 介绍 Flink 非对齐检查点如何缓解高背压下的检查点超时，并总结其增大状态存储、检查点无法扩容或缩容、重启需保持 TaskManager 数量一致等代价。
+- [Springboot使用Shardingsphere配置数据库](/p/springboot%E4%BD%BF%E7%94%A8shardingsphere%E9%85%8D%E7%BD%AE%E6%95%B0%E6%8D%AE%E5%BA%93/): 从JDBC、连接池到JPA与MyBatis-Plus，并介绍动态数据源及ShardingSphere分库分表实践。
+- [实现 toJson() 方法](/p/%E5%AE%9E%E7%8E%B0-tojson-%E6%96%B9%E6%B3%95/): 使用Gson与Lombok ExtensionMethod为Java POJO实现toJson()方法并讨论其设计取舍。
+- [Java日期函数的一个坑](/p/java%E6%97%A5%E6%9C%9F%E5%87%BD%E6%95%B0%E7%9A%84%E4%B8%80%E4%B8%AA%E5%9D%91/): 记录 Java 中 GregorianCalendar 与 LocalDate 对公元 1 年 1 月 1 日星期几的解析差异，以及由此引发的 JDK 8 日期解析冲突排查过程。
+- [通过 homebrew 安装 JDK](/p/%E9%80%9A%E8%BF%87-homebrew-%E5%AE%89%E8%A3%85-jdk/): 介绍在 macOS 上通过 Homebrew 搜索和安装不同版本 OpenJDK 的方法，并给出切换 JDK 版本的 shell 函数示例。
+- [Java Optional Api Examples](/p/java-optional-api-examples/): 通过 Person 和 Book 示例演示 Java Optional 的基本用法，说明链式调用仍可能抛出空指针异常及其局限性。
+- [macOS设置Key Repeat和Delay Until Repeat](/p/macos%E8%AE%BE%E7%BD%AEkey-repeat%E5%92%8Cdelay-until-repeat/): 记录 macOS 上 Vim 操作卡顿的原因与解决办法：将系统 Key Repeat 调到最快、Delay Until Repeat 调到最短，再用 defaults 命令进一步缩短按键重复间隔。
+- [Java日志演化梳理](/p/java%E6%97%A5%E5%BF%97%E6%BC%94%E5%8C%96%E6%A2%B3%E7%90%86/): 梳理 Java 日志体系中 JUL、Log4j、Logback 与 SLF4J 的演化关系，讲解桥接包的工作方式及多日志实现共存时的冲突排查。
+- [配置Spymemcached的日志级别](/p/%E9%85%8D%E7%BD%AEspymemcached%E7%9A%84%E6%97%A5%E5%BF%97%E7%BA%A7%E5%88%AB/): 排查Spymemcached打印红色INFO日志的原因，并通过设置LoggerImpl属性接入log4j控制日志级别。
+- [创建一个自定义的Archetype](/p/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%87%AA%E5%AE%9A%E4%B9%89%E7%9A%84archetype/): 介绍如何基于 maven-archetype-quickstart 定制并安装自己的 Maven Archetype，让新建项目自动带上常用依赖与配置，减少重复修改。
+- [JVM类加载器](/p/jvm%E7%B1%BB%E5%8A%A0%E8%BD%BD%E5%99%A8/): 通过自定义ClassLoader实现class文件变更热加载，并对比Tomcat的类加载与热部署思路。
+- [Springboot Profiles Active](/p/springboot-profiles-active/): 记录Spring Boot profiles激活方式的变化，说明通过环境变量SPRING_PROFILES_ACTIVE设置最稳妥。
+- [黑苹果bootmenu](/p/%E9%BB%91%E8%8B%B9%E6%9E%9Cbootmenu/): 解释黑苹果更新后 BIOS 启动菜单多出 OpenCore 启动项的原因：OpenCore 为防止 Windows 更新覆盖 EFI 引导文件而设置的 BootProtect 保护机制。
+- [黑苹果更新升级](/p/%E9%BB%91%E8%8B%B9%E6%9E%9C%E6%9B%B4%E6%96%B0%E5%8D%87%E7%BA%A7/): 记录黑苹果从 macOS 10.15.3 升级的过程：先更新 OpenCore EFI 配置与驱动文件，再按正常系统更新流程完成 macOS 升级。
+- [彻底关闭macOS系统升级提示](/p/%E5%BD%BB%E5%BA%95%E5%85%B3%E9%97%ADmacos%E7%B3%BB%E7%BB%9F%E5%8D%87%E7%BA%A7%E6%8F%90%E7%A4%BA/): 介绍在黑苹果 macOS 上彻底关闭系统升级提示的方法，包括关闭自动更新、用 softwareupdate 忽略指定版本以及重置 Dock 通知标记。
+- [避免Springboot应用启动前5秒的等待](/p/%E9%81%BF%E5%85%8Dspringboot%E5%BA%94%E7%94%A8%E5%90%AF%E5%8A%A8%E5%89%8D5%E7%A7%92%E7%9A%84%E7%AD%89%E5%BE%85/): 解释 macOS 上 Spring Boot 应用启动前等待约五秒的原因：本机 hostname 未写入 /etc/hosts 导致解析超时，并给出 hosts 配置修复方法。
+- [聊聊jar包](/p/%E8%81%8A%E8%81%8Ajar%E5%8C%85/): 介绍jar包的基本结构、清单文件与打包执行方式，并对比Spring Boot Fat Jar和war包。
+- [关闭Firefox浏览器中使用鼠标缩放网页的功能](/p/%E5%85%B3%E9%97%ADfirefox%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%AD%E4%BD%BF%E7%94%A8%E9%BC%A0%E6%A0%87%E7%BC%A9%E6%94%BE%E7%BD%91%E9%A1%B5%E7%9A%84%E5%8A%9F%E8%83%BD/): 介绍在 Firefox 中修改 about:config 的 mousewheel 配置，关闭按住 Cmd 或 Ctrl 滚动鼠标滚轮时缩放网页的功能。
+- [中国大陆安装homebrew的最优方法](/p/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%AE%89%E8%A3%85homebrew%E7%9A%84%E6%9C%80%E4%BC%98%E6%96%B9%E6%B3%95/): 介绍国内网络访问 GitHub 困难时安装 Homebrew 的替代方案：改写官方安装脚本，改用中科大镜像源并补充 brew-core 与 brew-cask，附完整脚本。
+- [Java Stream Api](/p/java-stream-api/): 系统整理 Java Stream API 的常用知识点，包括流的创建方式、中间与终止操作、map 与 flatMap 的区别以及 collect 收集方法。
+- [Java基础](/p/java%E5%9F%BA%E7%A1%80/): 整理 Java 基础语法要点，涵盖基本类型取值范围、位运算、Console 输入输出以及数组创建与拷贝等常见问题。
+- [执行单元测试时报错分析及解决](/p/%E6%89%A7%E8%A1%8C%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%E6%97%B6%E6%8A%A5%E9%94%99%E5%88%86%E6%9E%90%E5%8F%8A%E8%A7%A3%E5%86%B3/): 分析 Spring Boot 单元测试出现 No runnable methods 报错的原因，对比 JUnit 4 与 JUnit 5 所需的类注解和方法注解差异。
+- [Java内存泄漏排查记录](/p/java%E5%86%85%E5%AD%98%E6%B3%84%E6%BC%8F%E6%8E%92%E6%9F%A5%E8%AE%B0%E5%BD%95/): 记录一次 Java 项目内存异常增长的排查过程，最终定位为旧版 Docker 导致的问题，并总结 jps、VisualVM、MAT 等排查工具的使用场景。
+- [Java时区问题的排查和分析](/p/java%E6%97%B6%E5%8C%BA%E9%97%AE%E9%A2%98%E7%9A%84%E6%8E%92%E6%9F%A5%E5%92%8C%E5%88%86%E6%9E%90/): 排查 Java 项目中查询时间相差 8 小时的问题，分析容器时区与 LocalDateTime 特性，并给出 Spring Boot 设置默认时区的方案。
+- [macOS上管理SSH服务](/p/macos%E4%B8%8A%E7%AE%A1%E7%90%86ssh%E6%9C%8D%E5%8A%A1/): 记录在 macOS 上使用 launchctl 开启、停止并查看 sshd 服务的方法，以及本地部署 Flink 等集群服务为何需要开启 SSH 服务。
+- [使用Homebrew管理macOS上的服务](/p/%E4%BD%BF%E7%94%A8homebrew%E7%AE%A1%E7%90%86macos%E4%B8%8A%E7%9A%84%E6%9C%8D%E5%8A%A1/): 介绍在 macOS 上使用 Homebrew 管理 MySQL 与 ZooKeeper 等后台服务的方法，对比 brew services 与各服务自带命令的启动和停止方式。
+- [AMD黑苹果的装机经验](/p/amd%E9%BB%91%E8%8B%B9%E6%9E%9C%E7%9A%84%E8%A3%85%E6%9C%BA%E7%BB%8F%E9%AA%8C/): 记录在 AMD 3600 与 B450 平台上组装黑苹果的硬件选型、OpenCore 安装流程，以及免 U 盘启动和遗留问题的处理经验。
+- [使用阿里云加速依赖管理](/p/%E4%BD%BF%E7%94%A8%E9%98%BF%E9%87%8C%E4%BA%91%E5%8A%A0%E9%80%9F%E4%BE%9D%E8%B5%96%E7%AE%A1%E7%90%86/): 介绍如何通过阿里云 Maven 镜像加速 Java 项目依赖下载，分别给出 Maven settings.xml 与 Gradle 单项目及全局初始化脚本的配置示例。
+- [配置Hugo的图片路径](/p/%E9%85%8D%E7%BD%AEhugo%E7%9A%84%E5%9B%BE%E7%89%87%E8%B7%AF%E5%BE%84/): 介绍 Hugo 中两种本地图片路径约定，以及在 VS Code 中配合 Paste Image 插件自动保存图片并插入正确 Markdown 路径的配置方法。
+- [Springboot使用内置和独立tomcat以及其他思考](/p/springboot%E4%BD%BF%E7%94%A8%E5%86%85%E7%BD%AE%E5%92%8C%E7%8B%AC%E7%AB%8Btomcat%E4%BB%A5%E5%8F%8A%E5%85%B6%E4%BB%96%E6%80%9D%E8%80%83/): 对比Spring Boot内置Tomcat与独立Tomcat部署war包的方式，并验证热更新中断与Nginx灰度发布。

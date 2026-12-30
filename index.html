@@ -1,0 +1,481 @@
+<!doctype html><html dir=ltr lang=zh-CN data-td-typography=technical data-td-preset=paper data-td-site-preset=paper data-td-theme-init><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=color-scheme content="light dark"><meta name=theme-color content="#f7f6f3" data-td-canvas-light=#f7f6f3 data-td-canvas-dark=#161513><style>html{background:#f7f6f3;color:#21201c}html[data-bs-theme=dark]{background:#161513;color:#ece9e3}html[data-td-preset=slate]{background:#f1f4f8;color:#16222e}html[data-td-preset=slate][data-bs-theme=dark]{background:#0b1119;color:#e8eef6}html[data-td-preset=github]{background:#fff;color:#1f2328}html[data-td-preset=github][data-bs-theme=dark]{background:#0d1117;color:#f0f6fc}html[data-td-preset=ink]{background:#f3ead7;color:#241a10}html[data-td-preset=ink][data-bs-theme=dark]{background:#1b1730;color:#e3ddd0}html[data-td-preset=news]{background:#f0eee8;color:#161616}html[data-td-preset=news][data-bs-theme=dark]{background:#0f0f0f;color:#d8d6d1}html[data-td-preset=terminal]{background:#f4f5f2;color:#1d211f}html[data-td-preset=terminal][data-bs-theme=dark]{background:#050806;color:#c9d2cc}html[data-td-theme-init] *{transition:none!important}[data-td-theme-toggle]>.td-shell-icon--moon{display:none!important}[data-td-theme-toggle]>[hidden]{display:none!important}html[data-bs-theme=dark] [data-td-theme-toggle]>.td-shell-icon--sun{display:none!important}html[data-bs-theme=dark] [data-td-theme-toggle]>.td-shell-icon--moon{display:inline-block!important}[data-td-theme-icon]>.td-shell-icon{display:none!important}html:not([data-td-color-mode=light],[data-td-color-mode=dark]) [data-td-theme-icon]>.td-shell-icon--contrast,html[data-td-color-mode=light] [data-td-theme-icon]>.td-shell-icon--sun,html[data-td-color-mode=dark] [data-td-theme-icon]>.td-shell-icon--moon{display:inline-block!important}</style><script>(function(){var t,n,s,o,r,i=document.documentElement,c=["paper","slate","github","ink","news","terminal"],a={github:{dark:"#0d1117",darkInk:"#f0f6fc",light:"#ffffff",lightInk:"#1f2328"},ink:{dark:"#1b1730",darkInk:"#e3ddd0",light:"#f3ead7",lightInk:"#241a10"},news:{dark:"#0f0f0f",darkInk:"#d8d6d1",light:"#f0eee8",lightInk:"#161616"},paper:{dark:"#161513",darkInk:"#ece9e3",light:"#f7f6f3",lightInk:"#21201c"},slate:{dark:"#0b1119",darkInk:"#e8eef6",light:"#f1f4f8",lightInk:"#16222e"},terminal:{dark:"#050806",darkInk:"#c9d2cc",light:"#f4f5f2",lightInk:"#1d211f"}},e=null;try{e=localStorage.getItem("td-preset"),e!==null&&c.indexOf(e)<0&&(Object.hasOwn(a,e)||localStorage.removeItem("td-preset"),e=null)}catch{}if(e&&i.setAttribute("data-td-preset",e),s=i.getAttribute("data-td-preset"),r={paper:"/webfonts/ibm-plex-sans/ibm-plex-sans-latin-wght-normal.woff2",slate:"/webfonts/inter/inter-latin-wght-normal.woff2"},o=r[s],o&&document.head&&(t=document.createElement("link"),t.rel="preload",t.as="font",t.type="font/woff2",t.crossOrigin="anonymous",t.href=o,document.head.appendChild(t)),n=a[s],!n)return;document.querySelectorAll('meta[name="theme-color"]').forEach(function(e){e.setAttribute("data-td-canvas-light",n.light),e.setAttribute("data-td-canvas-dark",n.dark),e.setAttribute("content",n.light)})})()</script><script>(function(){const n="td-color-theme";let e=null;try{e=localStorage.getItem(n),e!==null&&!["light","dark","auto"].includes(e)&&(e=null,localStorage.removeItem(n))}catch{}let t=e||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");t==="auto"&&(t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),document.documentElement.setAttribute("data-bs-theme",t),document.documentElement.setAttribute("data-td-color-mode",e||"auto"),document.querySelectorAll('meta[name="theme-color"]').forEach(function(e){e.setAttribute("content",e.getAttribute("data-td-canvas-"+t))}),document.documentElement.classList.toggle("dark-mode",t==="dark"),document.documentElement.setAttribute("data-theme",t)})()</script><link rel=alternate type=application/rss+xml href=https://techinsight.pages.dev/index.xml><link rel=alternate type=text/markdown href=https://techinsight.pages.dev/index.md><meta name=robots content="index, follow"><link rel=icon href=/favicon.ico><link rel=icon href=/favicon-16x16.png type=image/png sizes=16x16><link rel=icon href=/favicon-32x32.png type=image/png sizes=32x32><link rel=apple-touch-icon href=/apple-touch-icon.png><title>Tech In Sight</title><meta name=description content="聊聊技术，聊聊人生"><link rel=canonical href=https://techinsight.pages.dev/><link rel=alternate hreflang=zh-CN href=https://techinsight.pages.dev/><meta property="og:url" content="https://techinsight.pages.dev/"><meta property="og:site_name" content="Tech In Sight"><meta property="og:title" content="Tech In Sight"><meta property="og:description" content="聊聊技术，聊聊人生"><meta property="og:locale" content="zh_CN"><meta property="og:type" content="website"><script type=application/ld+json>{"@context":"https://schema.org","@graph":[{"@type":"WebSite","description":"聊聊技术，聊聊人生","inLanguage":"zh-CN","name":"Tech In Sight","url":"https://techinsight.pages.dev/"}]}</script><meta name=twitter:card content="summary"><meta name=twitter:title content="Tech In Sight"><meta name=twitter:description content="聊聊技术，聊聊人生"><link rel=preload href=/css/main.min.88a321661807a5a861040c25b328e0e59ca4299be8d0169391e0816eb587ccb3.css as=style integrity="sha256-iKMhZhgHpahhBAwlsyjg5ZykKZvo0BaTkeCBbrWHzLM=" crossorigin=anonymous><link href=/css/fontawesome.min.bd32c7f04791fedc7a0515d4c53904f7f648524da67116205772149245c4f5ab.css rel=stylesheet integrity="sha256-vTLH8EeR/tx6BRXUxTkE9/ZIUk2mcRYgV3IUkkXE9as=" crossorigin=anonymous><link href=/css/main.min.88a321661807a5a861040c25b328e0e59ca4299be8d0169391e0816eb587ccb3.css rel=stylesheet integrity="sha256-iKMhZhgHpahhBAwlsyjg5ZykKZvo0BaTkeCBbrWHzLM=" crossorigin=anonymous><link href=/css/landing-page.min.ec55b7b4349adb20a15b8ab8cd1f025005b877376e1e166320f26ddce41be9ae.css rel=stylesheet integrity="sha256-7FW3tDSa2yChW4q4zR8CUAW4dzduHhZjIPJt3OQb6a4=" crossorigin=anonymous><link href=/css/experimental-presets.min.c591ea8afcda4491ef43ff9ca538cdff410f78756e9392f48cb81e802a265027.css rel=stylesheet data-td-experimental-presets integrity="sha256-xZHqivzaRJHvQ/+cpTjN/0EPeHVuk5L0jLgegComUCc=" crossorigin=anonymous><link href=/css/project.min.3a0da6365afe812af44450fda68eec6c5326e7f0d612592de02a880fdf77de8b.css rel=stylesheet integrity="sha256-Og2mNlr+gSr0RFD9po7sbFMm5/DWElkt4CqID9933os=" crossorigin=anonymous><script>(function(){var e=document.documentElement;try{sessionStorage.getItem("td-kbd-zen")==="1"&&e.setAttribute("data-td-kbd-zen","")}catch{}})()</script><meta name=generator content="Hugo 0.173.2"></head><body class=td-home><a class="td-skip-link d-print-none" href=#td-main-content>跳转到主要内容</a><header class="td-site-header d-print-none" data-td-header><div class=td-site-container><nav class=td-site-nav aria-label=主导航><a href=/ class=td-nav-brand data-td-navbar-route aria-label="Tech In Sight — 首页" aria-current=page><img src=/icons/logo.svg alt class=td-nav-logo width=22 height=22>
+<span class=td-nav-title>Tech In Sight</span></a><div class="td-nav-links td-nav-menu-zone"><a class=nav-link href=/post/ data-td-navbar-level=0 data-td-navbar-kind=link data-td-navbar-route aria-label=文章 title=文章 data-td-navbar-region=desktop data-td-navbar-label=文章 data-td-navbar-icon=true data-td-navbar-external=false><i class="fa-solid fa-newspaper" aria-hidden=true></i>
+<span class=td-navbar-entry__label>文章</span></a><div class=td-nav-menu data-td-navbar-menu><a class="nav-link td-nav-menu__parent-link" href=/categories/ data-td-navbar-level=0 data-td-navbar-kind=link data-td-navbar-route aria-label=分类 title=分类 data-td-navbar-region=desktop data-td-navbar-label=分类 data-td-navbar-icon=true data-td-navbar-external=false aria-controls=td-navbar-desktop-categories-1 aria-expanded=false><i class="fa-solid fa-folder-tree" aria-hidden=true></i>
+<span class=td-navbar-entry__label>分类</span></a><div class="td-nav-menu__panel td-nav-menu__panel--taxonomy" id=td-navbar-desktop-categories-1 data-td-navbar-panel hidden><div class=td-navbar-taxonomy-tags data-td-taxonomy=categories><a class=td-navbar-taxonomy-tag href=/categories/in-action/><span class=td-navbar-taxonomy-tag__name>In-Action</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=20>20</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/java/><span class=td-navbar-taxonomy-tag__name>Java</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=12>12</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/python/><span class=td-navbar-taxonomy-tag__name>Python</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=12>12</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/rust/><span class=td-navbar-taxonomy-tag__name>Rust</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=9>9</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/macos/><span class=td-navbar-taxonomy-tag__name>MacOS</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=8>8</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91/><span class=td-navbar-taxonomy-tag__name>后端开发</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=5>5</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/go/><span class=td-navbar-taxonomy-tag__name>Go</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/theory/><span class=td-navbar-taxonomy-tag__name>Theory</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/devops/><span class=td-navbar-taxonomy-tag__name>DevOps</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/hugo/><span class=td-navbar-taxonomy-tag__name>Hugo</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/linux/><span class=td-navbar-taxonomy-tag__name>Linux</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/vs-code/><span class=td-navbar-taxonomy-tag__name>VS Code</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/windows/><span class=td-navbar-taxonomy-tag__name>Windows</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/code/><span class=td-navbar-taxonomy-tag__name>Code</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/flink/><span class=td-navbar-taxonomy-tag__name>Flink</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/git/><span class=td-navbar-taxonomy-tag__name>Git</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/spring-boot/><span class=td-navbar-taxonomy-tag__name>Spring Boot</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/><span class=td-navbar-taxonomy-tag__name>系统设计</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/php/><span class=td-navbar-taxonomy-tag__name>PHP</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/research/><span class=td-navbar-taxonomy-tag__name>Research</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/tech/><span class=td-navbar-taxonomy-tag__name>Tech</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/><span class=td-navbar-taxonomy-tag__name>人工智能</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E5%B7%A5%E7%A8%8B%E6%95%88%E7%8E%87/><span class=td-navbar-taxonomy-tag__name>工程效率</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/><span class=td-navbar-taxonomy-tag__name>技术文章</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E6%95%B0%E5%AD%A6/><span class=td-navbar-taxonomy-tag__name>数学</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/><span class=td-navbar-taxonomy-tag__name>软件开发</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span></a></div></div></div><div class=td-nav-menu data-td-navbar-menu><a class="nav-link td-nav-menu__parent-link" href=/tags/ data-td-navbar-level=0 data-td-navbar-kind=link data-td-navbar-route aria-label=标签 title=标签 data-td-navbar-region=desktop data-td-navbar-label=标签 data-td-navbar-icon=true data-td-navbar-external=false aria-controls=td-navbar-desktop-tags-2 aria-expanded=false><i class="fa-solid fa-tags" aria-hidden=true></i>
+<span class=td-navbar-entry__label>标签</span></a><div class="td-nav-menu__panel td-nav-menu__panel--taxonomy" id=td-navbar-desktop-tags-2 data-td-navbar-panel hidden><div class=td-navbar-taxonomy-tags data-td-taxonomy=tags><a class=td-navbar-taxonomy-tag href=/tags/java/><span class=td-navbar-taxonomy-tag__name>Java</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=24>24</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/macos/><span class=td-navbar-taxonomy-tag__name>MacOS</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=16>16</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/python/><span class=td-navbar-taxonomy-tag__name>Python</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=13>13</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/rust/><span class=td-navbar-taxonomy-tag__name>Rust</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=7>7</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/linux/><span class=td-navbar-taxonomy-tag__name>Linux</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=6>6</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/spring-boot/><span class=td-navbar-taxonomy-tag__name>Spring Boot</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=6>6</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/go/><span class=td-navbar-taxonomy-tag__name>Go</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=5>5</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/c/><span class=td-navbar-taxonomy-tag__name>C</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/flink/><span class=td-navbar-taxonomy-tag__name>Flink</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/homebrew/><span class=td-navbar-taxonomy-tag__name>Homebrew</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/setuptools/><span class=td-navbar-taxonomy-tag__name>Setuptools</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/vs-code/><span class=td-navbar-taxonomy-tag__name>VS Code</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=4>4</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/hackintosh/><span class=td-navbar-taxonomy-tag__name>Hackintosh</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/hugo/><span class=td-navbar-taxonomy-tag__name>Hugo</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/maven/><span class=td-navbar-taxonomy-tag__name>Maven</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/opencore/><span class=td-navbar-taxonomy-tag__name>OpenCore</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/shiv/><span class=td-navbar-taxonomy-tag__name>Shiv</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/><span class=td-navbar-taxonomy-tag__name>架构设计</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=3>3</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/agent/><span class=td-navbar-taxonomy-tag__name>Agent</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/amd/><span class=td-navbar-taxonomy-tag__name>AMD</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/c++/><span class=td-navbar-taxonomy-tag__name>C++</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/cmake/><span class=td-navbar-taxonomy-tag__name>CMake</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/docker/><span class=td-navbar-taxonomy-tag__name>Docker</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/forkjoinpool/><span class=td-navbar-taxonomy-tag__name>ForkJoinPool</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/json/><span class=td-navbar-taxonomy-tag__name>JSON</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/log4j/><span class=td-navbar-taxonomy-tag__name>Log4j</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/markdown/><span class=td-navbar-taxonomy-tag__name>Markdown</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/nuitka/><span class=td-navbar-taxonomy-tag__name>Nuitka</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/php/><span class=td-navbar-taxonomy-tag__name>PHP</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/pip/><span class=td-navbar-taxonomy-tag__name>Pip</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/pyenv/><span class=td-navbar-taxonomy-tag__name>Pyenv</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/pyinstaller/><span class=td-navbar-taxonomy-tag__name>PyInstaller</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/shardingsphere/><span class=td-navbar-taxonomy-tag__name>ShardingSphere</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/spring/><span class=td-navbar-taxonomy-tag__name>Spring</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ssh/><span class=td-navbar-taxonomy-tag__name>SSH</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/vim/><span class=td-navbar-taxonomy-tag__name>Vim</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/virtualenv/><span class=td-navbar-taxonomy-tag__name>Virtualenv</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/windows/><span class=td-navbar-taxonomy-tag__name>Windows</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95/><span class=td-navbar-taxonomy-tag__name>基准测试</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%AE%9E%E6%88%98/><span class=td-navbar-taxonomy-tag__name>实战</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%B9%B6%E5%8F%91/><span class=td-navbar-taxonomy-tag__name>并发</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95/><span class=td-navbar-taxonomy-tag__name>性能测试</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=2>2</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/aboutconfig/><span class=td-navbar-taxonomy-tag__name>About:config</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ai/><span class=td-navbar-taxonomy-tag__name>AI</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ai%E7%BC%96%E7%A8%8B/><span class=td-navbar-taxonomy-tag__name>AI编程</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/aop/><span class=td-navbar-taxonomy-tag__name>AOP</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/apache-commons/><span class=td-navbar-taxonomy-tag__name>Apache Commons</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/api/><span class=td-navbar-taxonomy-tag__name>API</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/archetype/><span class=td-navbar-taxonomy-tag__name>Archetype</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/array/><span class=td-navbar-taxonomy-tag__name>Array</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/aspectj/><span class=td-navbar-taxonomy-tag__name>AspectJ</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/bean%E7%AE%A1%E7%90%86/><span class=td-navbar-taxonomy-tag__name>Bean管理</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/callout/><span class=td-navbar-taxonomy-tag__name>Callout</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/cglib/><span class=td-navbar-taxonomy-tag__name>CGLIB</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/cglib%E4%BB%A3%E7%90%86/><span class=td-navbar-taxonomy-tag__name>CGLIB代理</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/checkpoint/><span class=td-navbar-taxonomy-tag__name>Checkpoint</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/completablefuture/><span class=td-navbar-taxonomy-tag__name>CompletableFuture</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/curl/><span class=td-navbar-taxonomy-tag__name>Curl</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/devops/><span class=td-navbar-taxonomy-tag__name>DevOps</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/electron/><span class=td-navbar-taxonomy-tag__name>Electron</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/endianness/><span class=td-navbar-taxonomy-tag__name>Endianness</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ffi/><span class=td-navbar-taxonomy-tag__name>FFI</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/filebeat/><span class=td-navbar-taxonomy-tag__name>Filebeat</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/firefox/><span class=td-navbar-taxonomy-tag__name>Firefox</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/git/><span class=td-navbar-taxonomy-tag__name>Git</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/gradle/><span class=td-navbar-taxonomy-tag__name>Gradle</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/graphql/><span class=td-navbar-taxonomy-tag__name>GraphQL</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/gson/><span class=td-navbar-taxonomy-tag__name>Gson</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/html/><span class=td-navbar-taxonomy-tag__name>HTML</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/iframe/><span class=td-navbar-taxonomy-tag__name>Iframe</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ioc%E5%AE%B9%E5%99%A8/><span class=td-navbar-taxonomy-tag__name>IoC容器</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/iterm2/><span class=td-navbar-taxonomy-tag__name>ITerm2</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/jar/><span class=td-navbar-taxonomy-tag__name>Jar</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/jdk/><span class=td-navbar-taxonomy-tag__name>JDK</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/jmh/><span class=td-navbar-taxonomy-tag__name>JMH</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/junit/><span class=td-navbar-taxonomy-tag__name>JUnit</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/jupyter/><span class=td-navbar-taxonomy-tag__name>Jupyter</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/jvm/><span class=td-navbar-taxonomy-tag__name>JVM</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/k6/><span class=td-navbar-taxonomy-tag__name>K6</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/kafka/><span class=td-navbar-taxonomy-tag__name>Kafka</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/key-repeat/><span class=td-navbar-taxonomy-tag__name>Key-Repeat</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/lima/><span class=td-navbar-taxonomy-tag__name>Lima</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/logback/><span class=td-navbar-taxonomy-tag__name>Logback</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/lombok/><span class=td-navbar-taxonomy-tag__name>Lombok</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/makefile/><span class=td-navbar-taxonomy-tag__name>Makefile</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/matplotlib/><span class=td-navbar-taxonomy-tag__name>Matplotlib</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/mesa/><span class=td-navbar-taxonomy-tag__name>Mesa</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/mysql/><span class=td-navbar-taxonomy-tag__name>MySQL</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ninja/><span class=td-navbar-taxonomy-tag__name>Ninja</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/okhttp/><span class=td-navbar-taxonomy-tag__name>OkHttp</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/optional/><span class=td-navbar-taxonomy-tag__name>Optional</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/profiles/><span class=td-navbar-taxonomy-tag__name>Profiles</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/pypi/><span class=td-navbar-taxonomy-tag__name>PyPI</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/pyproject/><span class=td-navbar-taxonomy-tag__name>Pyproject</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/qemu/><span class=td-navbar-taxonomy-tag__name>QEMU</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/raii/><span class=td-navbar-taxonomy-tag__name>RAII</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/revert/><span class=td-navbar-taxonomy-tag__name>Revert</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/rime/><span class=td-navbar-taxonomy-tag__name>Rime</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/rocky-linux/><span class=td-navbar-taxonomy-tag__name>Rocky Linux</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/seata/><span class=td-navbar-taxonomy-tag__name>Seata</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/slf4j/><span class=td-navbar-taxonomy-tag__name>SLF4J</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/slice/><span class=td-navbar-taxonomy-tag__name>Slice</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/spymemcached/><span class=td-navbar-taxonomy-tag__name>Spymemcached</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/squirrel/><span class=td-navbar-taxonomy-tag__name>Squirrel</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/staticcheck/><span class=td-navbar-taxonomy-tag__name>Staticcheck</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/stream-api/><span class=td-navbar-taxonomy-tag__name>Stream API</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/terminal/><span class=td-navbar-taxonomy-tag__name>Terminal</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/tips/><span class=td-navbar-taxonomy-tag__name>Tips</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/tomcat/><span class=td-navbar-taxonomy-tag__name>Tomcat</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/toshy/><span class=td-navbar-taxonomy-tag__name>Toshy</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/utf-8/><span class=td-navbar-taxonomy-tag__name>UTF-8</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/vector/><span class=td-navbar-taxonomy-tag__name>Vector</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/ventura/><span class=td-navbar-taxonomy-tag__name>Ventura</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/vhdx/><span class=td-navbar-taxonomy-tag__name>Vhdx</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/wasm/><span class=td-navbar-taxonomy-tag__name>Wasm</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/wayland/><span class=td-navbar-taxonomy-tag__name>Wayland</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/webassembly/><span class=td-navbar-taxonomy-tag__name>WebAssembly</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/wezterm/><span class=td-navbar-taxonomy-tag__name>WezTerm</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/wheel/><span class=td-navbar-taxonomy-tag__name>Wheel</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/windows-10/><span class=td-navbar-taxonomy-tag__name>Windows 10</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/windows-11/><span class=td-navbar-taxonomy-tag__name>Windows 11</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/wsl/><span class=td-navbar-taxonomy-tag__name>WSL</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/zookeeper/><span class=td-navbar-taxonomy-tag__name>ZooKeeper</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E4%B8%AD%E7%A7%91%E5%A4%A7/><span class=td-navbar-taxonomy-tag__name>中科大</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E4%BA%8C%E8%BF%9B%E5%88%B6/><span class=td-navbar-taxonomy-tag__name>二进制</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%86%85%E5%AD%98%E6%B3%84%E6%BC%8F/><span class=td-navbar-taxonomy-tag__name>内存泄漏</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1/><span class=td-navbar-taxonomy-tag__name>分布式事务</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%88%86%E5%BA%93%E5%88%86%E8%A1%A8/><span class=td-navbar-taxonomy-tag__name>分库分表</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%8A%A8%E6%80%81%E4%BB%A3%E7%90%86/><span class=td-navbar-taxonomy-tag__name>动态代理</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%9F%BA%E7%A1%80/><span class=td-navbar-taxonomy-tag__name>基础</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/><span class=td-navbar-taxonomy-tag__name>大模型</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2/><span class=td-navbar-taxonomy-tag__name>字符串</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%AD%97%E8%8A%82%E5%BA%8F/><span class=td-navbar-taxonomy-tag__name>字节序</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%BA%95%E5%B1%82%E5%8E%9F%E7%90%86/><span class=td-navbar-taxonomy-tag__name>底层原理</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7/><span class=td-navbar-taxonomy-tag__name>开发者工具</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/><span class=td-navbar-taxonomy-tag__name>性能优化</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%89%80%E6%9C%89%E6%9D%83/><span class=td-navbar-taxonomy-tag__name>所有权</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/><span class=td-navbar-taxonomy-tag__name>数据库</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96/><span class=td-navbar-taxonomy-tag__name>文件读取</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%97%A5%E5%BF%97/><span class=td-navbar-taxonomy-tag__name>日志</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%97%B6%E5%8C%BA/><span class=td-navbar-taxonomy-tag__name>时区</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%97%B6%E9%97%B4%E5%A4%84%E7%90%86/><span class=td-navbar-taxonomy-tag__name>时间处理</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%B3%A8%E8%A7%A3/><span class=td-navbar-taxonomy-tag__name>注解</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/><span class=td-navbar-taxonomy-tag__name>消息队列</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/><span class=td-navbar-taxonomy-tag__name>深度学习</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%9F%A9%E9%98%B5/><span class=td-navbar-taxonomy-tag__name>矩阵</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%AE%97%E6%B3%95/><span class=td-navbar-taxonomy-tag__name>算法</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%B1%BB%E5%9E%8B%E6%96%AD%E8%A8%80/><span class=td-navbar-taxonomy-tag__name>类型断言</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%B1%BB%E5%9E%8B%E9%80%89%E6%8B%A9/><span class=td-navbar-taxonomy-tag__name>类型选择</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/><span class=td-navbar-taxonomy-tag__name>系统设计</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/><span class=td-navbar-taxonomy-tag__name>线性代数</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8/><span class=td-navbar-taxonomy-tag__name>线程安全</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%BB%88%E7%AB%AF/><span class=td-navbar-taxonomy-tag__name>终端</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E7%BC%96%E7%A0%81/><span class=td-navbar-taxonomy-tag__name>编码</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%83%8C%E5%8E%8B/><span class=td-navbar-taxonomy-tag__name>背压</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%8C%83%E5%BC%8F%E5%8D%87%E7%BA%A7/><span class=td-navbar-taxonomy-tag__name>范式升级</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%99%9A%E6%8B%9F%E6%9C%BA/><span class=td-navbar-taxonomy-tag__name>虚拟机</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/><span class=td-navbar-taxonomy-tag__name>行列式</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%BE%93%E5%85%A5%E6%B3%95/><span class=td-navbar-taxonomy-tag__name>输入法</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%BF%9C%E7%A8%8B%E5%BC%80%E5%8F%91/><span class=td-navbar-taxonomy-tag__name>远程开发</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E8%BF%AD%E4%BB%A3%E5%99%A8/><span class=td-navbar-taxonomy-tag__name>迭代器</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E9%80%86%E7%9F%A9%E9%98%B5/><span class=td-navbar-taxonomy-tag__name>逆矩阵</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E9%95%9C%E5%83%8F%E6%BA%90/><span class=td-navbar-taxonomy-tag__name>镜像源</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1/><span class=td-navbar-taxonomy-tag__name>面向对象</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span>
+</a><a class=td-navbar-taxonomy-tag href=/tags/%E9%BC%A0%E9%A1%BB%E7%AE%A1/><span class=td-navbar-taxonomy-tag__name>鼠须管</span>
+<span class=td-navbar-taxonomy-tag__count aria-label=1>1</span></a></div></div></div><div class=td-nav-overflow data-td-nav-overflow hidden><button type=button class=td-nav-overflow__trigger data-td-nav-overflow-toggle aria-haspopup=true aria-expanded=false aria-controls=td-nav-overflow-panel title=更多导航 aria-label=更多导航><i class="td-shell-icon td-shell-icon--ellipsis fa-solid fa-ellipsis" aria-hidden=true></i></button><div class="td-nav-menu__panel td-nav-overflow__panel" id=td-nav-overflow-panel data-td-nav-overflow-panel hidden></div></div></div><div class="td-nav-links td-nav-util-zone"><button type=button class=td-nav-search-box data-td-shell-search-open title=搜索… aria-label=搜索… aria-controls=td-shell-search aria-expanded=false><i class="td-shell-icon td-shell-icon--search fa-solid fa-magnifying-glass" aria-hidden=true></i><span class=td-nav-search-box__hint>搜索…</span>
+<kbd class=td-nav-search-box__kbd aria-hidden=true>/</kbd></button><div class="td-appearance td-nav-appearance" data-td-appearance><button type=button class="td-appearance__trigger td-nav-util" data-td-appearance-trigger aria-haspopup=dialog aria-expanded=false aria-controls=td-appearance-navbar title=外观 aria-label=外观><span class=td-appearance__icon data-td-theme-icon><i class="td-shell-icon td-shell-icon--sun fa-solid fa-sun" aria-hidden=true></i><i class="td-shell-icon td-shell-icon--moon fa-solid fa-moon" aria-hidden=true></i><i class="td-shell-icon td-shell-icon--contrast fa-solid fa-circle-half-stroke" aria-hidden=true></i></span></button>
+<dialog class="td-appearance__panel td-appearance__panel--wide" id=td-appearance-navbar aria-label=外观><div class=td-appearance__head><span class=td-appearance__title aria-hidden=true>外观</span>
+<button type=button class=td-appearance__close data-td-appearance-close title=关闭外观设置 aria-label=关闭外观设置><i class="td-shell-icon td-shell-icon--x fa-solid fa-xmark" aria-hidden=true></i></button></div><fieldset class=td-appearance__group data-td-page-shortcut aria-keyshortcuts=T><legend class=td-appearance__legend>风格 <span class=td-appearance__key aria-hidden=true>(T)</span></legend><div class="td-appearance__presets td-appearance__presets--3"><label class=td-appearance__preset title=默认><input class=td-appearance__input type=radio name=td-preset-navbar value=paper data-td-preset-value=paper data-td-canvas-light=#f7f6f3 data-td-canvas-dark=#161513 checked>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--paper" aria-hidden=true><i class="td-shell-icon td-shell-icon--file-lines fa-solid fa-file-lines" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Paper</span><span class=visually-hidden> (默认)</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-navbar value=slate data-td-preset-value=slate data-td-canvas-light=#f1f4f8 data-td-canvas-dark=#0b1119>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--slate" aria-hidden=true><i class="td-shell-icon td-shell-icon--layers fa-solid fa-layer-group" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Slate</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-navbar value=github data-td-preset-value=github data-td-canvas-light=#ffffff data-td-canvas-dark=#0d1117>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--github" aria-hidden=true><i class="td-shell-icon td-shell-icon--github fa-brands fa-github" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>GitHub</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-navbar value=ink data-td-preset-value=ink data-td-canvas-light=#f3ead7 data-td-canvas-dark=#1b1730>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--ink" aria-hidden=true><i class="td-shell-icon td-shell-icon--pen-nib fa-solid fa-pen-nib" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Ink</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-navbar value=news data-td-preset-value=news data-td-canvas-light=#f0eee8 data-td-canvas-dark=#0f0f0f>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--news" aria-hidden=true><i class="td-shell-icon td-shell-icon--newspaper fa-solid fa-newspaper" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>News</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-navbar value=terminal data-td-preset-value=terminal data-td-canvas-light=#f4f5f2 data-td-canvas-dark=#050806>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--terminal" aria-hidden=true><i class="td-shell-icon td-shell-icon--terminal fa-solid fa-terminal" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Terminal</span></span></span></label></div></fieldset><fieldset class=td-appearance__group data-td-page-shortcut aria-keyshortcuts=Y><legend class=td-appearance__legend>明暗 <span class=td-appearance__key aria-hidden=true>(Y)</span></legend><div class=td-appearance__modes><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-navbar value=light data-bs-theme-value=light>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--sun fa-solid fa-sun" aria-hidden=true></i><span>浅色</span>
+</span></label><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-navbar value=dark data-bs-theme-value=dark>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--moon fa-solid fa-moon" aria-hidden=true></i><span>深色</span>
+</span></label><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-navbar value=auto data-bs-theme-value=auto checked>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--contrast fa-solid fa-circle-half-stroke" aria-hidden=true></i><span>系统</span></span></label></div></fieldset><p class=td-appearance__note data-td-appearance-note hidden>浏览器未保存设置，此选择仅在当前页面有效。</p></dialog></div><a href=https://github.com/lovelock/techinsight class=td-nav-github target=_blank rel="noopener noreferrer" title=GitHub aria-label=GitHub><i class="td-shell-icon td-shell-icon--github fa-brands fa-github" aria-hidden=true></i></a>
+<button class="td-nav-util td-site-drawer-toggle" type=button data-td-landing-menu-toggle title=打开导航 aria-label=打开导航 aria-controls=td-landing-mobile-menu aria-expanded=false><i class="td-shell-icon td-shell-icon--menu fa-solid fa-bars" aria-hidden=true></i></button></div></nav></div></header><div class="td-site-drawer d-print-none" id=td-landing-mobile-menu data-td-landing-menu hidden><nav aria-label=主导航><a class=td-site-nav__menu-link href=/post/ data-td-navbar-level=0 data-td-navbar-kind=link data-td-navbar-route aria-label=文章 data-td-navbar-region=mobile data-td-navbar-label=文章 data-td-navbar-icon=true data-td-navbar-external=false><i class="fa-solid fa-newspaper" aria-hidden=true></i>
+<span class=td-navbar-entry__label>文章</span></a>
+<a class=td-site-nav__menu-link href=/categories/ data-td-navbar-level=0 data-td-navbar-kind=link data-td-navbar-route aria-label=分类 data-td-navbar-region=mobile data-td-navbar-label=分类 data-td-navbar-icon=true data-td-navbar-external=false><i class="fa-solid fa-folder-tree" aria-hidden=true></i>
+<span class=td-navbar-entry__label>分类</span></a>
+<a class=td-site-nav__menu-link href=/tags/ data-td-navbar-level=0 data-td-navbar-kind=link data-td-navbar-route aria-label=标签 data-td-navbar-region=mobile data-td-navbar-label=标签 data-td-navbar-icon=true data-td-navbar-external=false><i class="fa-solid fa-tags" aria-hidden=true></i>
+<span class=td-navbar-entry__label>标签</span></a>
+<button type=button class="td-site-nav__menu-link td-site-nav__menu-link--button" data-td-shell-search-open data-td-landing-menu-dismiss aria-haspopup=dialog aria-expanded=false><i class="td-shell-icon td-shell-icon--search fa-solid fa-magnifying-glass" aria-hidden=true></i><span>搜索…</span></button>
+<a class=td-site-nav__menu-link href=https://github.com/lovelock/techinsight target=_blank rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden=true></i><span>GitHub</span></a><div class="td-appearance td-site-drawer__appearance" data-td-appearance data-td-appearance-modal><button type=button class="td-appearance__trigger td-site-nav__menu-link td-site-nav__menu-link--button" data-td-appearance-trigger aria-haspopup=dialog aria-expanded=false aria-controls=td-appearance-drawer><span class=td-appearance__icon data-td-theme-icon><i class="td-shell-icon td-shell-icon--sun fa-solid fa-sun" aria-hidden=true></i><i class="td-shell-icon td-shell-icon--moon fa-solid fa-moon" aria-hidden=true></i><i class="td-shell-icon td-shell-icon--contrast fa-solid fa-circle-half-stroke" aria-hidden=true></i></span><span>外观</span></button>
+<dialog class="td-appearance__panel td-appearance__panel--wide" id=td-appearance-drawer aria-label=外观><div class=td-appearance__head><span class=td-appearance__title aria-hidden=true>外观</span>
+<button type=button class=td-appearance__close data-td-appearance-close title=关闭外观设置 aria-label=关闭外观设置><i class="td-shell-icon td-shell-icon--x fa-solid fa-xmark" aria-hidden=true></i></button></div><fieldset class=td-appearance__group data-td-page-shortcut aria-keyshortcuts=T><legend class=td-appearance__legend>风格 <span class=td-appearance__key aria-hidden=true>(T)</span></legend><div class="td-appearance__presets td-appearance__presets--3"><label class=td-appearance__preset title=默认><input class=td-appearance__input type=radio name=td-preset-drawer value=paper data-td-preset-value=paper data-td-canvas-light=#f7f6f3 data-td-canvas-dark=#161513 checked>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--paper" aria-hidden=true><i class="td-shell-icon td-shell-icon--file-lines fa-solid fa-file-lines" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Paper</span><span class=visually-hidden> (默认)</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-drawer value=slate data-td-preset-value=slate data-td-canvas-light=#f1f4f8 data-td-canvas-dark=#0b1119>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--slate" aria-hidden=true><i class="td-shell-icon td-shell-icon--layers fa-solid fa-layer-group" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Slate</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-drawer value=github data-td-preset-value=github data-td-canvas-light=#ffffff data-td-canvas-dark=#0d1117>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--github" aria-hidden=true><i class="td-shell-icon td-shell-icon--github fa-brands fa-github" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>GitHub</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-drawer value=ink data-td-preset-value=ink data-td-canvas-light=#f3ead7 data-td-canvas-dark=#1b1730>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--ink" aria-hidden=true><i class="td-shell-icon td-shell-icon--pen-nib fa-solid fa-pen-nib" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Ink</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-drawer value=news data-td-preset-value=news data-td-canvas-light=#f0eee8 data-td-canvas-dark=#0f0f0f>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--news" aria-hidden=true><i class="td-shell-icon td-shell-icon--newspaper fa-solid fa-newspaper" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>News</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-drawer value=terminal data-td-preset-value=terminal data-td-canvas-light=#f4f5f2 data-td-canvas-dark=#050806>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--terminal" aria-hidden=true><i class="td-shell-icon td-shell-icon--terminal fa-solid fa-terminal" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Terminal</span></span></span></label></div></fieldset><fieldset class=td-appearance__group data-td-page-shortcut aria-keyshortcuts=Y><legend class=td-appearance__legend>明暗 <span class=td-appearance__key aria-hidden=true>(Y)</span></legend><div class=td-appearance__modes><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-drawer value=light data-bs-theme-value=light>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--sun fa-solid fa-sun" aria-hidden=true></i><span>浅色</span>
+</span></label><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-drawer value=dark data-bs-theme-value=dark>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--moon fa-solid fa-moon" aria-hidden=true></i><span>深色</span>
+</span></label><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-drawer value=auto data-bs-theme-value=auto checked>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--contrast fa-solid fa-circle-half-stroke" aria-hidden=true></i><span>系统</span></span></label></div></fieldset><p class=td-appearance__note data-td-appearance-note hidden>浏览器未保存设置，此选择仅在当前页面有效。</p></dialog></div></nav></div><div class="container-fluid td-default td-outer"><main id=td-main-content class=td-main tabindex=-1><div class=td-landing-landing data-td-landing><section id=hero class=td-landing-hero aria-labelledby=hero-title><div class=td-landing-hero__glow aria-hidden=true></div><div class=td-site-container><div class=td-landing-hero__copy><p class=td-landing-hero__eyebrow><span class=td-landing-status-dot aria-hidden=true></span>
+<span>Tech In Sight</span></p><h1 class=td-landing-hero__title id=hero-title><span>Tech In Sight</span></h1><p class=td-landing-hero__lead>聊聊技术，聊聊人生。</p><div class=td-landing-hero__actions><a class="td-landing-button td-landing-button--primary" href=/post/><span>阅读文章</span>
+</a><a class="td-landing-button td-landing-button--ghost" href=https://github.com/lovelock target=_blank rel="noopener noreferrer"><span>GitHub</span></a></div></div></div></section><section id=cards class="td-landing-section td-landing-cards-section" aria-labelledby=cards-title><div class=td-site-container><header class=td-landing-section__head><p class=td-landing-section__eyebrow><span>分类</span><i aria-hidden=true></i></p><h2 id=cards-title>按主题浏览</h2><p class=td-landing-section__description>从实战记录到语言与系统笔记。</p></header><div class=td-landing-card-grid style=--td-columns:4><article class=td-landing-card><div class=td-landing-card__head><div class=td-landing-card__media><i class="fa-solid fa-fire" aria-hidden=true></i></div><div class=td-landing-card__heading><h3><a class=td-landing-card__link href=/categories/in-action/>实战</a></h3></div></div><div class=td-landing-card__description><div class=td-content><p>工程实践与问题排查记录。</p></div></div></article><article class=td-landing-card><div class=td-landing-card__head><div class=td-landing-card__media><i class="fa-brands fa-java" aria-hidden=true></i></div><div class=td-landing-card__heading><h3><a class=td-landing-card__link href=/categories/java/>Java</a></h3></div></div><div class=td-landing-card__description><div class=td-content><p>Java 生态与后端开发。</p></div></div></article><article class=td-landing-card><div class=td-landing-card__head><div class=td-landing-card__media><i class="fa-brands fa-python" aria-hidden=true></i></div><div class=td-landing-card__heading><h3><a class=td-landing-card__link href=/categories/python/>Python</a></h3></div></div><div class=td-landing-card__description><div class=td-content><p>Python 工具与数据处理。</p></div></div></article><article class=td-landing-card><div class=td-landing-card__head><div class=td-landing-card__media><i class="fa-brands fa-apple" aria-hidden=true></i></div><div class=td-landing-card__heading><h3><a class=td-landing-card__link href=/categories/macos/>macOS</a></h3></div></div><div class=td-landing-card__description><div class=td-content><p>macOS 使用与折腾笔记。</p></div></div></article></div></div></section><section id=cta class="td-landing-section td-landing-cta-section" aria-label=继续阅读><div class=td-site-container><div class=td-landing-final-cta><p><strong>继续阅读</strong><span>查看全部文章，按时间与主题浏览。</span></p><div class=td-landing-final-cta__actions><a class="td-landing-button td-landing-button--primary" href=/post/>进入文章列表 <i class="fa-solid fa-arrow-right" aria-hidden=true></i></a></div></div></div></section></div></main><footer class="td-shell-footline d-print-none" data-td-shell-footer><div class=td-shell-footline__copy><span class=td-footer__copyright>&copy; 2014&ndash;2026
+<span class=td-footer__authors><a href=https://github.com/lovelock>lovelock</a>。除特别注明外，本站文章采用 <a href=https://creativecommons.org/licenses/by-nc-sa/4.0/>CC BY-NC-SA 4.0</a> 许可协议。</span>
+</span><span class=td-footer__all_rights_reserved>保留所有权利</span></div><div class=td-shell-footline__center>Powered by <a href=https://oink.pgsty.com>Oink</a></div><div class=td-shell-footline__right><div class="td-appearance td-shell-footline__theme td-appearance--up" data-td-appearance><button type=button class="td-appearance__trigger td-shell-iconbtn" data-td-appearance-trigger aria-haspopup=dialog aria-expanded=false aria-controls=td-appearance-footer title=外观 aria-label=外观><span class=td-appearance__icon data-td-theme-icon><i class="td-shell-icon td-shell-icon--sun fa-solid fa-sun" aria-hidden=true></i><i class="td-shell-icon td-shell-icon--moon fa-solid fa-moon" aria-hidden=true></i><i class="td-shell-icon td-shell-icon--contrast fa-solid fa-circle-half-stroke" aria-hidden=true></i></span></button>
+<dialog class="td-appearance__panel td-appearance__panel--wide" id=td-appearance-footer aria-label=外观><div class=td-appearance__head><span class=td-appearance__title aria-hidden=true>外观</span>
+<button type=button class=td-appearance__close data-td-appearance-close title=关闭外观设置 aria-label=关闭外观设置><i class="td-shell-icon td-shell-icon--x fa-solid fa-xmark" aria-hidden=true></i></button></div><fieldset class=td-appearance__group data-td-page-shortcut aria-keyshortcuts=T><legend class=td-appearance__legend>风格 <span class=td-appearance__key aria-hidden=true>(T)</span></legend><div class="td-appearance__presets td-appearance__presets--3"><label class=td-appearance__preset title=默认><input class=td-appearance__input type=radio name=td-preset-footer value=paper data-td-preset-value=paper data-td-canvas-light=#f7f6f3 data-td-canvas-dark=#161513 checked>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--paper" aria-hidden=true><i class="td-shell-icon td-shell-icon--file-lines fa-solid fa-file-lines" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Paper</span><span class=visually-hidden> (默认)</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-footer value=slate data-td-preset-value=slate data-td-canvas-light=#f1f4f8 data-td-canvas-dark=#0b1119>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--slate" aria-hidden=true><i class="td-shell-icon td-shell-icon--layers fa-solid fa-layer-group" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Slate</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-footer value=github data-td-preset-value=github data-td-canvas-light=#ffffff data-td-canvas-dark=#0d1117>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--github" aria-hidden=true><i class="td-shell-icon td-shell-icon--github fa-brands fa-github" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>GitHub</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-footer value=ink data-td-preset-value=ink data-td-canvas-light=#f3ead7 data-td-canvas-dark=#1b1730>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--ink" aria-hidden=true><i class="td-shell-icon td-shell-icon--pen-nib fa-solid fa-pen-nib" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Ink</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-footer value=news data-td-preset-value=news data-td-canvas-light=#f0eee8 data-td-canvas-dark=#0f0f0f>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--news" aria-hidden=true><i class="td-shell-icon td-shell-icon--newspaper fa-solid fa-newspaper" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>News</span></span>
+</span></label><label class=td-appearance__preset><input class=td-appearance__input type=radio name=td-preset-footer value=terminal data-td-preset-value=terminal data-td-canvas-light=#f4f5f2 data-td-canvas-dark=#050806>
+<span class=td-appearance__card><span class="td-appearance__preset-icon td-appearance__preset-icon--terminal" aria-hidden=true><i class="td-shell-icon td-shell-icon--terminal fa-solid fa-terminal" aria-hidden=true></i></span>
+<span class=td-appearance__name><span>Terminal</span></span></span></label></div></fieldset><fieldset class=td-appearance__group data-td-page-shortcut aria-keyshortcuts=Y><legend class=td-appearance__legend>明暗 <span class=td-appearance__key aria-hidden=true>(Y)</span></legend><div class=td-appearance__modes><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-footer value=light data-bs-theme-value=light>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--sun fa-solid fa-sun" aria-hidden=true></i><span>浅色</span>
+</span></label><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-footer value=dark data-bs-theme-value=dark>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--moon fa-solid fa-moon" aria-hidden=true></i><span>深色</span>
+</span></label><label class=td-appearance__mode><input class=td-appearance__input type=radio name=td-mode-footer value=auto data-bs-theme-value=auto checked>
+<span class=td-appearance__segment><i class="td-shell-icon td-shell-icon--contrast fa-solid fa-circle-half-stroke" aria-hidden=true></i><span>系统</span></span></label></div></fieldset><p class=td-appearance__note data-td-appearance-note hidden>浏览器未保存设置，此选择仅在当前页面有效。</p></dialog></div><div class="td-shell-keyboard td-nav-hover-menu" data-td-nav-hover><button type=button class="td-shell-iconbtn td-shell-keyboard__trigger" data-td-nav-hover-trigger data-td-nav-hover-open title=热键说明 aria-label=热键说明 data-td-page-shortcut aria-keyshortcuts="'" aria-haspopup=dialog aria-expanded=false><i class="td-shell-icon td-shell-icon--circle-question fa-solid fa-circle-question" aria-hidden=true></i></button><div class="td-nav-hover-menu__pop td-shell-keyboard-help" role=group aria-label=热键说明 data-td-close-label=关闭 data-td-unavailable-label=暂不可用><div class=td-shell-keyboard-help__header><i class="td-shell-icon td-shell-icon--circle-question fa-solid fa-circle-question" aria-hidden=true></i><strong>热键说明</strong></div><div class=td-shell-keyboard-help__body><section class=td-shell-keyboard-help__section aria-labelledby=td-shell-shortcuts-navigation><p class=td-shell-keyboard-help__section-title id=td-shell-shortcuts-navigation>导航</p><dl><div class=td-shell-keyboard-help__row data-td-shortcut=tree-move><dt><span class=td-kbd-sequence><kbd>W</kbd><kbd>S</kbd><kbd>↑</kbd><kbd>↓</kbd></span></dt><dd>在侧栏中移动</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=tree-toggle><dt><span class=td-kbd-sequence><kbd>A</kbd><kbd>D</kbd><kbd>←</kbd><kbd>→</kbd></span></dt><dd>收起/展开章节</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=tree-open><dt><span class=td-kbd-sequence><kbd>Enter</kbd><kbd>Space</kbd></span></dt><dd>打开当前页面</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=page-move><dt><span class=td-kbd-sequence><kbd>Q</kbd><kbd>E</kbd></span></dt><dd>上一页/下一页</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=heading-move><dt><span class=td-kbd-sequence><kbd>K</kbd><kbd>J</kbd></span></dt><dd>上一个/下一个锚点</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=language><dt><span class=td-kbd-sequence><kbd>X</kbd></span></dt><dd>切换语言</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=role><dt><span class=td-kbd-sequence><kbd>C</kbd></span></dt><dd><span data-td-shortcut-primary>切换空间</span><span data-td-shortcut-fallback hidden>命令面板</span></dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=route><dt><span class=td-kbd-sequence><kbd>R</kbd></span></dt><dd>切换栏目</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=history><dt><span class=td-kbd-sequence><kbd>H</kbd></span></dt><dd>浏览历史</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=home><dt><span class=td-kbd-sequence><kbd>G</kbd></span></dt><dd>回到首页</dd></div></dl></section><section class=td-shell-keyboard-help__section aria-labelledby=td-shell-shortcuts-actions><p class=td-shell-keyboard-help__section-title id=td-shell-shortcuts-actions>操作</p><dl><div class=td-shell-keyboard-help__row data-td-shortcut=search><dt><span class=td-kbd-sequence><kbd>/</kbd><kbd>F</kbd></span></dt><dd>搜索</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=commands><dt><span class=td-kbd-sequence><kbd>\</kbd></span></dt><dd>命令面板</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=edit><dt><span class=td-kbd-sequence><kbd>U</kbd></span></dt><dd>编辑当前页面</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=new-page><dt><span class=td-kbd-sequence><kbd>N</kbd></span></dt><dd>添加子页面</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=issue><dt><span class=td-kbd-sequence><kbd>I</kbd></span></dt><dd>提交文档议题</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=expand-all><dt><span class=td-kbd-sequence><kbd>O</kbd></span></dt><dd>展开/折叠全部</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=print><dt><span class=td-kbd-sequence><kbd>P</kbd></span></dt><dd>打印此页面</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=chatgpt><dt><span class=td-kbd-sequence><kbd>[</kbd></span></dt><dd>在 ChatGPT 中打开</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=claude><dt><span class=td-kbd-sequence><kbd>]</kbd></span></dt><dd>在 Claude 中打开</dd></div></dl></section><section class=td-shell-keyboard-help__section aria-labelledby=td-shell-shortcuts-view><p class=td-shell-keyboard-help__section-title id=td-shell-shortcuts-view>样式</p><dl><div class=td-shell-keyboard-help__row data-td-shortcut=duo><dt><span class=td-kbd-sequence><kbd>B</kbd></span></dt><dd>双列视图</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=duo-version><dt><span class=td-kbd-sequence><kbd>V</kbd></span></dt><dd><span data-td-shortcut-primary>对照版本</span><span data-td-shortcut-fallback hidden>切换版本</span></dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=zen><dt><span class=td-kbd-sequence><kbd>Z</kbd></span></dt><dd>禅意模式</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=markdown><dt><span class=td-kbd-sequence><kbd>M</kbd></span></dt><dd>查看 Markdown 源码</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=style><dt><span class=td-kbd-sequence><kbd>T</kbd></span></dt><dd>切换风格</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=theme><dt><span class=td-kbd-sequence><kbd>Y</kbd></span></dt><dd>切换明暗</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=layout><dt><span class=td-kbd-sequence><kbd>L</kbd></span></dt><dd>切换布局</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=gallery><dt><span class=td-kbd-sequence><kbd>;</kbd></span></dt><dd>图片布局</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=image-size><dt><span class=td-kbd-sequence><kbd>,</kbd><kbd>.</kbd></span></dt><dd>图片大小</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=page-width><dt><span class=td-kbd-sequence><kbd>-</kbd><kbd>=</kbd></span></dt><dd>页面宽度</dd></div><div class=td-shell-keyboard-help__row data-td-shortcut=help><dt><span class=td-kbd-sequence><kbd>'</kbd></span></dt><dd>热键说明</dd></div></dl></section></div></div></div></div></footer></div><script type=application/json id=td-action-manifest>{"actions":[{"available":true,"description":"复制 Markdown","disabledReason":"","icon":"fa-regular fa-copy","id":"copy_markdown","keywords":["复制 Markdown","markdown","copy"],"kind":"copy","options":[],"placements":{"page":true,"palette":true},"target":"self","title":"复制 Markdown","url":"/index.md"},{"available":true,"description":"复制链接","disabledReason":"","icon":"fa-solid fa-link","id":"copy_link","keywords":["复制链接","分享","link","url","permalink"],"kind":"copy","options":[],"placements":{"page":false,"palette":true},"target":"self","title":"复制链接","url":"https://techinsight.pages.dev/"},{"available":false,"description":"在 ChatGPT 中打开","disabledReason":"在 ChatGPT 中打开: 暂不可用","icon":"fa-brands fa-openai","id":"open_chatgpt","keywords":["在 ChatGPT 中打开","就本页提问","chatgpt","gpt","ai","llm"],"kind":"url","options":[],"placements":{"page":false,"palette":false},"promptTemplate":"请阅读 %s 的内容，以便我就此向你提问。","target":"blank","title":"在 ChatGPT 中打开","url":""},{"available":false,"description":"在 Claude 中打开","disabledReason":"在 Claude 中打开: 暂不可用","icon":"fa-brands fa-claude","id":"open_claude","keywords":["在 Claude 中打开","就本页提问","claude","anthropic","ai","llm"],"kind":"url","options":[],"placements":{"page":false,"palette":false},"promptTemplate":"请阅读 %s 的内容，以便我就此向你提问。","target":"blank","title":"在 Claude 中打开","url":""},{"available":true,"description":"查看 Markdown 源码","disabledReason":"","icon":"fa-brands fa-markdown","id":"view_markdown","keywords":["查看 Markdown 源码","markdown","source"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"blank","title":"查看 Markdown 源码","url":"/index.md"},{"available":true,"description":"查看编辑历史","disabledReason":"","icon":"fa-solid fa-clock-rotate-left","id":"view_history","keywords":["查看编辑历史","history","commits","changelog","git"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"blank","title":"查看编辑历史","url":"https://github.com/lovelock/techinsight/commits/master/content/_index.md"},{"available":true,"description":"编辑当前页面","disabledReason":"","icon":"fa-solid fa-pencil","id":"edit_page","keywords":["编辑当前页面","edit","github"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"blank","title":"编辑当前页面","url":"https://github.com/lovelock/techinsight/edit/master/content/_index.md"},{"available":true,"description":"添加子页面","disabledReason":"","icon":"fa-solid fa-file-circle-plus","id":"create_child_page","keywords":["添加子页面","child","new","page"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"blank","title":"添加子页面","url":"https://github.com/lovelock/techinsight/new/master/content?filename=change-me.md\u0026value=---%0Atitle%3A+%22Long+Page+Title%22%0AlinkTitle%3A+%22Short+Nav+Title%22%0Aweight%3A+100%0Adescription%3A+%3E-%0A+++++Page+description+for+heading+and+indexes.%0A---%0A%0A%23%23+Heading%0A%0AEdit+this+template+to+create+your+new+page.%0A%0A%2A+Give+it+a+good+name%2C+ending+in+%60.md%60+-+e.g.+%60get-started.md%60%0A%2A+Edit+the+%22front+matter%22+section+at+the+top+of+the+page+%28weight+controls+how+its+ordered+amongst+other+pages+in+the+same+directory%3B+lowest+number+first%29.%0A%2A+Add+a+good+commit+message+at+the+bottom+of+the+page+%28%3C80+characters%3B+use+the+extended+description+field+for+more+detail%29.%0A%2A+Create+a+new+branch+so+you+can+preview+your+new+file+and+request+a+review+via+Pull+Request.%0A"},{"available":true,"description":"提交文档议题","disabledReason":"","icon":"fa-solid fa-circle-question","id":"create_issue","keywords":["提交文档议题","issue","github"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"blank","title":"提交文档议题","url":"https://github.com/lovelock/techinsight/issues/new?title=Tech+In+Sight"},{"available":false,"description":"提交项目议题","disabledReason":"提交项目议题: 暂不可用","icon":"fa-solid fa-circle-exclamation","id":"create_project_issue","keywords":["提交项目议题","issue","github","project"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"blank","title":"提交项目议题","url":""},{"available":false,"description":"打印完整章节","disabledReason":"打印完整章节: 暂不可用","icon":"fa-solid fa-print","id":"print_section","keywords":["打印完整章节","print","section"],"kind":"url","options":[],"placements":{"page":true,"palette":true},"target":"self","title":"打印完整章节","url":""},{"available":true,"description":"打印此页面","disabledReason":"","icon":"fa-solid fa-print","id":"print","keywords":["打印此页面","print"],"kind":"invoke","options":[],"placements":{"page":false,"palette":false},"target":"self","title":"打印此页面","url":""},{"available":false,"description":"空间","disabledReason":"空间: 暂不可用","icon":"fa-solid fa-compass-drafting","id":"switch_role","keywords":["空间","space","role"],"kind":"choice","options":[],"placements":{"page":false,"palette":false},"target":"self","title":"空间","url":""},{"available":false,"description":"切换语言","disabledReason":"切换语言: 暂不可用","icon":"fa-solid fa-language","id":"switch_language","keywords":["切换语言","language"],"kind":"choice","options":[{"active":true,"available":true,"disabledReason":"","id":"zh-CN","title":"简体中文","url":"/"}],"placements":{"page":false,"palette":true},"target":"self","title":"切换语言","url":""},{"available":false,"description":"版本","disabledReason":"版本: 暂不可用","icon":"fa-solid fa-code-branch","id":"switch_version","keywords":["版本","version"],"kind":"choice","options":[],"placements":{"page":false,"palette":true},"target":"self","title":"版本","url":""},{"available":true,"description":"外观","disabledReason":"","icon":"fa-solid fa-palette","id":"switch_preset","keywords":["preset","style","Paper","Slate","GitHub","Ink","News","Terminal","风格"],"kind":"choice","options":[{"available":true,"disabledReason":"","id":"paper","title":"Paper","value":"paper"},{"available":true,"disabledReason":"","id":"slate","title":"Slate","value":"slate"},{"available":true,"disabledReason":"","id":"github","title":"GitHub","value":"github"},{"available":true,"disabledReason":"","id":"ink","title":"Ink","value":"ink"},{"available":true,"disabledReason":"","id":"news","title":"News","value":"news"},{"available":true,"disabledReason":"","id":"terminal","title":"Terminal","value":"terminal"}],"placements":{"page":false,"palette":true},"target":"self","title":"风格","url":""},{"available":true,"description":"切换主题","disabledReason":"","icon":"fa-solid fa-circle-half-stroke","id":"switch_theme","keywords":["切换主题","浅色","深色"],"kind":"choice","options":[{"available":true,"disabledReason":"","id":"auto","title":"系统","value":"auto"},{"available":true,"disabledReason":"","id":"light","title":"浅色","value":"light"},{"available":true,"disabledReason":"","id":"dark","title":"深色","value":"dark"}],"placements":{"page":false,"palette":true},"target":"self","title":"切换主题","url":""},{"available":true,"description":"GitHub","disabledReason":"","icon":"fa-brands fa-github","id":"open_github","keywords":["GitHub","repository","source"],"kind":"url","options":[],"placements":{"page":false,"palette":true},"target":"blank","title":"GitHub","url":"https://github.com/lovelock/techinsight"},{"available":true,"description":"浏览历史","disabledReason":"","icon":"fa-solid fa-clock-rotate-left","id":"browse_history","keywords":["浏览历史","history","recent","visited"],"kind":"invoke","options":[],"placements":{"page":false,"palette":true},"target":"self","title":"浏览历史","url":""}],"commands":[],"home":"/","language":"zh-cn","quickLinks":[{"available":true,"description":"","disabledReason":"","icon":"fa-solid fa-newspaper","id":"quick_post","keywords":["文章","post"],"kind":"url","target":"self","title":"文章","url":"/post/"}],"rootOrder":["post","categories","tags"],"version":1}</script><script src=/js/actions.min.502c6e346e4d6021c77c8816cf6bd1bd9e5908a3f4528740e5c827cd539dad26.js integrity="sha256-UCxuNG5NYCHHfIgWz2vRvZ5ZCKP0UodA5cgnzVOdrSY=" crossorigin=anonymous></script><label class="td-shortcut-preference d-print-none" data-td-shortcut-preference=/ hidden><input type=checkbox checked> 启用快捷键</label>
+<script src=/js/core.min.0df1cf09cab56de94e22e96f2a255d6a790a1f28015b541c02a57c97f8118e3d.js integrity="sha256-DfHPCcq1belOIulvKiVdankKHygBW1QcAqV8l/gRjj0=" crossorigin=anonymous></script><div id=td-shell-search class=td-shell-search hidden data-td-index-src=/offline-search-index.zh-cn.f8311a3912e4823ccdf37d015ae353ce.json data-td-max-results=10 data-td-t-empty=未找到结果 data-td-t-loading=正在加载搜索索引… data-td-t-partial="部分匹配：{matched}/{total} 个关键词" data-td-t-partial-results=没有页面包含全部关键词，以下为部分匹配 data-td-t-results="找到 {count} 条结果" data-td-t-actions=操作 data-td-t-page-actions=页面操作 data-td-t-preferences=偏好设置 data-td-t-commands=命令 data-td-t-quick-links=快速链接 data-td-t-no-commands=未找到匹配命令 data-td-t-choice=请选择一项 data-td-t-action-failed=无法完成此操作 data-td-t-index-unavailable=页面索引暂不可用，操作仍可使用 data-td-t-pages=页面><div class=td-shell-search__backdrop data-td-shell-search-close></div><div class=td-shell-search__panel role=dialog aria-modal=true aria-label=搜索…><div class=td-shell-search__head><i class="td-shell-icon td-shell-icon--search fa-solid fa-magnifying-glass" aria-hidden=true></i>
+<input type=search class=td-shell-search__input placeholder=搜索… autocomplete=off autocorrect=off autocapitalize=off spellcheck=false role=combobox aria-autocomplete=list aria-haspopup=listbox aria-controls=td-shell-search-results aria-expanded=false aria-label=搜索… enterkeyhint=go>
+<button type=button class=td-shell-search__esc data-td-shell-search-close aria-label="Esc: 关闭" aria-keyshortcuts=Escape>
+<kbd>esc</kbd></button></div><div id=td-shell-search-results class=td-shell-search__list role=listbox aria-label=搜索…></div><div class=td-shell-search__footer><div class=td-shell-search__status role=status aria-live=polite aria-atomic=true data-td-shell-search-status></div><div class=td-shell-search__foot aria-hidden=true><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+<span><kbd>↵</kbd> 打开</span>
+<span><kbd>esc</kbd> 关闭</span></div></div></div></div><div id=td-shell-history class="td-shell-search td-shell-history" hidden data-td-history data-td-history-scope=/ data-td-t-empty=暂无浏览历史 data-td-t-no-results=未找到结果 data-td-t-results="找到 {count} 条结果" data-td-t-removed=已从浏览历史中删除 data-td-t-cleared=浏览历史已清除><div class=td-shell-search__backdrop data-td-history-close></div><div class=td-shell-search__panel role=dialog aria-modal=true aria-label=浏览历史><div class=td-shell-search__head><i class="td-shell-icon td-shell-icon--history fa-solid fa-clock-rotate-left" aria-hidden=true></i>
+<input type=search class=td-shell-search__input placeholder=搜索浏览历史 autocomplete=off autocorrect=off autocapitalize=off spellcheck=false role=combobox aria-autocomplete=list aria-haspopup=listbox aria-controls=td-shell-history-results aria-expanded=false aria-label=搜索浏览历史 enterkeyhint=go>
+<button type=button class=td-shell-search__esc data-td-history-close aria-label="Esc: 关闭" aria-keyshortcuts=Escape>
+<kbd>esc</kbd></button></div><div id=td-shell-history-results class=td-shell-search__list role=listbox aria-label=浏览历史></div><div class=td-shell-search__empty data-td-history-empty hidden></div><div class=td-shell-search__footer><div class=td-shell-search__status role=status aria-live=polite aria-atomic=true data-td-history-status></div><div class=td-shell-search__foot aria-hidden=true><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+<span><kbd>↵</kbd> 打开</span>
+<span><kbd>⇧</kbd><kbd>Del</kbd> 删除</span></div><button type=button class=td-shell-history__clear data-td-history-clear>清除历史</button></div></div></div><script defer src=/js/chunks/keyboard.min.2c0a4d45afacf6a4700cf3da93ef0768ecd4d7b9ec5ecf57bcdaefcd496b9d2e.js integrity="sha256-LApNRa+s9qRwDPPak+8HaOzU17nsXs9XvNrvzUlrnS4=" crossorigin=anonymous></script><script defer src=/js/chunks/local-search.min.1c8ff522143c6e60ffccf60b6783137fd17c7a0098a563b333af733fdf4e1bdb.js integrity="sha256-HI/1IhQ8bmD/zPYLZ4MTf9F8egCYpWOzM69zP99OG9s=" crossorigin=anonymous></script><script defer src=/js/chunks/dark-mode.min.03933fe70bc729aaf63fee5da18d963969b67a103059041ca2354d47b6d17f31.js integrity="sha256-A5M/5wvHKar2P+5doY2WOWm2ehAwWQQcojVNR7bRfzE=" crossorigin=anonymous></script><script defer src=/js/chunks/appearance.min.596aa95b853ef63509bcd464b64bd63565b67d648aed2c7842694a35db35d2f9.js integrity="sha256-WWqpW4U+9jUJvNRktkvWNWW2fWSK7Sx4QmlKNds10vk=" crossorigin=anonymous></script><script defer src=/js/chunks/rich-copy.min.fd88ac817df3c381dbd90b504622592fea4083651b56e5478bd439145169d64e.js integrity="sha256-/YisgX3zw4Hb2QtQRiJZL+pAg2UbVuVHi9Q5FFFp1k4=" crossorigin=anonymous></script><script defer src=/js/chunks/landing.min.1dc4a490c13050c7247621edef84c62087835e05e9da1ad94dad2c18eb23e551.js integrity="sha256-HcSkkMEwUMckdiHt74TGIIeDXgXp2hrZTa0sGOsj5VE=" crossorigin=anonymous></script></body></html>

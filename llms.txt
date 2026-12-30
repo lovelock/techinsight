@@ -1,0 +1,10 @@
+# Tech In Sight
+
+> 聊聊技术，聊聊人生
+
+## Site index
+
+- [Home page](https://techinsight.pages.dev/index.md)
+- [文章](https://techinsight.pages.dev/post/index.md)
+- [分类](https://techinsight.pages.dev/categories/)
+- [标签](https://techinsight.pages.dev/tags/)
