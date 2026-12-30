@@ -3,7 +3,7 @@ title: "RX 570 上 Electron 原生 Wayland GPU 崩溃排查与修复"
 slug: "electron-wayland-polaris-mesa-regression"
 date: 2026-12-29T22:15:00+08:00
 lastmod: 2026-12-29T22:15:00+08:00
-description: "追查 RX 570、Mesa 26.3 与 Chromium/Electron 原生 Wayland 组合下的 GPU 进程 SIGILL，定位 DRM modifier 检查问题，并验证回退 Mesa 26.2.4 的效果。"
+description: "排查 RX 570 上 Chromium/Electron 的 Wayland SIGILL 与 Qwen3-4B 推理时 AMDGPU reset 黑屏，记录 Mesa 26.2.4 回退后的六应用测试和大模型恢复情况。"
 categories: ["Linux"]
 tags: ["Linux", "Electron", "Wayland", "Mesa", "AMD"]
 images:
@@ -33,6 +33,14 @@ Chromium 在 2026 年 11 月 23 日合并了上游修复，将 modifier 部分�
 查看 Chromium 日志中的 `GPU process exited unexpectedly: exit_code=132`，并检查内核是否记录了 `SIGILL`。在 coredump 中，崩溃指令是 `ud2`。这说明 GPU 子进程是主动触发断言后结束，不是显卡掉线或内核 GPU reset。
 
 再用 Electron 43 和 44 的最小窗口复现。在 Mesa 26.3.3、原生 Wayland 下，两个版本都会发生多次 GPU 子进程崩溃，随后软件合成接管，WebGL 被禁用。切换 XWayland 后，Electron GPU 进程可以保持运行。
+
+## Qwen 推理时的黑屏
+
+这张显卡还出现过另一种故障。2026 年 12 月 27 日运行 Qwen3-4B 时，`llama-server` 走 llama.cpp 的 Vulkan 后端，内核记录了 AMDGPU VM protection fault、计算队列和图形队列超时、GPU reset 失败以及 `device lost from bus!`。随后 KWin 报告 page flip 超时，桌面黑屏。相同系统上，GPU 图像生成也曾触发类似的 reset 失败。
+
+这与前面的 Chromium `SIGILL` 是不同故障路径。Chromium 的崩溃发生在 GPU 进程导入 Wayland DMA-BUF 时。Qwen 黑屏则发生在 Vulkan 推理期间，并由内核记录为 GPU 虚拟内存故障和复位失败。两者都涉及 RX 570 与 Mesa 图形栈，但不能仅凭相同的 Mesa 版本认定它们具有同一个根因。
+
+回退 Mesa 后，Qwen3-4B 对话恢复正常。此前记录的 CPU 推理验证约为 14 token/s，而当前服务进程参数明确使用 `--device Vulkan0 -ngl 99`。这次观察支持 Mesa 回退与 Vulkan 推理恢复有关，但仍缺少严格 A/B 证据来证明它单独修复了 GPU reset。当前 Vulkan Radeon ICD 为 Mesa 26.3.3，Mesa OpenGL/EGL 栈为 26.2.4，实际图形组件并非全套同版本。
 
 ## 回退 Mesa 的验证
 
@@ -65,4 +73,4 @@ IgnorePkg = mesa lib32-mesa
 
 ## 结论
 
-这次卡顿来自 Chromium/Electron 与 Mesa 新 DRM modifier 之间的 Wayland 互操作回归。短期可以用 XWayland 规避。对 RX 570 这台机器，将 Mesa OpenGL/EGL 回退到 26.2.4 后，WinBoat、三个 Chromium 浏览器和两个 Electron 应用的原生 Wayland GPU 路径都通过了验证。
+WinBoat 卡顿的直接原因是 Chromium/Electron 与 Mesa 新 DRM modifier 之间的 Wayland 互操作回归，短期可以用 XWayland 规避。Mesa OpenGL/EGL 回退到 26.2.4 后，WinBoat、三个 Chromium 浏览器和两个 Electron 应用的原生 Wayland GPU 路径都通过了验证。Qwen3-4B 的 Vulkan 推理也恢复了对话，但 GPU reset 故障仍需在受控条件下继续验证。
